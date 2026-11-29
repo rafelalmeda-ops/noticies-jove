@@ -1,552 +1,495 @@
 {
- "data": "2026-11-28",
- "actualitzat": "2026-11-28T08:00:00Z",
+ "data": "2026-11-29",
+ "actualitzat": "2026-11-29T06:00:54Z",
  "histories": [
   {
-   "id": "20261128-01",
+   "id": "20261129-01",
    "categoria": "politica",
    "categoria_nom": "Política",
    "ambit": "Espanya",
-   "titol": "Acaba la campanya abans de les eleccions de diumenge",
-   "text": "Aquest diumenge 29 de novembre hi ha eleccions generals a Espanya. La campanya electoral va acabar divendres amb els últims mítings dels partits.\n\nEl Partit Popular va tancar la campanya a Sevilla i Vox a València. El PSOE i el Frente Amplio van fer els seus actes a Madrid. A Catalunya, Esquerra va acabar al Baix Llobregat i Junts, a Barcelona, prop de la plaça de les Glòries.\n\nEl PSOE va omplir l'estadi de la Caja Mágica, a Madrid. Segons el partit, hi havia 13.000 persones. Dissabte és el dia de reflexió: els partits no poden fer actes ni propaganda perquè la gent pugui pensar el seu vot.",
-   "paraules": 108,
+   "titol": "Avui hi ha eleccions generals a Espanya",
+   "text": "Avui, 29 de novembre, hi ha eleccions generals a Espanya. Els ciutadans trien els diputats del Congrés. Per tenir majoria absoluta calen 176 diputats.\n\nEls escons es reparteixen per províncies amb la llei d'Hondt, una fórmula matemàtica. Hi ha 52 circumscripcions i 29 trien cinc diputats o menys. Per això un vot a Sòria o Terol pesa 4,1 vegades més que un a Barcelona o Madrid, segons La Vanguardia.\n\nSi les enquestes s'encerten, cap a les 21.30 h ja es veurà una tendència clara. Si el resultat és molt ajustat, pot caldre esperar fins divendres, quan es compta el vot de l'exterior. Després, els partits hauran de sumar prou escons per a la investidura.",
+   "paraules": 114,
    "minuts": 1,
    "fonts": [
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/politica/20261128/11695390/participacion-mitines-finales-anticipa-alta-movilizacion-domingo.html"
-    },
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/espana/elecciones-generales/2026-11-28/que-no-se-puede-hacer-en-una-jornada-de-reflexion-ni-actos-ni-propaganda-ni-entrevistas.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "míting",
-     "significat": "Acte públic on un partit explica les seves propostes."
-    },
-    {
-     "paraula": "jornada de reflexió",
-     "significat": "Dia abans de votar sense campanya, perquè cadascú decideixi."
-    }
-   ],
-   "pregunta": "Quin dia són les eleccions generals?",
-   "resposta": "Diumenge 29 de novembre.",
-   "quiz": [
-    {
-     "pregunta": "Què va passar divendres?",
-     "opcions": [
-      "Va acabar la campanya electoral",
-      "Es van fer les votacions",
-      "Es van tancar els col·legis"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quantes persones hi havia a la Caja Mágica, segons el PSOE?",
-     "opcions": [
-      "3.000",
-      "13.000",
-      "30.000"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Per què hi ha un dia de reflexió?",
-     "opcions": [
-      "Perquè la gent pugui pensar el seu vot",
-      "Perquè no hi ha feina",
-      "Per descomptar vots"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261128-02",
-   "categoria": "politica",
-   "categoria_nom": "Política",
-   "ambit": "Espanya",
-   "titol": "Brussel·les i el requisit de residència per als pisos",
-   "text": "Un comissari europeu ha dit que una llei valenciana vulnera el dret de la Unió Europea. És la llei que aplica la «prioritat nacional» a l'accés als pisos de protecció oficial. Demana 10 anys d'empadronament, és a dir, de residència registrada.\n\nEl comissari Magnus Brunner ho ha escrit en resposta a l'eurodiputat Vicent Marzà, de Compromís. Brunner recorda que, segons el tribunal de justícia europeu, un país no pot exigir més de cinc anys de residència als estrangers de fora de la UE.\n\nMarzà diu que això «tindrà conseqüències». El Govern espanyol, per la seva banda, ha presentat un recurs al Tribunal Constitucional contra la llei. Diu que va contra el principi d'igualtat. La mesura la van introduir el PP i Vox.",
-   "paraules": 122,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/politica/ue-afirma-prioritat-nacional-vulnera-dret-comunitari-l-acces-l-habitatge_1_5924778.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "empadronament",
-     "significat": "Inscripció oficial d'una persona al municipi on viu."
-    },
-    {
-     "paraula": "recurs",
-     "significat": "Demanda perquè un tribunal revisi una llei."
-    }
-   ],
-   "pregunta": "Quants anys de residència diu Brunner que no es poden superar?",
-   "resposta": "Cinc anys.",
-   "quiz": [
-    {
-     "pregunta": "Qui és Magnus Brunner?",
-     "opcions": [
-      "Un comissari europeu",
-      "Un jugador de futbol",
-      "Un alcalde valencià"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quants anys d'empadronament demana la llei valenciana?",
-     "opcions": [
-      "Cinc",
-      "Deu",
-      "Vint"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Per què ha fet un recurs el Govern espanyol?",
-     "opcions": [
-      "Diu que va contra la igualtat",
-      "Vol pujar els impostos",
-      "Vol canviar el nom de la llei"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261128-03",
-   "categoria": "economia",
-   "categoria_nom": "Economia",
-   "ambit": "Espanya",
-   "titol": "Les pensions pujaran un 3,5% el 2027",
-   "text": "Les pensions contributives pujaran un 3,5% l'any 2027. Aquesta xifra es coneix després de saber la inflació de novembre, que va ser del 4,1%. La inflació és la pujada general dels preus.\n\nLa pujada es calcula amb la mitjana dels preus de desembre a novembre. Així, les pensions no perden valor. Les cobraran uns 9,6 milions de persones. Una pensió mitjana de jubilació rebrà 774,5 euros més a l'any.\n\nLes pensions mínimes i les no contributives pujaran més, entre un 8,8% i un 14,2%. El Govern vol aprovar la pujada definitiva el 15 de desembre, quan es publiqui la inflació final. Els pensionistes ho notaran al gener.",
-   "paraules": 107,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/economia/macroeconomia/inflacio-creix-4-9-novembre-pensions-pujaran-3-5_1_5924645.html"
-    },
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/economia/20261127/11694722/pensiones-subiran-3-5-2027.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "inflació",
-     "significat": "Pujada general dels preus."
-    },
-    {
-     "paraula": "pensió contributiva",
-     "significat": "Pensió que cobra qui ha cotitzat durant els anys de feina."
-    }
-   ],
-   "pregunta": "Quant pujaran les pensions contributives el 2027?",
-   "resposta": "Un 3,5%.",
-   "quiz": [
-    {
-     "pregunta": "Quina dada decideix la pujada de les pensions?",
-     "opcions": [
-      "La inflació",
-      "La temperatura",
-      "Les vendes de Nadal"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quantes persones cobraran la pujada?",
-     "opcions": [
-      "Uns 9,6 milions",
-      "Uns 96.000",
-      "Uns 960 milions"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Per què es fa aquesta pujada?",
-     "opcions": [
-      "Perquè les pensions no perdin valor",
-      "Perquè hi ha eleccions",
-      "Perquè baixen els preus"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261128-04",
-   "categoria": "economia",
-   "categoria_nom": "Economia",
-   "ambit": "Món",
-   "titol": "França entra en recessió tècnica",
-   "text": "L'economia de França ha entrat oficialment en recessió tècnica. L'institut d'estadística francès, l'Insee, ha revisat les dades. El tercer trimestre l'economia va caure un 0,2%.\n\nAmb el primer i el segon trimestre, ja són tres períodes seguits amb números negatius. N'hi ha prou amb dos per parlar de recessió. França és la segona economia d'Europa.\n\nEl ministre d'Economia, Roland Lescure, ho atribueix als preus de l'energia, a la calor i la sequera de l'estiu i a la incertesa política. Diu que l'economia pot tornar a créixer en els propers trimestres. El Govern esperava un creixement del 0,5% per al 2026, però ara costarà d'assolir. L'agència S&P va mantenir la nota de França, amb perspectiva negativa.",
-   "paraules": 115,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/economia/20261127/11694757/recesion-francia-pib-tercer-trimestre-2026.html"
+     "enllac": "https://www.lavanguardia.com/politica/20261129/11695857/guia-seguir-recuento-electoral-ley-d-hondt-umbral-46-mayoria-absoluta.html"
     },
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/economia/macroeconomia/franca-entra-recessio_1_5924850.html"
+     "enllac": "https://www.ara.cat/politica/guia-jutjar-resultat-partit-29-n_1_5925244.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "recessió tècnica",
-     "significat": "Quan l'economia es fa més petita durant dos trimestres seguits o més."
+     "paraula": "Majoria absoluta",
+     "significat": "Més de la meitat dels diputats, necessària per decidir sense altres ajuts."
     },
     {
-     "paraula": "trimestre",
-     "significat": "Període de tres mesos."
+     "paraula": "Llei d'Hondt",
+     "significat": "Fórmula matemàtica que reparteix els escons segons els vots."
+    },
+    {
+     "paraula": "Investidura",
+     "significat": "Votació del Congrés per escollir el president del Govern."
     }
    ],
-   "pregunta": "Quant va caure l'economia francesa el tercer trimestre?",
-   "resposta": "Un 0,2%.",
+   "pregunta": "Quants diputats calen per tenir majoria absoluta?",
+   "resposta": "176.",
    "quiz": [
     {
-     "pregunta": "Què ha passat a França?",
+     "pregunta": "Quin dia són les eleccions generals?",
      "opcions": [
-      "Ha entrat en recessió tècnica",
-      "Ha guanyat un premi",
-      "Ha canviat de moneda"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quants trimestres negatius porta França?",
-     "opcions": [
-      "Un",
-      "Dos",
-      "Tres"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Què atribueix el ministre Lescure a la situació?",
-     "opcions": [
-      "Als preus de l'energia i la incertesa",
-      "A una vaga de metges",
-      "A massa turisme"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261128-05",
-   "categoria": "medi_ambient",
-   "categoria_nom": "Medi ambient",
-   "ambit": "Catalunya",
-   "titol": "El Priorat, millor paisatge d'Europa",
-   "text": "El Consell d'Europa ha donat el primer premi als seus Premis del Paisatge al paisatge cultural Priorat-Montsant-Siurana, a Catalunya. És la novena edició d'aquests premis, que es fan cada dos anys des del 2008.\n\nÉs el primer paisatge cultural d'Espanya que guanya el premi. Abans, Espanya només havia rebut mencions d'honor.\n\nEl jurat valora una manera de gestionar el territori que fa més de 20 anys que funciona. Hi participen els 21 municipis de la comarca. El paisatge combina vinyes, oliveres i fruits secs, mantinguts per l'agricultura. Entre els projectes hi ha el Banc de Terres, que ajuda a continuar l'activitat agrícola, i un programa educatiu per a escolars.",
-   "paraules": 109,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/priorat-declarat-millor-paisatge-d-europa_1_5925071.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "paisatge cultural",
-     "significat": "Territori format per la natura i pel treball de les persones durant molts anys."
-    },
-    {
-     "paraula": "sostenible",
-     "significat": "Que es cuida de manera que pugui durar en el futur."
-    }
-   ],
-   "pregunta": "Quants municipis participen en la gestió del Priorat?",
-   "resposta": "Vint-i-un.",
-   "quiz": [
-    {
-     "pregunta": "Quin premi ha guanyat el Priorat?",
-     "opcions": [
-      "Un premi de cinema",
-      "El primer dels Premis del Paisatge",
-      "Un premi esportiu"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Qui dona el premi?",
-     "opcions": [
-      "L'ONU",
-      "El FC Barcelona",
-      "El Consell d'Europa"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Per què ha guanyat?",
-     "opcions": [
-      "Per ser el més gran",
-      "Per la seva gestió sostenible",
-      "Per tenir més turistes"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261128-06",
-   "categoria": "medi_ambient",
-   "categoria_nom": "Medi ambient",
-   "ambit": "Espanya",
-   "titol": "Ja hi ha un catàleg de 6.361 llacs del Pirineu",
-   "text": "Un equip científic ha fet per primera vegada un catàleg amb els llacs i les basses del Pirineu. Se'n coneixen 6.361. Hi ha llacs d'Espanya, Catalunya, Andorra i França.\n\nEl catàleg es diu LacusPyr i l'ha fet el centre de recerca CREAF. Dona un codi propi a cada llac, com un DNI. També recull el nom i el lloc on és.\n\nHi ha llacs de més de 100 metres de fondària i basses temporals de només dos metres quadrats. Entre les dades hi ha l'altitud, el perímetre i la fondària màxima. El científic Jordi Catalan explica que qualsevol persona interessada pot consultar-lo per saber els noms oficials i on són.",
-   "paraules": 110,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/clima-y-medio-ambiente/2026-11-28/miles-de-lagos-y-charcas-emergen-en-el-mapa-de-los-pirineos-siempre-nos-habiamos-preguntado-cuantos-habria-en-total.html"
-    },
-    {
-     "nom": "datos.gob.es",
-     "enllac": "https://datos.gob.es/es/catalogo/ea0041268-lacuspyr-un-catalogo-de-lagos-y-estanques-de-los-pirineos-traduccion-automatica"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "catàleg",
-     "significat": "Llista ordenada amb informació sobre moltes coses del mateix tipus."
-    },
-    {
-     "paraula": "fondària",
-     "significat": "Distància des de la superfície fins al fons."
-    }
-   ],
-   "pregunta": "Quants llacs i basses té el catàleg LacusPyr?",
-   "resposta": "6.361.",
-   "quiz": [
-    {
-     "pregunta": "Què han fet els científics?",
-     "opcions": [
-      "Un catàleg dels llacs del Pirineu",
-      "Una carretera nova",
-      "Un mapa de platges"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quants llacs s'han comptat?",
-     "opcions": [
-      "636",
-      "6.361",
-      "63.610"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Per a què serveix donar un codi a cada llac?",
-     "opcions": [
-      "Per identificar-lo amb un 'DNI'",
-      "Per vendre'l",
-      "Per tancar-lo"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261128-07",
-   "categoria": "successos",
-   "categoria_nom": "Successos",
-   "ambit": "Espanya",
-   "titol": "Un vaixell amb gasoil bolca davant d'Eivissa",
-   "text": "Un vaixell carregat de gasoil ha bolcat entre València i Eivissa. Hi havia por que es produís un abocament important de combustible al mar. De moment, els dipòsits del vaixell estan sencers, segons la BBC.\n\nSalvament Marítim va intervenir i les autoritats han decidit remolcar el vaixell fins al port de Cartagena. S'espera que hi arribi dilluns. Es remolcarà tal com està, girat.\n\nEl vicepresident Carlos Cuerpo ha explicat que Cartagena és l'únic port possible pel calat del vaixell, és a dir, la part que queda sota l'aigua. Cuerpo ha parlat d'onades de més de quatre metres. També ha dit que alguna acció de la tripulació podria haver influït en l'accident.",
-   "paraules": 111,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/successos/vaixell-naufragat-davant-d-eivissa-sera-remolcat-cartagena-dilluns_25_5925440.html"
-    },
-    {
-     "nom": "BBC",
-     "enllac": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "abocament",
-     "significat": "Quan un líquid, com el petroli, cau al mar o al terra."
-    },
-    {
-     "paraula": "calat",
-     "significat": "Part d'un vaixell que queda sota l'aigua."
-    }
-   ],
-   "pregunta": "A quin port remolcaran el vaixell?",
-   "resposta": "A Cartagena.",
-   "quiz": [
-    {
-     "pregunta": "Quina càrrega portava el vaixell?",
-     "opcions": [
-      "Fruita",
-      "Cotxes",
-      "Gasoil"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Quan s'espera que arribi a Cartagena?",
-     "opcions": [
-      "Dilluns",
+      "Avui, 29 de novembre",
       "Divendres",
-      "Diumenge passat"
+      "Diumenge vinent"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Per què Cartagena és l'únic port possible?",
+     "pregunta": "Quantes circumscripcions hi ha?",
      "opcions": [
-      "Perquè és més a prop",
-      "Pel calat del vaixell",
-      "Perquè hi ha festa"
+      "29",
+      "52",
+      "176"
      ],
      "correcta": 1
+    },
+    {
+     "pregunta": "Per què pot tardar el resultat si és molt ajustat?",
+     "opcions": [
+      "Es compta el vot de l'exterior",
+      "Falten paperetes",
+      "Hi ha vaga"
+     ],
+     "correcta": 0
     }
    ]
   },
   {
-   "id": "20261128-08",
+   "id": "20261129-02",
+   "categoria": "economia",
+   "categoria_nom": "Economia",
+   "ambit": "Catalunya",
+   "titol": "Puig compra el 75% de dues marques de perfum",
+   "text": "L'empresa catalana Puig ha acordat comprar el 75% d'una companyia de perfums. És el Grupo Artessence, que té les marques Parfums de Marly i Initio. Puig pagarà uns 1.200 milions d'euros.\n\nAixò valora tota la companyia en uns 1.730 milions. El fundador, Julien Sprecher, es quedarà el 25% restant. Puig ho ha comunicat a la CNMV.\n\nPuig diu que les dues marques tenen presència a Amèrica del Nord. Diu també que l'operació ajudarà el seu pla Vision 2032. És la segona gran compra de l'any: al setembre va anunciar que comprava el 50% d'Isdin que no tenia, també per uns 1.200 milions.",
+   "paraules": 102,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/economia/puig-acorda-comprar-75-parfums-marly-initio-1-200-milions-d-euros_1_5925578.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "CNMV",
+     "significat": "Organisme que vigila les empreses que cotitzen a la borsa."
+    },
+    {
+     "paraula": "Fundador",
+     "significat": "Persona que crea una empresa."
+    }
+   ],
+   "pregunta": "Quin percentatge de la companyia comprarà Puig?",
+   "resposta": "El 75%.",
+   "quiz": [
+    {
+     "pregunta": "Què ha acordat comprar Puig?",
+     "opcions": [
+      "Una companyia de perfums",
+      "Una cadena de botigues",
+      "Una fàbrica de cotxes"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quant pagarà Puig, aproximadament?",
+     "opcions": [
+      "380 milions d'euros",
+      "1.200 milions d'euros",
+      "1.730 milions d'euros"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Qui es quedarà el 25% restant?",
+     "opcions": [
+      "Isdin",
+      "La CNMV",
+      "Julien Sprecher"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261129-03",
+   "categoria": "economia",
+   "categoria_nom": "Economia",
+   "ambit": "Espanya",
+   "titol": "Noves regles perquè les empreses siguin clares amb els sous",
+   "text": "El govern espanyol ha aprovat aquesta setmana un decret per fer més transparents els sous. Vol reduir la diferència de sou entre homes i dones. El decret aplica dues directives europees.\n\nLes empreses hauran de tenir apuntats els sous mitjans per sexe i grup de feina. Si en una empresa de més de 100 treballadors la diferència entre homes i dones passa del 5%, hauran de justificar que no és discriminatòria.\n\nEls treballadors podran demanar per escrit informació sobre el seu sou i els sous mitjans. Rebran la resposta en un màxim de dos mesos. A més, les ofertes de feina hauran d'incloure el sou inicial.",
+   "paraules": 106,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/economia/mercat-laboral/cal-noves-mesures-transparencia-salarial_1_5925199.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Decret",
+     "significat": "Norma que aprova el govern."
+    },
+    {
+     "paraula": "Directiva europea",
+     "significat": "Norma de la Unió Europea que els països han d'aplicar."
+    },
+    {
+     "paraula": "Bretxa salarial",
+     "significat": "Diferència de sou entre homes i dones."
+    }
+   ],
+   "pregunta": "Quant de temps tindran les empreses per respondre un treballador que demana informació?",
+   "resposta": "Un màxim de dos mesos.",
+   "quiz": [
+    {
+     "pregunta": "Què vol reduir el decret?",
+     "opcions": [
+      "La jornada laboral",
+      "La diferència de sou entre homes i dones",
+      "El nombre d'ofertes de feina"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "A partir de quin percentatge de diferència s'ha de justificar?",
+     "opcions": [
+      "Del 5%",
+      "Del 50%",
+      "Del 100%"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Què hauran d'incloure les ofertes de feina?",
+     "opcions": [
+      "El nom del cap",
+      "L'horari de dinar",
+      "El sou inicial"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261129-04",
    "categoria": "esports",
    "categoria_nom": "Esports",
    "ambit": "Espanya",
-   "titol": "Marc Márquez anuncia que es retira del MotoGP",
-   "text": "El pilot Marc Márquez ha anunciat que es retira. La seva última cursa serà el Gran Premi de València, a Cheste. Ho va explicar divendres 27 de novembre.\n\nMárquez té 33 anys i va néixer a Cervera. Ha guanyat 10 mundials, 8 d'ells al MotoGP. Aquest 2026 ha tornat a ser campió.\n\nEl pilot diu que ha començat a tenir por. No és por a la velocitat, sinó a una lesió que afecti la seva vida personal i professional. Va prendre la decisió fa unes setmanes, però la va mantenir en secret per lluitar pel títol. Només ho sabia el seu germà Àlex. Corre a Ducati, després de passar per Honda.",
-   "paraules": 111,
+   "titol": "L'Alabès guanya 1-2 al Reial Madrid al Bernabéu",
+   "text": "El Deportivo Alabès ha guanyat 1-2 al Reial Madrid a l'estadi Santiago Bernabéu, a la Lliga. Els gols de l'Alabès els han marcat Toni Martínez, al minut 22, i Ángel Pérez, al minut 60.\n\nKylian Mbappé va marcar l'1-2 al minut 69. L'Alabès va defensar amb cinc jugadors al darrere i el Madrid no va aconseguir empatar. El migcampista Jude Bellingham va ser expulsat en rebre la segona targeta groga.\n\nAmb aquest resultat, el Barça pot ampliar fins a sis punts el seu avantatge a la classificació si guanya. Aquest diumenge juga contra el Deportivo de la Corunya, a Riazor.",
+   "paraules": 100,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/esports/futbol/madrid-juga-foc-l-alabes-s-acaba-cremant_1_5926664.html"
+    },
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/deportes/real-madrid/20261128/11695995/alaves-sorprende-plan-perfecto-real-madrid-desquiciado.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Expulsat",
+     "significat": "Jugador que ha de sortir del camp abans d'acabar el partit."
+    },
+    {
+     "paraula": "Classificació",
+     "significat": "Llista que ordena els equips segons els punts."
+    }
+   ],
+   "pregunta": "Qui ha marcat el gol del Reial Madrid?",
+   "resposta": "Kylian Mbappé.",
+   "quiz": [
+    {
+     "pregunta": "Quin ha estat el resultat del partit?",
+     "opcions": [
+      "2-1 per al Madrid",
+      "1-2 per a l'Alabès",
+      "0-0"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Qui va marcar el primer gol de l'Alabès?",
+     "opcions": [
+      "Toni Martínez",
+      "Mbappé",
+      "Bellingham"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Contra qui juga el Barça aquest diumenge?",
+     "opcions": [
+      "L'Alabès",
+      "El Girona",
+      "El Deportivo de la Corunya"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261129-05",
+   "categoria": "esports",
+   "categoria_nom": "Esports",
+   "ambit": "Catalunya",
+   "titol": "Marc Márquez anuncia que es retira de MotoGP",
+   "text": "El pilot Marc Márquez ha anunciat que es retira de MotoGP. La seva última cursa serà la de València. Ho ha dit divendres al circuit de Xest, primer amb un vídeo i després en una roda de premsa.\n\nMárquez, de Cervera, va guanyar fa una setmana el seu desè Mundial, el vuitè a MotoGP. Diu que va prendre la decisió després de la cursa de Motegi, al Japó. Només ho sabia el seu germà Àlex. Havia renovat amb Ducati per dues temporades més, però la decisió ja estava presa.\n\nEls mecànics de Ducati el van aplaudir. Ha explicat: “Ho he donat tot”. Va callar fins ara perquè anunciar-ho li hauria pres energia per lluitar pel títol.",
+   "paraules": 116,
    "minuts": 1,
    "fonts": [
     {
      "nom": "Ara",
      "enllac": "https://www.ara.cat/esports/motor/motogp/marc-marquez-retira-motogp_1_5924753.html"
-    },
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/deportes/2026-11-27/marc-marquez-anuncia-su-retirada-de-la-competicion.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "retirar-se",
-     "significat": "Deixar la competició de manera definitiva."
+     "paraula": "MotoGP",
+     "significat": "El campionat del món de motos més important."
     },
     {
-     "paraula": "mundial",
-     "significat": "Campionat que guanya el millor pilot de l'any."
+     "paraula": "Roda de premsa",
+     "significat": "Trobada on una persona respon preguntes dels periodistes."
     }
    ],
-   "pregunta": "Quina serà l'última cursa de Márquez?",
-   "resposta": "El Gran Premi de València.",
+   "pregunta": "Quina serà l'última cursa de Marc Márquez a MotoGP?",
+   "resposta": "La de València.",
    "quiz": [
     {
-     "pregunta": "Què ha anunciat Márquez?",
+     "pregunta": "Què ha anunciat Marc Márquez?",
      "opcions": [
-      "Que es retira del MotoGP",
       "Que canvia d'equip",
-      "Que es casa"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quants mundials ha guanyat?",
-     "opcions": [
-      "Cinc",
-      "Deu",
-      "Vint"
+      "Que es retira de MotoGP",
+      "Que farà una pausa d'un any"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Per què es retira?",
+     "pregunta": "Quants Mundials ha guanyat en total?",
      "opcions": [
-      "Té por d'una lesió greu",
-      "Vol viure a França",
-      "No té moto"
+      "Deu",
+      "Vuit",
+      "Set"
      ],
      "correcta": 0
+    },
+    {
+     "pregunta": "Per què va callar la decisió fins ara?",
+     "opcions": [
+      "Per sorpresa dels fans",
+      "Perquè no estava segur",
+      "Perquè volia tenir energia per lluitar pel títol"
+     ],
+     "correcta": 2
     }
    ]
   },
   {
-   "id": "20261128-09",
-   "categoria": "esports",
-   "categoria_nom": "Esports",
-   "ambit": "Catalunya",
-   "titol": "La Jean Bouin reunirà 21.000 corredors a Montjuïc",
-   "text": "Aquest diumenge es corre a Barcelona la 103a edició de la Jean Bouin. És la cursa sobre asfalt més antiga de l'Estat. S'hi reuniran uns 21.000 corredors a Montjuïc.\n\nHi ha 17 curses per a tota la família. A les 10.00 hores surten les proves populars de 5 i 10 quilòmetres, a l'avinguda de Maria Cristina. La de 5 quilòmetres acaba a l'Arc de Triomf, on va acabar la primera edició, el 1920.\n\nA les 12.00 correrà l'elit, amb 25 atletes. Entre ells hi ha Adam Maijó, guanyador de l'edició passada. A les 13.05 hi haurà deu curses infantils amb uns 2.000 escolars.",
-   "paraules": 103,
+   "id": "20261129-06",
+   "categoria": "successos",
+   "categoria_nom": "Successos",
+   "ambit": "Espanya",
+   "titol": "Evacuen 84 passatgers d'un tren aturat a Navarra",
+   "text": "La Policia Foral de Navarra ha evacuat 84 passatgers d'un tren que es va quedar aturat sense electricitat. Va passar dissabte al matí, prop d'Aldaba. El tren anava cap a Vitòria.\n\nEs va rebre l'avís que el tren s'havia aturat i que hi havia una lleugera olor de fum. El servei d'emergències SOS Navarra va enviar bombers i patrulles. També va col·laborar la Guàrdia Civil.\n\nEls agents van portar els viatgers amb furgonetes a la guarderia de Zuasti, on van estar a recer del fred. Els bombers van revisar el tren i no van trobar problemes greus. Després, els passatgers van continuar amb autobusos de Renfe.",
+   "paraules": 106,
    "minuts": 1,
    "fonts": [
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/deportes/20261128/11695275/clasica-jean-bouin-congregara-domingo-montjuic-21-000-atletas.html"
+     "enllac": "https://www.lavanguardia.com/local/navarra/20261128/11695818/evacuados-84-pasajeros-tren-detenido-aldaba-cortado-circulacion-sentido-vitoria.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "elit",
-     "significat": "Els millors atletes, que competeixen a màxim nivell."
+     "paraula": "Evacuar",
+     "significat": "Treure les persones d'un lloc per protegir-les."
     },
     {
-     "paraula": "edició",
-     "significat": "Cada vegada que es celebra una cursa o un festival."
+     "paraula": "Comboi",
+     "significat": "Un tren amb els seus vagons."
     }
    ],
-   "pregunta": "Quants corredors participaran a la Jean Bouin?",
-   "resposta": "Uns 21.000.",
+   "pregunta": "On van portar els passatgers?",
+   "resposta": "A la guarderia de Zuasti.",
    "quiz": [
     {
-     "pregunta": "Quina cursa es fa diumenge?",
+     "pregunta": "Quants passatgers van ser evacuats?",
      "opcions": [
-      "La Jean Bouin",
-      "La Cursa del Mar",
-      "El Tour de França"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quants escolars correran?",
-     "opcions": [
-      "Uns 200",
-      "Uns 2.000",
-      "Uns 20.000"
+      "48",
+      "84",
+      "100"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "On acaba la cursa de 5 km?",
+     "pregunta": "Cap a quina ciutat anava el tren?",
      "opcions": [
-      "A l'Arc de Triomf",
-      "Al port",
-      "A la Sagrada Família"
+      "Vitòria",
+      "Pamplona",
+      "Bilbao"
      ],
      "correcta": 0
+    },
+    {
+     "pregunta": "Com van continuar el viatge els passatgers?",
+     "opcions": [
+      "En taxi",
+      "A peu",
+      "Amb autobusos de Renfe"
+     ],
+     "correcta": 2
     }
    ]
   },
   {
-   "id": "20261128-10",
+   "id": "20261129-07",
+   "categoria": "successos",
+   "categoria_nom": "Successos",
+   "ambit": "Espanya",
+   "titol": "Recuperen una talla romànica robada fa 47 anys",
+   "text": "La Policia Nacional ha recuperat la Verge de Meoz, una talla romànica robada fa 47 anys. És una figura de fusta del segle XIII, de 54 centímetres. Era a l'església de Meoz, un poble navarrès d'uns 15 habitants.\n\nVa desaparèixer el 1979. L'havia robat Erik el Belga, un lladre d'obres d'art que va morir el 2020. Després va passar per antiquaris i fires d'art d'Europa.\n\nFa poc la van veure al catàleg digital del museu The Auckland Project, a Anglaterra. Els experts van comparar fotos antigues i el museu no va posar cap objecció a tornar-la. Patrimoni Nacional decidirà si la cedeix a la catedral de Pamplona, com vol Navarra.",
+   "paraules": 110,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/local/madrid/20261128/11695671/destierro-virgen-meoz-talla-romanica-robada-47-anos.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Talla",
+     "significat": "Escultura feta de fusta."
+    },
+    {
+     "paraula": "Romànic",
+     "significat": "Estil d'art de l'Edat Mitjana."
+    },
+    {
+     "paraula": "Antiquari",
+     "significat": "Persona que compra i ven objectes antics."
+    }
+   ],
+   "pregunta": "On van veure la talla fa poc?",
+   "resposta": "Al catàleg digital del museu The Auckland Project.",
+   "quiz": [
+    {
+     "pregunta": "Quants anys feia que la talla estava robada?",
+     "opcions": [
+      "27",
+      "47",
+      "74"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "De quin material és la talla?",
+     "opcions": [
+      "Fusta",
+      "Pedra",
+      "Metall"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Què decidirà Patrimoni Nacional?",
+     "opcions": [
+      "Si es ven",
+      "Si es torna al lladre",
+      "Si la cedeix a la catedral de Pamplona"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261129-08",
    "categoria": "ciencia",
    "categoria_nom": "Ciència i tecnologia",
    "ambit": "Món",
-   "titol": "La sonda BepiColombo arriba a Mercuri amb un contratemps",
-   "text": "La sonda europea BepiColombo ja gira al voltant de Mercuri després de vuit anys de viatge. Però l'arribada no va sortir com estava previst.\n\nEls motors s'havien d'encendre 37 minuts per frenar la nau. Es van apagar abans d'hora i la sonda va entrar en mode segur. Cinc hores i mitja després, es va confirmar que havia entrat en òrbita.\n\nLa nau només va fer el 77% del canvi de velocitat previst. Ara triga unes 75 hores a fer una volta, no 58. L'error va ser una interacció imprevista entre dues funcions informàtiques. L'ESA i Airbus el van trobar en dos dies. Les noves maniobres s'han d'acabar abans del 7 de desembre. El 9 de desembre se separaran dos orbitadors, l'europeu i el japonès.",
-   "paraules": 124,
+   "titol": "Autoritzen SpaceX a posar un milió de satèl·lits",
+   "text": "Els Estats Units han autoritzat SpaceX a posar en òrbita fins a un milió de satèl·lits. Serien centres de dades per a la intel·ligència artificial. Ara n'hi ha uns 19.000 al voltant de la Terra.\n\nL'organisme FCC va aprovar el pla el 25 de novembre. SpaceX hauria de tenir el primer satèl·lit operatiu el 2033 i acabar el 2040. Encara no s'ha demostrat que sigui possible.\n\nEls astrònoms avisen que tants satèl·lits poden deixar ratlles a les imatges dels telescopis. El president d'una associació d'astrònoms diu que la nit podria tenir més satèl·lits visibles que estrelles. Abans, SpaceX ha de presentar un pla contra la brossa espacial.",
+   "paraules": 107,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/ciencia/20261129/11695823/spacex-obtiene-permiso-lanzar-millon-satelites-espacio.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Òrbita",
+     "significat": "Camí que fa un objecte al voltant de la Terra."
+    },
+    {
+     "paraula": "Centre de dades",
+     "significat": "Lloc amb molts ordinadors que guarden informació."
+    },
+    {
+     "paraula": "Brossa espacial",
+     "significat": "Restes de satèl·lits i coets que giren per l'espai."
+    }
+   ],
+   "pregunta": "Per a què serien els satèl·lits?",
+   "resposta": "Per fer de centres de dades per a la intel·ligència artificial.",
+   "quiz": [
+    {
+     "pregunta": "Quants satèl·lits s'han autoritzat?",
+     "opcions": [
+      "Fins a un milió",
+      "Fins a 19.000",
+      "Fins a 100.000"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quan hauria d'acabar el desplegament?",
+     "opcions": [
+      "El 2033",
+      "El 2035",
+      "El 2040"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Què avisen els astrònoms?",
+     "opcions": [
+      "Que costaran massa",
+      "Que deixaran ratlles a les imatges",
+      "Que no es veuran mai"
+     ],
+     "correcta": 1
+    }
+   ]
+  },
+  {
+   "id": "20261129-09",
+   "categoria": "ciencia",
+   "categoria_nom": "Ciència i tecnologia",
+   "ambit": "Món",
+   "titol": "La sonda BepiColombo ja orbita Mercuri",
+   "text": "La sonda europea i japonesa BepiColombo ja gira al voltant de Mercuri, després de vuit anys de viatge. L'entrada en òrbita va tenir un problema.\n\nHavia de frenar durant 37 minuts, però els motors es van apagar abans d'hora. La sonda es va posar en mode segur. Cinc hores i mitja després, els controladors van confirmar que havia entrat en òrbita.\n\nVa aconseguir el 77% del canvi de velocitat previst. Ara triga unes 75 hores a fer una volta, i no 58. L'Agència Espacial Europea ha trobat l'error: dues funcions informàtiques es van molestar entre elles. Les maniobres per corregir-ho han d'acabar abans del 7 de desembre.",
+   "paraules": 107,
    "minuts": 1,
    "fonts": [
     {
@@ -556,212 +499,155 @@
    ],
    "glossari": [
     {
-     "paraula": "òrbita",
-     "significat": "Camí circular que fa un objecte al voltant d'un planeta."
+     "paraula": "Sonda",
+     "significat": "Nau espacial sense persones que explora l'espai."
     },
     {
-     "paraula": "sonda",
-     "significat": "Nau espacial sense persones per explorar l'espai."
+     "paraula": "Mode segur",
+     "significat": "Estat en què una nau s'atura per protegir-se."
     }
    ],
-   "pregunta": "Quant de temps va durar el viatge de la sonda?",
+   "pregunta": "Quants anys ha trigat la sonda a arribar a Mercuri?",
    "resposta": "Vuit anys.",
    "quiz": [
     {
      "pregunta": "Quin planeta explora BepiColombo?",
      "opcions": [
+      "Mercuri",
       "Mart",
-      "Júpiter",
-      "Mercuri"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Quantes hores triga ara a fer una volta?",
-     "opcions": [
-      "Unes 58",
-      "Unes 75",
-      "Unes 37"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Per què va anar malament la frenada?",
-     "opcions": [
-      "Un error informàtic va apagar els motors",
-      "Es van acabar les piles",
-      "Un meteorit la va tocar"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261128-11",
-   "categoria": "ciencia",
-   "categoria_nom": "Ciència i tecnologia",
-   "ambit": "Món",
-   "titol": "Què són les crisis d'absència de Musiala",
-   "text": "El futbolista Jamal Musiala, del Bayern, s'ha desmaiat alguna vegada durant els partits. L'agost passat va explicar que són crisis d'absència. No tenen causa al cor, sinó al cervell.\n\nLes crisis d'absència són un tipus de crisi epilèptica. Duren entre cinc i trenta segons. La persona perd el coneixement de sobte. Després sol poder continuar el que feia. Hi ha medicaments per reduir-les.\n\nSegons La Vanguardia, no suposen un risc per a la vida i Musiala pot seguir jugant a futbol. Normalment comencen a la infantesa o l'adolescència. En el seu cas van començar l'abril del 2025, amb 22 anys. El jugador diu que rep un bon tractament i que se sent optimista.",
-   "paraules": 113,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/ciencia/20261127/11694301/que-le-pasa-musiala-trastorno-neurologico-impide-jugar-futbol.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "neurològic",
-     "significat": "Relacionat amb el cervell i els nervis."
-    },
-    {
-     "paraula": "epilèptic",
-     "significat": "De l'epilèpsia, una malaltia que provoca crisis per l'activitat elèctrica del cervell."
-    }
-   ],
-   "pregunta": "Quant duren les crisis d'absència?",
-   "resposta": "Entre cinc i trenta segons.",
-   "quiz": [
-    {
-     "pregunta": "Quin tipus de problema té Musiala?",
-     "opcions": [
-      "Als genolls",
-      "Neurològic, no del cor",
-      "De vista"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quan van començar les seves crisis?",
-     "opcions": [
-      "Abril del 2025",
-      "Agost del 2020",
-      "Desembre del 2026"
+      "Venus"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Pot seguir jugant a futbol?",
+     "pregunta": "Quant havien de frenar els motors?",
      "opcions": [
-      "No, ha de deixar-ho",
-      "Només a l'estiu",
-      "Sí, no suposen risc vital"
+      "37 minuts",
+      "77 minuts",
+      "75 minuts"
      ],
-     "correcta": 2
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quin va ser el motiu del problema?",
+     "opcions": [
+      "Falta de combustible",
+      "Un error entre dues funcions informàtiques",
+      "Un xoc amb un asteroide"
+     ],
+     "correcta": 1
     }
    ]
   },
   {
-   "id": "20261128-12",
+   "id": "20261129-10",
    "categoria": "cultura",
    "categoria_nom": "Cultura",
-   "ambit": "Catalunya",
-   "titol": "Barcelona dona la Medalla d'Or a Sónar i a Ros-Marbà",
-   "text": "L'Ajuntament de Barcelona atorgarà la Medalla d'Or al Mèrit Cultural a quatre persones. Ho ha decidit el ple municipal, per unanimitat de tots els grups.\n\nTres són Ricard Robles, Enric Palau i Sergio Caballero, fundadors del festival Sónar. El consistori destaca la seva contribució extraordinària a la innovació cultural i a la projecció internacional de Barcelona. També valora que han creat un model únic.\n\nEl quart premiat és Antoni Ros-Marbà, director d'orquestra, compositor i pedagog. El premi reconeix la seva carrera, la promoció de la música catalana a l'estranger i la formació de joves músics. En el mateix ple, la Medalla d'Or al Mèrit Científic va ser per Josep Amat i l'Agrupació Astronòmica de Barcelona.",
+   "ambit": "Món",
+   "titol": "Comença la fira del llibre de Guadalajara",
+   "text": "La Fira Internacional del Llibre (FIL) de Guadalajara, a Mèxic, s'ha inaugurat. És la fira més gran del món en llengua espanyola. Aquest any, Itàlia és el país convidat d'honor.\n\nHi passaran 900 autors, com Salman Rushdie i Siri Hustvedt. S'esperen més de 900.000 visitants. Hi ha 2.600 editorials de 60 països i es faran unes 3.000 activitats.\n\nEl pavelló italià ocupa 1.200 metres quadrats i té 43 editorials. Itàlia porta 58 autors, encapçalats per Alessandro Baricco. El programa recorda també autors clàssics com Umberto Eco, Dario Fo, Petrarca i Dante. El ministre de Cultura italià, Alessandro Giuli, hi és present. A la inauguració va parlar l'escriptora nicaragüenca Gioconda Belli, premi FIL en Llengües Romàniques.",
    "paraules": 115,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/cultura/barcelona-atorga-medalla-d-or-merit-cultural-antoni-ros-marba-fundadors-sonar_25_5924877.html"
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/cultura/20261129/11695998/feria-internacional-libro-guadalajara-italia.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "consistori",
-     "significat": "Conjunt de persones que governen un ajuntament."
+     "paraula": "Editorial",
+     "significat": "Empresa que publica llibres."
     },
     {
-     "paraula": "pedagog",
-     "significat": "Persona que ensenya i s'ocupa de l'educació."
+     "paraula": "País convidat d'honor",
+     "significat": "País protagonista d'una fira, amb un espai especial."
     }
    ],
-   "pregunta": "Qui va fundar el festival Sónar?",
-   "resposta": "Ricard Robles, Enric Palau i Sergio Caballero.",
+   "pregunta": "Quin país és el convidat d'honor a la FIL?",
+   "resposta": "Itàlia.",
    "quiz": [
     {
-     "pregunta": "Qui dona la medalla?",
+     "pregunta": "On es fa la FIL?",
      "opcions": [
-      "El Govern d'Espanya",
-      "L'Ajuntament de Barcelona",
-      "La Unió Europea"
+      "A Madrid",
+      "A Guadalajara, a Mèxic",
+      "A Barcelona"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quantes persones reben la Medalla d'Or al Mèrit Cultural?",
+     "pregunta": "Quantes editorials hi ha?",
      "opcions": [
-      "Dues",
-      "Quatre",
-      "Deu"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Què ha fet Antoni Ros-Marbà per a la música catalana?",
-     "opcions": [
-      "L'ha promoguda a l'estranger",
-      "L'ha prohibida",
-      "Ha tancat teatres"
+      "2.600",
+      "900",
+      "60"
      ],
      "correcta": 0
+    },
+    {
+     "pregunta": "Qui encapçala els autors italians?",
+     "opcions": [
+      "Salman Rushdie",
+      "Gioconda Belli",
+      "Alessandro Baricco"
+     ],
+     "correcta": 2
     }
    ]
   },
   {
-   "id": "20261128-13",
+   "id": "20261129-11",
    "categoria": "cultura",
    "categoria_nom": "Cultura",
    "ambit": "Catalunya",
-   "titol": "La Sant Andreu Jazz Band fa 20 anys",
-   "text": "La Sant Andreu Jazz Band celebra 20 anys. El Festival de Jazz de Barcelona l'ha triada per al seu Retrat d'Artista. L'últim concert del homenatge serà el 23 de desembre al Palau de la Música.\n\nLa va fundar l'any 2007 el músic i professor Joan Chamorro. Va ser la primera big band amb nens i joves, des dels 8 fins als 18 anys. Abans no n'hi havia cap així.\n\nLa banda va començar lligada a una escola pública i des del 2012 és independent. Assaja a la seva pròpia casa, la Jazzhouse. Es finança amb concerts, visites al canal de YouTube i discos. Només de la col·lecció «Joan Chamorro presenta» s'han publicat més de 25 títols. Toca sovint amb artistes de primer nivell.",
-   "paraules": 123,
+   "titol": "Pare i fill pallassos actuen junts per primera vegada",
+   "text": "Blaï Mateu i el seu pare, Tortell Poltrona, han estrenat un espectacle junts. Es diu «A la recerca de ‘Qui soc?’» i s'ha estrenat al Festival Temporada Alta. És la primera vegada que treballen junts des que Blaï va marxar de casa.\n\nTortell Poltrona és un pallasso del Circ Cric. Blaï Mateu va fundar a França la companyia Baró d'Evel. L'obra es presenta com un laboratori de creació, una peça viva que pot canviar amb el temps. Barreja pallassos i arts plàstiques.\n\nAls primers números, entren en joc l'argila i les pintures, i els dos es pinten l'un a l'altre. Al final, vestits de pallassos, fan de nou dos números famosos de Poltrona.",
+   "paraules": 113,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/cultura/20261128/11695189/sant-andreu-jazz-band-como-convertir-ensenanza-arte.html"
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/cultura/blai-mateu-tortell-poltrona-pare-fill-regalen-homenatge-conjunt_1_5924881.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "big band",
-     "significat": "Orquestra de jazz amb molts instruments de vent."
+     "paraula": "Pallasso",
+     "significat": "Artista de circ que fa riure amb gestos i disfresses."
     },
     {
-     "paraula": "homenatge",
-     "significat": "Acte per reconèixer una persona o un grup."
+     "paraula": "Argila",
+     "significat": "Terra humida que es pot modelar."
     }
    ],
-   "pregunta": "Qui va fundar la Sant Andreu Jazz Band?",
-   "resposta": "Joan Chamorro.",
+   "pregunta": "Com es diu l'espectacle?",
+   "resposta": "«A la recerca de ‘Qui soc?’».",
    "quiz": [
     {
-     "pregunta": "Quants anys fa la banda?",
+     "pregunta": "Qui actua junt en aquest espectacle?",
      "opcions": [
-      "Cinquanta",
-      "Cinc",
-      "Vint"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "De quines edats són els membres?",
-     "opcions": [
-      "Només adults",
-      "De 8 a 18 anys",
-      "De 30 a 40 anys"
+      "Dos germans",
+      "Pare i fill",
+      "Dos amics"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "On assaja la banda?",
+     "pregunta": "En quin festival s'ha estrenat?",
      "opcions": [
-      "A la Jazzhouse",
-      "Al Camp Nou",
-      "A l'escola de ball"
+      "Sónar",
+      "Grec",
+      "Temporada Alta"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Quins materials surten als primers números?",
+     "opcions": [
+      "Argila i pintures",
+      "Paper i cola",
+      "Aigua i sabó"
      ],
      "correcta": 0
     }
