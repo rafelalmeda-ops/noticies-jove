@@ -1,751 +1,706 @@
 {
- "data": "2026-11-30",
- "actualitzat": "2026-11-30T07:30:00+01:00",
+ "data": "2026-12-01",
+ "actualitzat": "2026-12-01T07:30:00+01:00",
  "histories": [
   {
-   "id": "20261130-01",
+   "id": "20261201-01",
    "categoria": "politica",
    "categoria_nom": "Política",
    "ambit": "Espanya",
-   "titol": "El PP guanya les eleccions generals del 29 de novembre",
-   "text": "El PP d'Alberto Núñez Feijóo ha guanyat les eleccions generals de diumenge. Ha aconseguit 132 diputats, cinc menys que el 2023.\n\nVox ha pujat dinou escons. Entre el PP i Vox sumen 184 diputats, vuit per sobre de la majoria absoluta. A més, el PP té dos diputats d'UPN, que es van presentar en coalició amb ell.\n\nEl PSOE de Pedro Sánchez ha estat el partit més votat a Catalunya i al País Basc. Al Senat, segons els resultats provisionals, el PP té majoria absoluta amb 151 escons. No arriba als 162 que calen, per exemple, per renovar de seguida el Tribunal Constitucional.",
-   "paraules": 103,
-   "minuts": 1,
+   "titol": "Pedro Sánchez dimiteix com a secretari general del PSOE",
+   "text": "Pedro Sánchez ha dimitit com a secretari general del PSOE. Ho va anunciar dilluns, un dia després de les eleccions generals del 29 de novembre, que va guanyar el PP. També ha dit que no recollirà l'acta de diputat al Congrés.\n\nSegons el PSOE, ningú no li ho havia demanat. El partit explica que Sánchez ha pres la decisió pensant en el partit. És la segona vegada que deixa aquest càrrec. La primera va ser l'1 d'octubre del 2016, fa deu anys.\n\nAra el PSOE ha de decidir com continua. Segons un titular d'El País, el partit negocia una gestora que el dirigeixi mentre no hi ha nou líder.",
    "fonts": [
     {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/politica/eleccions-generals/resultats-pp-eleccions-generals-2026-29n_1_5921719.html"
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/politica/20261201/11697464/pedro-sanchez-segundo-adios-diez-anos.html"
     },
     {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/politica/eleccions-generals/pp-revalida-majoria-absoluta-alianca-estrategica-esquerres_1_5921729.html"
+     "nom": "El País",
+     "enllac": "https://elpais.com/espana/elecciones-generales/2026-11-30/sanchez-dimite-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29-n.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "majoria absoluta",
-     "significat": "Més de la meitat dels escons d'una cambra."
+     "paraula": "Secretari general",
+     "significat": "Persona que dirigeix un partit polític."
     },
     {
-     "paraula": "escó",
-     "significat": "Seient d'un diputat o senador al Congrés o al Senat."
+     "paraula": "Gestora",
+     "significat": "Grup de persones que dirigeix un partit de manera temporal."
     }
    ],
-   "pregunta": "Quants diputats ha aconseguit el PP?",
-   "resposta": "132 diputats.",
+   "pregunta": "Quantes vegades ha deixat Sánchez el càrrec de secretari general?",
+   "resposta": "Dues: el 2016 i ara.",
    "quiz": [
     {
-     "pregunta": "Quin partit ha guanyat les eleccions generals?",
+     "pregunta": "Què ha fet Pedro Sánchez?",
      "opcions": [
-      "PSOE",
-      "PP",
-      "Vox"
+      "Dimitir com a secretari general del PSOE",
+      "Guanyar les eleccions",
+      "Crear un partit nou"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quan va deixar el càrrec per primera vegada?",
+     "opcions": [
+      "El 2010",
+      "L'1 d'octubre del 2016",
+      "El 29 de novembre"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quants diputats sumen el PP i Vox?",
+     "pregunta": "Què ha dit el PSOE sobre la seva decisió?",
      "opcions": [
-      "132",
-      "151",
-      "184"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Quants escons calen al Senat per renovar el Tribunal Constitucional?",
-     "opcions": [
-      "176",
-      "151",
-      "162"
+      "Que li ho havien exigit",
+      "Que va ser per un error",
+      "Que ningú no li ho havia demanat"
      ],
      "correcta": 2
     }
-   ]
+   ],
+   "paraules": 109,
+   "minuts": 1
   },
   {
-   "id": "20261130-02",
+   "id": "20261201-02",
    "categoria": "politica",
    "categoria_nom": "Política",
    "ambit": "Espanya",
-   "titol": "Les eleccions generals tenen una participació històrica",
-   "text": "Molta gent ha anat a votar a les eleccions generals del 29 de novembre. La participació a tot l'Estat ha arribat al 79,47%, segons les dades d'Ara de la nit electoral. És nou punts més que el 2023.\n\nÉs la segona xifra més alta de la història. La més alta va ser el 1982, amb el 79,97%. Aquell any, el PSOE va entrar per primer cop al govern espanyol.\n\nA Catalunya també hi ha hagut molta participació, fins al 77,19%. A les sis de la tarda, a Catalunya ja havien votat més de 3,7 milions de persones. Eren uns 18 punts més que a la mateixa hora fa tres anys.",
+   "titol": "El PP vol formar govern a principis de gener",
+   "text": "Després de guanyar les eleccions, el PP vol formar govern aviat. La portaveu del partit, Ester Muñoz, va dir que hi haurà nou govern «en gener, sense cap dubte».\n\nEl calendari no permet fer-ho abans. Les noves Corts es constitueixen el 23 de desembre. Després, el rei Felip VI ha de fer una ronda de consultes amb els partits. I pel mig hi ha Nadal.\n\nEl número dos del PP, Miguel Tellado, recorda que el PP ha rebut 9,3 milions de vots i Vox, 4,5 milions. Creu que els dos partits s'entendran, com ja han fet en quatre comunitats autònomes. Encara no han dit quina fórmula de govern faran servir.",
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/politica/20261201/11697458/pp-aspira-formar-gobierno-rapido-feijoo-descartar-ninguna.html"
+    },
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/politica/eleccions-generals/comenca-l-pp-vox-incognita-abascal-exigira-vicepresident_1_5928506.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Corts",
+     "significat": "El Congrés dels Diputats i el Senat junts."
+    },
+    {
+     "paraula": "Investidura",
+     "significat": "Votació en què el Congrés decideix si un candidat serà president del govern."
+    }
+   ],
+   "pregunta": "Quan diu el PP que hi haurà nou govern?",
+   "resposta": "Com a molt tard, al gener.",
+   "quiz": [
+    {
+     "pregunta": "Què vol fer el PP després de guanyar?",
+     "opcions": [
+      "Convocar noves eleccions",
+      "Formar govern aviat",
+      "Deixar la política"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quin dia es constitueixen les noves Corts?",
+     "opcions": [
+      "El 23 de desembre",
+      "El 1 de gener",
+      "El 4 de desembre"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Per què no hi pot haver govern abans de gener?",
+     "opcions": [
+      "Perquè el rei està de viatge",
+      "Perquè no hi ha diputats",
+      "Perquè primer s'han de constituir les Corts i fer les consultes"
+     ],
+     "correcta": 2
+    }
+   ],
    "paraules": 110,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/politica/eleccions-generals/participacio-historica-eleccions-segona-dada-mes-alta-generals_25_5927448.html"
-    },
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/politica/eleccions-generals/nou-record-participacio-catalunya-66-48-gairebe-18-punts-mes-respecte-2023_25_5927252.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "participació",
-     "significat": "Percentatge de persones amb dret a vot que han anat a votar."
-    }
-   ],
-   "pregunta": "Quina va ser la participació a tot l'Estat?",
-   "resposta": "El 79,47%.",
-   "quiz": [
-    {
-     "pregunta": "Quina participació hi va haver a tot l'Estat?",
-     "opcions": [
-      "68,15%",
-      "79,47%",
-      "77,19%"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quin any es va registrar la xifra més alta de la història?",
-     "opcions": [
-      "2023",
-      "1977",
-      "1982"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Quants milions de persones havien votat a Catalunya a les sis?",
-     "opcions": [
-      "Més de 3,7",
-      "Més de 7",
-      "Més de 1"
-     ],
-     "correcta": 0
-    }
-   ]
+   "minuts": 1
   },
   {
-   "id": "20261130-03",
+   "id": "20261201-03",
    "categoria": "economia",
    "categoria_nom": "Economia",
-   "ambit": "Món",
-   "titol": "Set països de l'OPEP mantindran la producció de petroli",
-   "text": "Set països de l'OPEP han decidit mantenir estable la producció de petroli durant el primer trimestre del 2027. Són l'Aràbia Saudita, Rússia, l'Iraq, Kuwait, el Kazakhstan, Algèria i Oman. Ho han anunciat aquest diumenge després d'una reunió per internet.\n\nAbans havien anunciat ajustos voluntaris de producció. Ara no els canviaran.\n\nEls països també demanen protegir les rutes marítimes, perquè l'energia pugui circular sense talls. Diuen que els preocupen els atacs contra instal·lacions d'energia. Segons La Vanguardia, el transport per mar i les assegurances costen més d'un terç del valor del petroli. El grup decidirà què fa després en la reunió del juny del 2027, o abans si el mercat ho permet.",
-   "paraules": 111,
-   "minuts": 1,
+   "ambit": "Espanya",
+   "titol": "Brussel·les aprova el darrer pagament dels fons europeus",
+   "text": "La Comissió Europea ha donat l'aprovació preliminar al setè pagament dels fons de recuperació a Espanya. Són 25.900 milions d'euros, entre ajudes i préstecs. Espanya el va demanar el 30 de setembre. És l'últim pagament d'uns fons creats per ajudar els països després de la pandèmia.\n\nBrussel·les diu que Espanya ha complert 141 de les 148 condicions. N'hi ha set que no s'han complert del tot. Una és la creació d'un registre de lobbies.\n\nAixò no vol dir que els diners ja hagin arribat. Espanya té dos mesos per presentar les seves explicacions. A més, els altres països de la Unió Europea han de revisar el pagament.",
    "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/economia/comptes-publics/brussel-aprova-darrer-pagament-espanya-dels-fons-recuperacio-25-900-m_25_5928860.html"
+    },
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/economia/20261129/11696306/opep-produccion-petroleo-2027.html"
-    },
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/economia/energia/set-membres-l-opep-decideixen-mantenir-produccio-petroli-trimestre-2027_25_5927047.html"
+     "enllac": "https://www.lavanguardia.com/economia/20261130/11697372/espana-recibe-aprobacion-preliminar-septimo-pago-fondos-europeos-25-900-millones-incumple-siete-reformas.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "OPEP",
-     "significat": "Organització de països que venen molt petroli."
+     "paraula": "Pandèmia",
+     "significat": "Malaltia que s'escampa per molts països alhora."
     },
     {
-     "paraula": "trimestre",
-     "significat": "Període de tres mesos."
+     "paraula": "Lobby",
+     "significat": "Grup que intenta influir en les decisions dels governs."
     }
    ],
-   "pregunta": "Què han decidit els set països de l'OPEP?",
-   "resposta": "Mantenir estable la producció de petroli durant el primer trimestre del 2027.",
+   "pregunta": "Quantes condicions ha complert Espanya?",
+   "resposta": "141 de 148.",
    "quiz": [
     {
-     "pregunta": "Què han decidit els set països de l'OPEP?",
+     "pregunta": "Què ha aprovat la Comissió Europea?",
      "opcions": [
-      "Mantenir la producció",
-      "Produir molt més",
-      "Deixar de vendre petroli"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quants països han fet l'anunci?",
-     "opcions": [
-      "Cinc",
-      "Set",
-      "Deu"
+      "Una nova llei",
+      "El setè pagament dels fons de recuperació",
+      "Un préstec a Espanya per construir carreteres"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Per què demanen protegir les rutes marítimes?",
+     "pregunta": "Quants milions d'euros són?",
      "opcions": [
-      "Per fer més turisme",
-      "Per vendre més barat",
-      "Perquè l'energia circuli sense talls"
+      "2.590",
+      "259.000",
+      "25.900"
      ],
      "correcta": 2
+    },
+    {
+     "pregunta": "Quant de temps té Espanya per donar explicacions?",
+     "opcions": [
+      "Dos mesos",
+      "Una setmana",
+      "Un any"
+     ],
+     "correcta": 0
     }
-   ]
+   ],
+   "paraules": 107,
+   "minuts": 1
   },
   {
-   "id": "20261130-04",
+   "id": "20261201-04",
    "categoria": "economia",
    "categoria_nom": "Economia",
-   "ambit": "Catalunya",
-   "titol": "Puig compra el 75% de dues marques de perfums",
-   "text": "L'empresa catalana de perfums Puig ha acordat comprar el 75% del Grupo Artessence. Aquest grup és el propietari de les marques Parfums de Marly i Initio Parfums Privés. Puig pagarà uns 1.200 milions d'euros.\n\nEl fundador, Julien Sprecher, es quedarà el 25% restant. Amb el temps, Puig podria acabar sent propietària de tota l'empresa. Ho ha comunicat a la CNMV, l'organisme que supervisa els mercats de valors.\n\nS'espera que Artessence vengui entre 384 i 402 milions d'euros aquest any fiscal. És la segona gran compra de Puig aquest any. El setembre va anunciar que compraria el 50% d'Isdin que no controlava, també per uns 1.200 milions.",
-   "paraules": 106,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/economia/puig-acorda-comprar-75-parfums-marly-initio-1-200-milions-d-euros_1_5925578.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "adquirir",
-     "significat": "Comprar una empresa o una part d'una empresa."
-    },
-    {
-     "paraula": "fundador",
-     "significat": "Persona que ha creat una empresa."
-    }
-   ],
-   "pregunta": "Quin percentatge d'Artessence compra Puig?",
-   "resposta": "El 75%.",
-   "quiz": [
-    {
-     "pregunta": "Què ha acordat Puig?",
-     "opcions": [
-      "Vendre Isdin",
-      "Comprar el 75% d'Artessence",
-      "Obrir una botiga nova"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quant pagarà Puig, aproximadament?",
-     "opcions": [
-      "1.200 milions d'euros",
-      "384 milions d'euros",
-      "1.730 milions d'euros"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Qui es quedarà el 25% restant?",
-     "opcions": [
-      "Marc Puig",
-      "L'empresa Esteve",
-      "Julien Sprecher"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261130-05",
-   "categoria": "medi_ambient",
-   "categoria_nom": "Medi ambient",
    "ambit": "Espanya",
-   "titol": "Un vaixell químic naufragat a Eivissa serà remolcat a Cartagena",
-   "text": "El vaixell Med Emre va naufragar dimecres a Eivissa. La marina mercant ha decidit portar-lo al port de Cartagena, perquè reuneix les condicions adequades per rebre'l.\n\nL'arribada s'ha ajornat tres dies i ara es preveu per dimecres o dijous. El Ministeri de Transports ha fixat una zona d'exclusió d'una milla nàutica al voltant del vaixell. Segons el ministeri, fins ara no s'han detectat noves taques de combustible al mar.\n\nEl president de Múrcia, Fernando López Miras, no vol el trasllat. Diu que l'accident va passar lluny de Cartagena i ha presentat un recurs al Tribunal Superior de Justícia de Madrid per evitar el remolc. Ha dit que l'ajornament fa que la situació s'agreugi.",
-   "paraules": 113,
-   "minuts": 1,
+   "titol": "El rebut de la llum puja un 6,5% al novembre",
+   "text": "El rebut de la llum ha pujat un 6,5% al novembre per a les llars amb la tarifa regulada. Segons l'OCU, una llar tipus ha passat de pagar 92,99 euros a l'octubre a pagar 98,99 euros.\n\nÉs el rebut més car des del setembre del 2022. Des de l'abril ha pujat un 77%. Aquesta tarifa la fan servir uns 8,2 milions de llars, el 27,4% del total.\n\nL'OCU explica que la pujada ve sobretot de la nova fórmula de la tarifa. Barreja el preu diari del mercat, que canvia molt, amb els preus de futur. Els preus de futur van pujar al novembre.",
    "fonts": [
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/medi-ambient/govern-murcia-diu-petrolier-naufragat-arribara-cartagena-dimecres-dijous_25_5926862.html"
+     "enllac": "https://www.ara.cat/economia/energia/rebut-llum-repunta-6-5-novembre_1_5928700.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "naufragar",
-     "significat": "Quan un vaixell s'enfonsa o queda destrossat al mar."
+     "paraula": "OCU",
+     "significat": "Organització que defensa els consumidors."
     },
     {
-     "paraula": "remolcar",
-     "significat": "Arrossegar un vaixell amb un altre vaixell."
+     "paraula": "Tarifa regulada",
+     "significat": "Preu de la llum que fixa una fórmula oficial."
     }
    ],
-   "pregunta": "On volen portar el vaixell Med Emre?",
-   "resposta": "Al port de Cartagena.",
+   "pregunta": "Quant ha pujat el rebut de la llum al novembre?",
+   "resposta": "Un 6,5%.",
    "quiz": [
     {
-     "pregunta": "On va naufragar el Med Emre?",
+     "pregunta": "Quant paga ara una llar tipus?",
      "opcions": [
-      "A Eivissa",
-      "A Cartagena",
-      "A Barcelona"
+      "98,99 euros",
+      "92,99 euros",
+      "77 euros"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quan es preveu ara l'arribada a Cartagena?",
+     "pregunta": "Des de quan no era tan car el rebut?",
      "opcions": [
-      "Dilluns",
-      "Dimecres o dijous",
-      "Dissabte"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Per què s'ha fixat una zona d'exclusió?",
-     "opcions": [
-      "Per pescar-hi més",
-      "Per fer una festa",
-      "Per protegir l'entorn del vaixell"
+      "Des del 2010",
+      "Des de l'abril",
+      "Des del setembre del 2022"
      ],
      "correcta": 2
+    },
+    {
+     "pregunta": "Què explica la pujada segons l'OCU?",
+     "opcions": [
+      "Que la gent gasta menys",
+      "La nova fórmula de la tarifa",
+      "Un apagament elèctric"
+     ],
+     "correcta": 1
     }
-   ]
+   ],
+   "paraules": 103,
+   "minuts": 1
   },
   {
-   "id": "20261130-06",
+   "id": "20261201-05",
    "categoria": "esports",
    "categoria_nom": "Esports",
    "ambit": "Catalunya",
-   "titol": "El Barça guanya 1-5 al Deportivo i continua líder",
-   "text": "El Barça ha guanyat per 1 a 5 al camp del Deportivo, a Riazor. Els gols han estat de Lamine Yamal, Dani Olmo i Raphinha, que n'ha marcat tres. Lamine Yamal ha marcat poc després de començar el partit.\n\nEl Deportivo va empatar a 1 amb un gol d'Aubameyang, un exjugador del Barça. Després, el Barça va tornar a manar al marcador.\n\nEl Reial Madrid havia perdut abans contra l'Alabès (1-2). Per això, el Barça té ara sis punts més que el Madrid. També en té cinc més que l'Atlètic de Madrid, que és segon. Era el primer partit del Barça a Riazor en gairebé deu anys.",
-   "paraules": 107,
-   "minuts": 1,
+   "titol": "Frenkie de Jong estarà de baixa fins al 2027",
+   "text": "El futbolista del Barça Frenkie de Jong estarà de baixa entre cinc i sis setmanes. Les proves mèdiques han confirmat una lesió muscular al bessó intern de la cama esquerra.\n\nAquesta temporada havia jugat sovint fora de la seva posició habitual. Es va lesionar diumenge, a la segona part del partit contra el Deportivo, que el Barça va guanyar per 1 a 5. L'entrenador, Hansi Flick, el va canviar al minut 64 i va entrar Christensen.\n\nDe Jong es podria perdre entre sis i vuit partits. El primer seria el de dimecres contra l'Atlètic de Madrid. Tampoc no arribaria al derbi contra l'Espanyol, a començament del 2027.",
    "fonts": [
     {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/esports/barca/deportivo-barca-lliga-2026-2027_1_5924781.html"
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/deportes/fc-barcelona/20261130/11697141/flick-pierde-jong-2027-lesion-muscular.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "golejada",
-     "significat": "Victòria amb molts gols de diferència."
+     "paraula": "Bessó",
+     "significat": "Múscul de la part de darrere de la cama, sota el genoll."
     },
     {
-     "paraula": "hat trick",
-     "significat": "Tres gols d'un mateix jugador en un partit."
+     "paraula": "Baixa",
+     "significat": "Quan un jugador no pot jugar, per exemple per una lesió."
     }
    ],
-   "pregunta": "Quants gols ha marcat Raphinha?",
-   "resposta": "Tres.",
+   "pregunta": "Quant temps estarà de baixa De Jong?",
+   "resposta": "Entre cinc i sis setmanes.",
    "quiz": [
     {
-     "pregunta": "Quin resultat ha tingut el partit?",
+     "pregunta": "Què li passa a De Jong?",
      "opcions": [
-      "Deportivo 1 - Barça 5",
-      "Deportivo 5 - Barça 1",
-      "Deportivo 2 - Barça 2"
+      "Ha canviat d'equip",
+      "Té una lesió muscular",
+      "Ha estat sancionat"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quin va ser el resultat contra el Deportivo?",
+     "opcions": [
+      "1-5 a favor del Barça",
+      "5-1 a favor del Deportivo",
+      "0-0"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quants gols ha marcat Raphinha?",
+     "pregunta": "Quin serà el primer partit que es perdrà?",
      "opcions": [
-      "Un",
-      "Dos",
-      "Tres"
+      "El del Celta",
+      "El derbi",
+      "El de dimecres contra l'Atlètic"
      ],
      "correcta": 2
-    },
-    {
-     "pregunta": "Per què el Barça té més avantatge a la Lliga?",
-     "opcions": [
-      "Perquè el Madrid ha perdut",
-      "Perquè el Madrid ha empatat",
-      "Perquè l'Atlètic ha perdut"
-     ],
-     "correcta": 0
     }
-   ]
+   ],
+   "paraules": 107,
+   "minuts": 1
   },
   {
-   "id": "20261130-07",
+   "id": "20261201-06",
    "categoria": "esports",
    "categoria_nom": "Esports",
-   "ambit": "Espanya",
-   "titol": "L'Alabès guanya 1-2 al Reial Madrid al Bernabéu",
-   "text": "El Deportivo Alabès ha guanyat per 1 a 2 al Reial Madrid a l'estadi Santiago Bernabéu. L'entrenador del Madrid és José Mourinho.\n\nToni Martínez va marcar el primer gol de l'Alabès al minut 22, després d'una errada de Dean Huijsen. Al minut 60, Ángel Pérez va fer el segon.\n\nVint minuts abans del final, Mbappé va marcar per al Madrid amb un xut molt dur. Però l'equip no va aconseguir empatar. Bellingham va ser expulsat amb una segona targeta groga.\n\nAmb aquesta derrota, el Madrid cau a la tercera posició. L'Atlètic de Madrid passa a ser segon, perquè va guanyar 2 a 3 al camp de l'Elx.",
-   "paraules": 107,
-   "minuts": 1,
+   "ambit": "Catalunya",
+   "titol": "L'Espanyol empata 0-0 amb el Getafe",
+   "text": "L'Espanyol i el Getafe han empatat sense gols, 0-0. Va ser el primer partit d'Eder Sarabia a la banqueta de l'Espanyol. Hi havia 22.473 espectadors a l'estadi.\n\nL'Espanyol va tenir ocasions. Andrés García va estavellar un xut contra el pal i Puado va tenir una ocasió clara. A la segona part, David Soria va aturar un xut de Leandro Cabrera.\n\nL'Espanyol no ha perdut ni ha encaixat cap gol des que va ser destituït Manolo González. Ha sumat vuit dels darrers dotze punts. Al minut final, Àngel Fortuño va evitar un gol de Mangala. Però encara no ha guanyat cap partit a casa des de la primera jornada de Lliga.",
    "fonts": [
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/esports/futbol/madrid-juga-foc-l-alabes-s-acaba-cremant_1_5926664.html"
+     "enllac": "https://www.ara.cat/esports/rcd-espanyol/l-espanyol-queda-glacat-davant-getafe_1_5928990.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "expulsat",
-     "significat": "Jugador que l'àrbitre fa sortir del camp i ja no pot jugar més."
+     "paraula": "Banqueta",
+     "significat": "El lloc des d'on l'entrenador dirigeix l'equip."
+    },
+    {
+     "paraula": "Destituir",
+     "significat": "Treure algú del seu càrrec."
     }
    ],
-   "pregunta": "Quin va ser el resultat del Madrid contra l'Alabès?",
-   "resposta": "L'Alabès va guanyar 1 a 2.",
+   "pregunta": "Quin va ser el resultat del partit?",
+   "resposta": "Empat a zero.",
    "quiz": [
     {
-     "pregunta": "Qui ha guanyat el partit del Bernabéu?",
+     "pregunta": "Qui va debutar a la banqueta de l'Espanyol?",
      "opcions": [
-      "El Reial Madrid",
-      "L'Alabès",
-      "Ningú, han empatat"
+      "Manolo González",
+      "Eder Sarabia",
+      "Hansi Flick"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quin jugador del Madrid va marcar?",
+     "pregunta": "Quants espectadors hi havia?",
      "opcions": [
-      "Mbappé",
-      "Bellingham",
-      "Huijsen"
+      "22.473",
+      "2.247",
+      "224.730"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quina posició ocupa ara el Madrid?",
+     "pregunta": "Què no ha fet encara l'Espanyol a casa?",
      "opcions": [
-      "Segona",
-      "Primera",
-      "Tercera"
+      "Marcar gols",
+      "Jugar la Lliga",
+      "Guanyar cap partit des de la primera jornada"
      ],
      "correcta": 2
     }
-   ]
+   ],
+   "paraules": 110,
+   "minuts": 1
   },
   {
-   "id": "20261130-08",
+   "id": "20261201-07",
+   "categoria": "successos",
+   "categoria_nom": "Successos",
+   "ambit": "Catalunya",
+   "titol": "Uns lladres foraden una caixa forta a Montserrat",
+   "text": "Uns lladres van entrar a les oficines del monestir de Montserrat la matinada de diumenge 29 de novembre. Van foradar una caixa forta amb una llança tèrmica, una eina industrial que talla el metall.\n\nSegons fonts policials, eren tres o quatre persones. No van entrar a cap edifici religiós. Es van endur diners, però no se sap quants. Segons algunes informacions, la caixa en tenia uns 50.000 euros.\n\nEl personal no ho va veure fins a les deu del matí i va avisar la policia. Els Mossos d'Esquadra revisen les càmeres de seguretat. Creuen que els lladres eren professionals, perquè sabien on era la caixa.",
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/sucesos/20261130/11697193/asaltan-oficina-monasterio-montserrat-revientan-caja-fuerte-lanza-termica"
+    },
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/societat/successos/lladres-irrompen-nit-oficines-montserrat-foraden-caixa-forta_1_5928604.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Llança tèrmica",
+     "significat": "Eina que fon el metall amb molta calor."
+    },
+    {
+     "paraula": "Mossos d'Esquadra",
+     "significat": "La policia de Catalunya."
+    }
+   ],
+   "pregunta": "Com van obrir la caixa forta els lladres?",
+   "resposta": "Amb una llança tèrmica.",
+   "quiz": [
+    {
+     "pregunta": "On va passar el robatori?",
+     "opcions": [
+      "A la basílica",
+      "A les oficines del monestir de Montserrat",
+      "A un banc"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "A quina hora es va descobrir?",
+     "opcions": [
+      "A les deu del matí",
+      "A mitjanit",
+      "A les sis de la tarda"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Per què creuen els Mossos que eren professionals?",
+     "opcions": [
+      "Perquè portaven uniforme",
+      "Perquè van deixar les empremtes",
+      "Perquè sabien on era la caixa forta"
+     ],
+     "correcta": 2
+    }
+   ],
+   "paraules": 105,
+   "minuts": 1
+  },
+  {
+   "id": "20261201-08",
    "categoria": "successos",
    "categoria_nom": "Successos",
    "ambit": "Espanya",
-   "titol": "Evacuen 84 passatgers d'un tren aturat a Navarra",
-   "text": "Un tren es va aturar dissabte al matí prop d'Aldaba, a Navarra, sense electricitat. Dins del tren hi havia 84 passatgers. Algú va avisar d'un lleuger olor de fum.\n\nEls bombers van revisar el tren per prevenció. La Policia Foral va evacuar els passatgers amb furgonetes, en diversos viatges. Els va portar a la guarderia de Zuasti, un poble proper a Pamplona.\n\nL'alcaldia va obrir l'edifici perquè la gent pogués resguardar-se del fred. Els bombers van confirmar que no hi havia problemes greus. La circulació en sentit Vitòria va quedar interrompuda un temps. Després, Renfe va posar autobusos perquè els passatgers continuessin el viatge.",
-   "paraules": 104,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/local/navarra/20261128/11695818/evacuados-84-pasajeros-tren-detenido-aldaba-cortado-circulacion-sentido-vitoria.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "evacuar",
-     "significat": "Fer sortir les persones d'un lloc per posar-les en seguretat."
-    },
-    {
-     "paraula": "convoi",
-     "significat": "Grup de vehicles que van junts."
-    }
-   ],
-   "pregunta": "Quants passatgers van ser evacuats?",
-   "resposta": "84 passatgers.",
-   "quiz": [
-    {
-     "pregunta": "Què va passar amb el tren?",
-     "opcions": [
-      "Es va aturar sense electricitat",
-      "Va xocar amb un camió",
-      "Va arribar tard a Madrid"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "On van portar els passatgers?",
-     "opcions": [
-      "A un hospital",
-      "A una estació",
-      "A la guarderia de Zuasti"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Com van continuar el viatge els passatgers?",
-     "opcions": [
-      "En avió",
-      "En autobusos de Renfe",
-      "A peu"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261130-09",
-   "categoria": "successos",
-   "categoria_nom": "Successos",
-   "ambit": "Espanya",
-   "titol": "Torna a Navarra una Mare de Déu robada el 1979",
-   "text": "La talla d'una Mare de Déu romànica de fusta, del segle XIII, ja és a Espanya. Va ser robada el 1979 a la parròquia de Meoz, una aldea navarresa de només 15 habitants. Ara la protegeix la Policia Nacional.\n\nDurant gairebé mig segle, la peça va passar per mans d'antiquaris i fires d'art. Va ser a París, Londres, Amberes i Maastricht. Fa poc, una historiadora la va reconèixer al catàleg digital del museu The Auckland Project, a Bishop Auckland, al nord d'Anglaterra.\n\nLa talla fa 54 centímetres. Els experts van comparar fotografies anteriors al robatori i la Brigada de Patrimoni de la Policia va començar els tràmits. El museu no va posar cap objecció a tornar-la.",
-   "paraules": 116,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/local/madrid/20261128/11695671/destierro-virgen-meoz-talla-romanica-robada-47-anos.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "talla",
-     "significat": "Escultura feta de fusta."
-    },
-    {
-     "paraula": "antiquari",
-     "significat": "Persona que compra i ven objectes antics."
-    }
-   ],
-   "pregunta": "Quants anys va estar fora d'Espanya la talla?",
-   "resposta": "47 anys.",
-   "quiz": [
-    {
-     "pregunta": "Què ha passat amb la Mare de Déu de Meoz?",
-     "opcions": [
-      "Ha tornat a Espanya",
-      "S'ha venut a París",
-      "S'ha trencat"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "En quin museu la van reconèixer?",
-     "opcions": [
-      "The Auckland Project",
-      "El Prado",
-      "El Louvre"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Com van comprovar que era la talla robada?",
-     "opcions": [
-      "Amb una prova de carboni",
-      "Comparant fotografies anteriors",
-      "Preguntant als veïns"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261130-10",
-   "categoria": "ciencia",
-   "categoria_nom": "Ciència i tecnologia",
-   "ambit": "Món",
-   "titol": "Els Estats Units autoritzen un milió de satèl·lits de SpaceX",
-   "text": "Els Estats Units han autoritzat SpaceX, l'empresa d'Elon Musk, a posar en òrbita fins a un milió de satèl·lits. Funcionarien com a centres de dades per a la intel·ligència artificial. La xarxa es diu Starmind.\n\nAra hi ha uns 19.000 satèl·lits al voltant de la Terra. El pla en suma més de 50 vegades aquesta xifra. L'autorització és del 25 de novembre. SpaceX hauria de tenir el primer satèl·lit llest el 2033, 100.000 el 2035 i tots el 2040.\n\nSpaceX diu que a l'espai hi ha llum solar gairebé tot el temps i això estalviaria energia. Els astrònoms avisen que tants satèl·lits poden dificultar l'estudi de l'univers. Els reflexos dibuixen ratlles als telescopis. A més, encara no se sap si el pla funcionarà.",
-   "paraules": 123,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/ciencia/20261129/11695823/spacex-obtiene-permiso-lanzar-millon-satelites-espacio.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "centre de dades",
-     "significat": "Lloc amb molts ordinadors que guarden informació i fan càlculs."
-    },
-    {
-     "paraula": "òrbita",
-     "significat": "Camí que fa un objecte al voltant de la Terra."
-    }
-   ],
-   "pregunta": "Quants satèl·lits ha autoritzat SpaceX a posar en òrbita?",
-   "resposta": "Fins a un milió.",
-   "quiz": [
-    {
-     "pregunta": "Què han autoritzat els Estats Units?",
-     "opcions": [
-      "Un milió de satèl·lits",
-      "Un viatge a Mart",
-      "Una base a la Lluna"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quants satèl·lits hi ha ara al voltant de la Terra?",
-     "opcions": [
-      "Uns 1.000",
-      "Uns 19.000",
-      "Un milió"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Per què estan preocupats els astrònoms?",
-     "opcions": [
-      "Perquè costaran diners",
-      "Perquè faran soroll",
-      "Perquè poden dificultar mirar l'univers"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261130-11",
-   "categoria": "ciencia",
-   "categoria_nom": "Ciència i tecnologia",
-   "ambit": "Món",
-   "titol": "La sonda Hera troba un gran cràter a l'asteroide Dimorphos",
-   "text": "La sonda Hera, de l'Agència Espacial Europea, ha enviat les primeres imatges de l'asteroide Dimorphos. Mostren un cràter gran al lloc on va xocar la sonda DART fa quatre anys.\n\nEl cràter és tan gran com un estadi esportiu. Al mig hi ha una estructura allargada que els científics encara no saben què és. Dimorphos fa uns 151 metres. DART hi va xocar a uns 22.000 km/h i va escurçar uns 33 minuts el temps que triga a donar una volta a l'asteroide gran, Didymos.\n\nAbans, Dimorphos mostrava sempre la mateixa cara a Didymos. Ara gira de manera caòtica. Hera també ha vist centenars de roques, algunes com una pilota de futbol i altres com una rentadora.",
-   "paraules": 117,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/ciencia/20261125/11693158/mision-hera-halla-enorme-crater-asteroide-desvio-mision-dart.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "asteroide",
-     "significat": "Roca gran que viatja per l'espai."
-    },
-    {
-     "paraula": "sonda",
-     "significat": "Nau sense persones que explora l'espai."
-    }
-   ],
-   "pregunta": "Què ha trobat Hera a Dimorphos?",
-   "resposta": "Un cràter gran, tan gran com un estadi esportiu.",
-   "quiz": [
-    {
-     "pregunta": "Què ha trobat la sonda Hera?",
-     "opcions": [
-      "Un cràter gran",
-      "Aigua líquida",
-      "Una altra sonda"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quants metres fa Dimorphos?",
-     "opcions": [
-      "Uns 730",
-      "Uns 33",
-      "Uns 151"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Què ha canviat al moviment de Dimorphos?",
-     "opcions": [
-      "Ara gira de manera caòtica",
-      "Ara no es mou",
-      "Ara gira més a poc a poc"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261130-12",
-   "categoria": "cultura",
-   "categoria_nom": "Cultura",
-   "ambit": "Món",
-   "titol": "Mor Mike Love, cofundador dels Beach Boys, als 85 anys",
-   "text": "Mike Love, cofundador i cantant dels Beach Boys, ha mort als 85 anys. Va néixer a Los Angeles el 15 de març de 1941. La seva publicista va anunciar la mort, però no va dir de què havia estat.\n\nEl 1961 va crear el grup amb el seu amic Al Jardine i amb els seus cosins Brian, Dennis i Carl Wilson. Va coescriure cançons com Good Vibrations, California Girls, I Get Around i Fun, Fun, Fun.\n\nLes cançons dels Beach Boys parlaven de surf, cotxes, platges i vida adolescent a Califòrnia. Love va ser l'únic membre fundador que va continuar al grup durant més de seixanta anys. Segons Ara, també va aconseguir els drets per fer gires amb el nom de la banda.",
-   "paraules": 123,
-   "minuts": 1,
+   "titol": "Retards a l'alta velocitat entre Barcelona i Madrid",
+   "text": "Els trens d'alta velocitat entre Barcelona i Madrid van tenir retards de fins a una hora i mitja dilluns 30 de novembre. Al vespre els retards continuaven.\n\nLa causa és una avaria en un canvi d'agulles, la peça que deixa passar un tren d'una via a una altra. Està entre Medinaceli i Ariza. Renfe diu que es va detectar divendres. Dilluns va afectar més perquè en dia feiner circulen més trens.\n\nEn aquest tram només hi ha una via i els trens s'hi han d'aturar. Això els fa perdre temps. Afecta tots els trens del corredor: AVE, Renfe, Iryo i Ouigo. Adif no sap quan tornarà la normalitat.",
    "fonts": [
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/cultura/musica/mor-mike-love-veu-cofundador-dels-beach-boys_1_5926727.html"
+     "enllac": "https://www.ara.cat/societat/mobilitat/retards-fins-hora-mitja-linia-d-alta-velocitat-barcelona-madrid_1_5928533.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "cofundador",
-     "significat": "Persona que va crear un grup o empresa juntament amb altres."
+     "paraula": "Canvi d'agulles",
+     "significat": "Peça de la via que fa que el tren canviï de via."
     },
     {
-     "paraula": "coescriure",
-     "significat": "Escriure una obra entre dues o més persones."
+     "paraula": "Adif",
+     "significat": "Empresa que gestiona les vies del tren."
     }
    ],
-   "pregunta": "En quin any es van crear els Beach Boys?",
-   "resposta": "El 1961.",
+   "pregunta": "Quin és el retard màxim que hi va haver?",
+   "resposta": "Fins a una hora i mitja.",
    "quiz": [
     {
-     "pregunta": "Qui ha mort?",
+     "pregunta": "Què ha causat els retards?",
      "opcions": [
-      "Brian Wilson",
-      "Mike Love",
-      "Al Jardine"
+      "Una avaria en un canvi d'agulles",
+      "Una vaga de maquinistes",
+      "Una nevada"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Entre quines dues localitats és l'avaria?",
+     "opcions": [
+      "Lleida i Saragossa",
+      "Girona i Figueres",
+      "Medinaceli i Ariza"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Per què dilluns va afectar més que el cap de setmana?",
+     "opcions": [
+      "Perquè plovia",
+      "Perquè hi circulen més trens en dia feiner",
+      "Perquè hi havia menys personal"
+     ],
+     "correcta": 1
+    }
+   ],
+   "paraules": 108,
+   "minuts": 1
+  },
+  {
+   "id": "20261201-09",
+   "categoria": "ciencia",
+   "categoria_nom": "Ciència i tecnologia",
+   "ambit": "Catalunya",
+   "titol": "Investiguen per què la quimioteràpia falla en alguns tumors",
+   "text": "Un equip de l'Hospital del Mar de Barcelona estudia per què la quimioteràpia deixa de funcionar en alguns tumors. L'investigador Alexandre Calon dirigeix la recerca sobre el càncer de còlon i recte.\n\nHan vist que el platí d'alguns fàrmacs pot quedar-se més de dos anys en els fibroblasts. Són cèl·lules que no són canceroses i ajuden a sostenir els teixits. La quimioteràpia pot fer que creïn un entorn que ajudi les cèl·lules del càncer a resistir.\n\nAra faran un mapa dels tumors abans i després del tractament. També provaran minitumors fets al laboratori. Volen saber quins pacients es beneficiaran més de la quimioteràpia.",
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/ciencia/20261130/11692351/como-influye-entorno-cancer-colon-eficacia-quimioterapia.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Fibroblast",
+     "significat": "Cèl·lula que ajuda a sostenir els teixits del cos."
+    },
+    {
+     "paraula": "Quimioteràpia",
+     "significat": "Tractament amb medicaments contra el càncer."
+    }
+   ],
+   "pregunta": "Què faran els investigadors amb els tumors?",
+   "resposta": "Un mapa abans i després del tractament.",
+   "quiz": [
+    {
+     "pregunta": "Què estudia l'equip de Calon?",
+     "opcions": [
+      "Per què la quimioteràpia falla en alguns tumors",
+      "Com construir un hospital",
+      "Com curar la grip"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quant de temps pot quedar el platí als fibroblasts?",
+     "opcions": [
+      "Unes hores",
+      "Més de dos anys",
+      "Només un dia"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quants anys tenia?",
+     "pregunta": "Per què volen fer un mapa dels tumors?",
      "opcions": [
-      "75",
-      "85",
-      "95"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "De què parlaven moltes cançons dels Beach Boys?",
-     "opcions": [
-      "De guerres",
-      "De ciutats d'Europa",
-      "De surf, cotxes i platges"
+      "Per decorar el laboratori",
+      "Per comptar els pacients",
+      "Per veure els canvis lligats a la resistència i anticipar qui es beneficiarà"
      ],
      "correcta": 2
     }
-   ]
+   ],
+   "paraules": 103,
+   "minuts": 1
   },
   {
-   "id": "20261130-13",
+   "id": "20261201-10",
    "categoria": "cultura",
    "categoria_nom": "Cultura",
    "ambit": "Catalunya",
-   "titol": "El Festival de Jazz de Barcelona celebra 60 anys",
-   "text": "El Festival de Jazz de Barcelona celebra els seus 60 anys amb un concert especial el 30 de novembre. Està dirigit musicalment pel pianista cubà Omar Sosa.\n\nEl concert comença amb la projecció de Barcelona Show, un documental de 1967 de Carles Barba. L'espectacle s'inspira en els seus documentals sobre la Barcelona dels anys seixanta.\n\nA l'escenari hi ha el percussionista Marcelo Woloski i Antoni Rossell, expert en literatura medieval, que toca la sanfona. També hi actua el Focus Quartet, de joves músics del Conservatori del Liceu.\n\nEl director artístic, Joan Anton Cararach, diu que el concert parla de la ciutat i de gent que hi arriba amb el seu talent. Cada músic té la seva pròpia Barcelona.",
-   "paraules": 118,
-   "minuts": 1,
+   "titol": "Roser Vilajosana guanya el Torneig de Dramatúrgia",
+   "text": "L'actriu Roser Vilajosana ha guanyat el XVI Torneig de Dramatúrgia del festival Temporada Alta amb el text «Guaret». És un concurs on els autors competeixen com si fossin boxejadors.\n\nA la final es va enfrontar a Xavi Morató, que defensava el text «Txiquilindongui». Els dos van pujar a un escenari amb forma de ring. Dos actors van llegir cada obra davant del públic.\n\n«Guaret» explica el dia que la Nahir, una científica, fa 30 anys. Hi surten un premi per la seva tesi, un sopar sorpresa de la família i una pràctica de conducció. Vilajosana va debutar com a dramaturga l'any passat.",
    "fonts": [
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/cultura/20261130/11696305/festival-jazz-barcelona-anos-sesenta-omar-sosa-woloski-rossell-cararach.html"
+     "enllac": "https://www.lavanguardia.com/cultura/20261201/11697672/vilajosana-guaret-torneig-dramaturgia-temporada-alta.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "projecció",
-     "significat": "Moment en què es mostra una pel·lícula en una pantalla."
+     "paraula": "Dramaturga",
+     "significat": "Persona que escriu obres de teatre."
     },
     {
-     "paraula": "sanfona",
-     "significat": "Instrument musical antic que sona amb una manovella."
+     "paraula": "Tesi",
+     "significat": "Treball d'investigació llarg que es presenta per acabar uns estudis."
     }
    ],
-   "pregunta": "Quants anys celebra el Festival de Jazz de Barcelona?",
-   "resposta": "60 anys.",
+   "pregunta": "Quin text va guanyar el torneig?",
+   "resposta": "«Guaret».",
    "quiz": [
     {
-     "pregunta": "Què celebra el concert?",
+     "pregunta": "Com és l'escenari del torneig?",
      "opcions": [
-      "Un Nadal",
-      "Els 60 anys del festival",
-      "Un premi de cinema"
+      "Una piscina",
+      "Un ring de boxa",
+      "Una pista de gel"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Qui dirigeix musicalment el concert?",
+     "pregunta": "Quants anys fa la Nahir?",
      "opcions": [
-      "Joan Anton Cararach",
-      "Marcelo Woloski",
-      "Omar Sosa"
+      "20",
+      "40",
+      "30"
      ],
      "correcta": 2
     },
     {
-     "pregunta": "Amb quin documental comença l'espectacle?",
+     "pregunta": "Contra qui va fer la final Vilajosana?",
      "opcions": [
-      "Barcelona Show",
-      "Jazz a Cuba",
-      "Carles al Liceu"
+      "Xavi Morató",
+      "Hansi Flick",
+      "Marc Martínez"
      ],
      "correcta": 0
     }
-   ]
+   ],
+   "paraules": 102,
+   "minuts": 1
+  },
+  {
+   "id": "20261201-11",
+   "categoria": "cultura",
+   "categoria_nom": "Cultura",
+   "ambit": "Món",
+   "titol": "L'editorial catalana Ekaré rep un premi a Guadalajara",
+   "text": "L'editorial catalana Ekaré ha rebut l'Homenatge al Mèrit Editorial de la Fira Internacional del Llibre (FIL) de Guadalajara, a Mèxic. És una de les màximes distincions de la fira. Ekaré publica llibres infantils i juvenils.\n\nLa van fundar el 1978 a Caracas Verónica Uribe i Carmen Diana Dearden. Volien llibres per a nens que parlessin de la realitat llatinoamericana. El 1998 el director actual, Pablo Larraguibel, es va traslladar a Barcelona i l'editorial el va seguir. Ara té la seu al barri de Gràcia.\n\nEntre els seus llibres hi ha «Vamos a cazar un oso», de Michael Rosen i Helen Oxenbury. El director diu que tracten els nens com a lectors intel·ligents.",
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/cultura/20261201/11697453/catalana-ekare-gana-homenaje-merito-editorial-maxima-distincion-fil.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Editorial",
+     "significat": "Empresa que publica llibres."
+    },
+    {
+     "paraula": "Distinció",
+     "significat": "Premi o reconeixement."
+    }
+   ],
+   "pregunta": "On es va fundar Ekaré?",
+   "resposta": "A Caracas, el 1978.",
+   "quiz": [
+    {
+     "pregunta": "Quin tipus de llibres publica Ekaré?",
+     "opcions": [
+      "De cuina",
+      "D'història antiga",
+      "Infantils i juvenils"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "En quin any es va fundar?",
+     "opcions": [
+      "1978",
+      "1998",
+      "2024"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Per què van crear l'editorial?",
+     "opcions": [
+      "Per guanyar premis",
+      "Per tenir llibres per a nens sobre la realitat llatinoamericana",
+      "Per vendre diaris"
+     ],
+     "correcta": 1
+    }
+   ],
+   "paraules": 112,
+   "minuts": 1
+  },
+  {
+   "id": "20261201-12",
+   "categoria": "cultura",
+   "categoria_nom": "Cultura",
+   "ambit": "Catalunya",
+   "titol": "El Museu Arqueològic de Tarragona reobre el 4 de desembre",
+   "text": "El Museu Nacional Arqueològic de Tarragona reobrirà el divendres 4 de desembre. Estava tancat des del 2018, fa vuit anys. Mentrestant, la col·lecció va estar al Tinglado 4 del port.\n\nEl museu és a la plaça del Rei. S'ha renovat l'edifici i s'ha creat una exposició permanent nova amb 1.050 peces. Explica què va ser Tàrraco i com vivia la gent. Per primera vegada es mostra un sostre pintat de la vil·la romana dels Munts.\n\nLa inauguració oficial és a migdia. A la tarda hi haurà una festa a la plaça, amb els castellers i concerts. Hi haurà jornades de portes obertes fins al 6 de gener.",
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/cultura/historia/museu-nacional-arqueologic-tarragona-reobrira-4-desembre-gran-festa-popular_1_5928187.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Tàrraco",
+     "significat": "El nom que tenia Tarragona a l'època romana."
+    },
+    {
+     "paraula": "Exposició permanent",
+     "significat": "Mostra que sempre es pot visitar al museu."
+    }
+   ],
+   "pregunta": "Quants anys ha estat tancat el museu?",
+   "resposta": "Vuit anys.",
+   "quiz": [
+    {
+     "pregunta": "Quin dia reobre el museu?",
+     "opcions": [
+      "El 6 de gener",
+      "El 4 de desembre",
+      "El 23 de desembre"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quantes peces té la nova exposició?",
+     "opcions": [
+      "1.050",
+      "105",
+      "10.500"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Què es mostra per primera vegada?",
+     "opcions": [
+      "Una moneda d'or",
+      "Un vaixell sencer",
+      "Un sostre pintat d'una vil·la romana"
+     ],
+     "correcta": 2
+    }
+   ],
+   "paraules": 107,
+   "minuts": 1
   }
  ]
 }
