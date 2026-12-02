@@ -1,706 +1,576 @@
 {
- "data": "2026-12-01",
- "actualitzat": "2026-12-01T07:30:00+01:00",
+ "data": "2026-12-02",
+ "actualitzat": "2026-12-02T07:30:00+01:00",
  "histories": [
   {
-   "id": "20261201-01",
+   "id": "20261202-01",
    "categoria": "politica",
    "categoria_nom": "Política",
-   "ambit": "Espanya",
-   "titol": "Pedro Sánchez dimiteix com a secretari general del PSOE",
-   "text": "Pedro Sánchez ha dimitit com a secretari general del PSOE. Ho va anunciar dilluns, un dia després de les eleccions generals del 29 de novembre, que va guanyar el PP. També ha dit que no recollirà l'acta de diputat al Congrés.\n\nSegons el PSOE, ningú no li ho havia demanat. El partit explica que Sánchez ha pres la decisió pensant en el partit. És la segona vegada que deixa aquest càrrec. La primera va ser l'1 d'octubre del 2016, fa deu anys.\n\nAra el PSOE ha de decidir com continua. Segons un titular d'El País, el partit negocia una gestora que el dirigeixi mentre no hi ha nou líder.",
+   "ambit": "Catalunya",
+   "titol": "Puigdemont tornarà a Catalunya el 12 de desembre",
+   "text": "Carles Puigdemont tornarà a Catalunya el 12 de desembre. Fa nou anys que viu a l'exili. Ha dit que el retorn serà solemne i institucional.\n\nArribarà amb un vol matinal des de Bèlgica fins a Barcelona. Els Mossos d'Esquadra l'acompanyaran, perquè el Ministeri de l'Interior ha aprovat que recuperi l'escorta. A les 11 hi haurà una concentració davant del Parlament, convocada per Òmnium, l'ANC i altres entitats.\n\nLa Mesa del Parlament, formada per Junts, PSC i ERC, ha aprovat obrir la cambra per rebre'l. El grup del PSC ha dit que no assistirà a la part pública de l'acte. El president Salvador Illa s'ha compromès a reunir-s'hi, però encara no hi ha data.",
+   "paraules": 113,
+   "minuts": 1,
    "fonts": [
     {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/politica/20261201/11697464/pedro-sanchez-segundo-adios-diez-anos.html"
-    },
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/espana/elecciones-generales/2026-11-30/sanchez-dimite-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29-n.html"
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/politica/aixi-sera-retorn-puigdemont-12-desembre_1_5929784.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Secretari general",
-     "significat": "Persona que dirigeix un partit polític."
+     "paraula": "exili",
+     "significat": "Viure fora del teu país per motius polítics."
     },
     {
-     "paraula": "Gestora",
-     "significat": "Grup de persones que dirigeix un partit de manera temporal."
+     "paraula": "Mesa del Parlament",
+     "significat": "Grup que dirigeix el funcionament del Parlament."
     }
    ],
-   "pregunta": "Quantes vegades ha deixat Sánchez el càrrec de secretari general?",
-   "resposta": "Dues: el 2016 i ara.",
+   "pregunta": "Des d'on tornarà Puigdemont?",
+   "resposta": "Des de Bèlgica.",
    "quiz": [
     {
-     "pregunta": "Què ha fet Pedro Sánchez?",
+     "pregunta": "Quin dia tornarà Puigdemont a Catalunya?",
      "opcions": [
-      "Dimitir com a secretari general del PSOE",
-      "Guanyar les eleccions",
-      "Crear un partit nou"
+      "El 12 de desembre",
+      "El 1 de desembre",
+      "El 16 de desembre"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quan va deixar el càrrec per primera vegada?",
+     "pregunta": "Quants anys fa que és a l'exili?",
      "opcions": [
-      "El 2010",
-      "L'1 d'octubre del 2016",
-      "El 29 de novembre"
+      "Tres anys",
+      "Nou anys",
+      "Vint anys"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Què ha dit el PSOE sobre la seva decisió?",
+     "pregunta": "Qui l'acompanyarà quan arribi?",
      "opcions": [
-      "Que li ho havien exigit",
-      "Que va ser per un error",
-      "Que ningú no li ho havia demanat"
+      "La Guàrdia Civil",
+      "Els Mossos d'Esquadra",
+      "Els bombers"
      ],
-     "correcta": 2
+     "correcta": 1
     }
-   ],
-   "paraules": 109,
-   "minuts": 1
+   ]
   },
   {
-   "id": "20261201-02",
+   "id": "20261202-02",
    "categoria": "politica",
    "categoria_nom": "Política",
-   "ambit": "Espanya",
-   "titol": "El PP vol formar govern a principis de gener",
-   "text": "Després de guanyar les eleccions, el PP vol formar govern aviat. La portaveu del partit, Ester Muñoz, va dir que hi haurà nou govern «en gener, sense cap dubte».\n\nEl calendari no permet fer-ho abans. Les noves Corts es constitueixen el 23 de desembre. Després, el rei Felip VI ha de fer una ronda de consultes amb els partits. I pel mig hi ha Nadal.\n\nEl número dos del PP, Miguel Tellado, recorda que el PP ha rebut 9,3 milions de vots i Vox, 4,5 milions. Creu que els dos partits s'entendran, com ja han fet en quatre comunitats autònomes. Encara no han dit quina fórmula de govern faran servir.",
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/politica/20261201/11697458/pp-aspira-formar-gobierno-rapido-feijoo-descartar-ninguna.html"
-    },
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/politica/eleccions-generals/comenca-l-pp-vox-incognita-abascal-exigira-vicepresident_1_5928506.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Corts",
-     "significat": "El Congrés dels Diputats i el Senat junts."
-    },
-    {
-     "paraula": "Investidura",
-     "significat": "Votació en què el Congrés decideix si un candidat serà president del govern."
-    }
-   ],
-   "pregunta": "Quan diu el PP que hi haurà nou govern?",
-   "resposta": "Com a molt tard, al gener.",
-   "quiz": [
-    {
-     "pregunta": "Què vol fer el PP després de guanyar?",
-     "opcions": [
-      "Convocar noves eleccions",
-      "Formar govern aviat",
-      "Deixar la política"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quin dia es constitueixen les noves Corts?",
-     "opcions": [
-      "El 23 de desembre",
-      "El 1 de gener",
-      "El 4 de desembre"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Per què no hi pot haver govern abans de gener?",
-     "opcions": [
-      "Perquè el rei està de viatge",
-      "Perquè no hi ha diputats",
-      "Perquè primer s'han de constituir les Corts i fer les consultes"
-     ],
-     "correcta": 2
-    }
-   ],
-   "paraules": 110,
-   "minuts": 1
-  },
-  {
-   "id": "20261201-03",
-   "categoria": "economia",
-   "categoria_nom": "Economia",
-   "ambit": "Espanya",
-   "titol": "Brussel·les aprova el darrer pagament dels fons europeus",
-   "text": "La Comissió Europea ha donat l'aprovació preliminar al setè pagament dels fons de recuperació a Espanya. Són 25.900 milions d'euros, entre ajudes i préstecs. Espanya el va demanar el 30 de setembre. És l'últim pagament d'uns fons creats per ajudar els països després de la pandèmia.\n\nBrussel·les diu que Espanya ha complert 141 de les 148 condicions. N'hi ha set que no s'han complert del tot. Una és la creació d'un registre de lobbies.\n\nAixò no vol dir que els diners ja hagin arribat. Espanya té dos mesos per presentar les seves explicacions. A més, els altres països de la Unió Europea han de revisar el pagament.",
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/economia/comptes-publics/brussel-aprova-darrer-pagament-espanya-dels-fons-recuperacio-25-900-m_25_5928860.html"
-    },
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/economia/20261130/11697372/espana-recibe-aprobacion-preliminar-septimo-pago-fondos-europeos-25-900-millones-incumple-siete-reformas.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Pandèmia",
-     "significat": "Malaltia que s'escampa per molts països alhora."
-    },
-    {
-     "paraula": "Lobby",
-     "significat": "Grup que intenta influir en les decisions dels governs."
-    }
-   ],
-   "pregunta": "Quantes condicions ha complert Espanya?",
-   "resposta": "141 de 148.",
-   "quiz": [
-    {
-     "pregunta": "Què ha aprovat la Comissió Europea?",
-     "opcions": [
-      "Una nova llei",
-      "El setè pagament dels fons de recuperació",
-      "Un préstec a Espanya per construir carreteres"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quants milions d'euros són?",
-     "opcions": [
-      "2.590",
-      "259.000",
-      "25.900"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Quant de temps té Espanya per donar explicacions?",
-     "opcions": [
-      "Dos mesos",
-      "Una setmana",
-      "Un any"
-     ],
-     "correcta": 0
-    }
-   ],
-   "paraules": 107,
-   "minuts": 1
-  },
-  {
-   "id": "20261201-04",
-   "categoria": "economia",
-   "categoria_nom": "Economia",
-   "ambit": "Espanya",
-   "titol": "El rebut de la llum puja un 6,5% al novembre",
-   "text": "El rebut de la llum ha pujat un 6,5% al novembre per a les llars amb la tarifa regulada. Segons l'OCU, una llar tipus ha passat de pagar 92,99 euros a l'octubre a pagar 98,99 euros.\n\nÉs el rebut més car des del setembre del 2022. Des de l'abril ha pujat un 77%. Aquesta tarifa la fan servir uns 8,2 milions de llars, el 27,4% del total.\n\nL'OCU explica que la pujada ve sobretot de la nova fórmula de la tarifa. Barreja el preu diari del mercat, que canvia molt, amb els preus de futur. Els preus de futur van pujar al novembre.",
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/economia/energia/rebut-llum-repunta-6-5-novembre_1_5928700.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "OCU",
-     "significat": "Organització que defensa els consumidors."
-    },
-    {
-     "paraula": "Tarifa regulada",
-     "significat": "Preu de la llum que fixa una fórmula oficial."
-    }
-   ],
-   "pregunta": "Quant ha pujat el rebut de la llum al novembre?",
-   "resposta": "Un 6,5%.",
-   "quiz": [
-    {
-     "pregunta": "Quant paga ara una llar tipus?",
-     "opcions": [
-      "98,99 euros",
-      "92,99 euros",
-      "77 euros"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Des de quan no era tan car el rebut?",
-     "opcions": [
-      "Des del 2010",
-      "Des de l'abril",
-      "Des del setembre del 2022"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Què explica la pujada segons l'OCU?",
-     "opcions": [
-      "Que la gent gasta menys",
-      "La nova fórmula de la tarifa",
-      "Un apagament elèctric"
-     ],
-     "correcta": 1
-    }
-   ],
-   "paraules": 103,
-   "minuts": 1
-  },
-  {
-   "id": "20261201-05",
-   "categoria": "esports",
-   "categoria_nom": "Esports",
-   "ambit": "Catalunya",
-   "titol": "Frenkie de Jong estarà de baixa fins al 2027",
-   "text": "El futbolista del Barça Frenkie de Jong estarà de baixa entre cinc i sis setmanes. Les proves mèdiques han confirmat una lesió muscular al bessó intern de la cama esquerra.\n\nAquesta temporada havia jugat sovint fora de la seva posició habitual. Es va lesionar diumenge, a la segona part del partit contra el Deportivo, que el Barça va guanyar per 1 a 5. L'entrenador, Hansi Flick, el va canviar al minut 64 i va entrar Christensen.\n\nDe Jong es podria perdre entre sis i vuit partits. El primer seria el de dimecres contra l'Atlètic de Madrid. Tampoc no arribaria al derbi contra l'Espanyol, a començament del 2027.",
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/deportes/fc-barcelona/20261130/11697141/flick-pierde-jong-2027-lesion-muscular.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Bessó",
-     "significat": "Múscul de la part de darrere de la cama, sota el genoll."
-    },
-    {
-     "paraula": "Baixa",
-     "significat": "Quan un jugador no pot jugar, per exemple per una lesió."
-    }
-   ],
-   "pregunta": "Quant temps estarà de baixa De Jong?",
-   "resposta": "Entre cinc i sis setmanes.",
-   "quiz": [
-    {
-     "pregunta": "Què li passa a De Jong?",
-     "opcions": [
-      "Ha canviat d'equip",
-      "Té una lesió muscular",
-      "Ha estat sancionat"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quin va ser el resultat contra el Deportivo?",
-     "opcions": [
-      "1-5 a favor del Barça",
-      "5-1 a favor del Deportivo",
-      "0-0"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quin serà el primer partit que es perdrà?",
-     "opcions": [
-      "El del Celta",
-      "El derbi",
-      "El de dimecres contra l'Atlètic"
-     ],
-     "correcta": 2
-    }
-   ],
-   "paraules": 107,
-   "minuts": 1
-  },
-  {
-   "id": "20261201-06",
-   "categoria": "esports",
-   "categoria_nom": "Esports",
-   "ambit": "Catalunya",
-   "titol": "L'Espanyol empata 0-0 amb el Getafe",
-   "text": "L'Espanyol i el Getafe han empatat sense gols, 0-0. Va ser el primer partit d'Eder Sarabia a la banqueta de l'Espanyol. Hi havia 22.473 espectadors a l'estadi.\n\nL'Espanyol va tenir ocasions. Andrés García va estavellar un xut contra el pal i Puado va tenir una ocasió clara. A la segona part, David Soria va aturar un xut de Leandro Cabrera.\n\nL'Espanyol no ha perdut ni ha encaixat cap gol des que va ser destituït Manolo González. Ha sumat vuit dels darrers dotze punts. Al minut final, Àngel Fortuño va evitar un gol de Mangala. Però encara no ha guanyat cap partit a casa des de la primera jornada de Lliga.",
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/esports/rcd-espanyol/l-espanyol-queda-glacat-davant-getafe_1_5928990.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Banqueta",
-     "significat": "El lloc des d'on l'entrenador dirigeix l'equip."
-    },
-    {
-     "paraula": "Destituir",
-     "significat": "Treure algú del seu càrrec."
-    }
-   ],
-   "pregunta": "Quin va ser el resultat del partit?",
-   "resposta": "Empat a zero.",
-   "quiz": [
-    {
-     "pregunta": "Qui va debutar a la banqueta de l'Espanyol?",
-     "opcions": [
-      "Manolo González",
-      "Eder Sarabia",
-      "Hansi Flick"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quants espectadors hi havia?",
-     "opcions": [
-      "22.473",
-      "2.247",
-      "224.730"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Què no ha fet encara l'Espanyol a casa?",
-     "opcions": [
-      "Marcar gols",
-      "Jugar la Lliga",
-      "Guanyar cap partit des de la primera jornada"
-     ],
-     "correcta": 2
-    }
-   ],
-   "paraules": 110,
-   "minuts": 1
-  },
-  {
-   "id": "20261201-07",
-   "categoria": "successos",
-   "categoria_nom": "Successos",
-   "ambit": "Catalunya",
-   "titol": "Uns lladres foraden una caixa forta a Montserrat",
-   "text": "Uns lladres van entrar a les oficines del monestir de Montserrat la matinada de diumenge 29 de novembre. Van foradar una caixa forta amb una llança tèrmica, una eina industrial que talla el metall.\n\nSegons fonts policials, eren tres o quatre persones. No van entrar a cap edifici religiós. Es van endur diners, però no se sap quants. Segons algunes informacions, la caixa en tenia uns 50.000 euros.\n\nEl personal no ho va veure fins a les deu del matí i va avisar la policia. Els Mossos d'Esquadra revisen les càmeres de seguretat. Creuen que els lladres eren professionals, perquè sabien on era la caixa.",
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/sucesos/20261130/11697193/asaltan-oficina-monasterio-montserrat-revientan-caja-fuerte-lanza-termica"
-    },
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/successos/lladres-irrompen-nit-oficines-montserrat-foraden-caixa-forta_1_5928604.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Llança tèrmica",
-     "significat": "Eina que fon el metall amb molta calor."
-    },
-    {
-     "paraula": "Mossos d'Esquadra",
-     "significat": "La policia de Catalunya."
-    }
-   ],
-   "pregunta": "Com van obrir la caixa forta els lladres?",
-   "resposta": "Amb una llança tèrmica.",
-   "quiz": [
-    {
-     "pregunta": "On va passar el robatori?",
-     "opcions": [
-      "A la basílica",
-      "A les oficines del monestir de Montserrat",
-      "A un banc"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "A quina hora es va descobrir?",
-     "opcions": [
-      "A les deu del matí",
-      "A mitjanit",
-      "A les sis de la tarda"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Per què creuen els Mossos que eren professionals?",
-     "opcions": [
-      "Perquè portaven uniforme",
-      "Perquè van deixar les empremtes",
-      "Perquè sabien on era la caixa forta"
-     ],
-     "correcta": 2
-    }
-   ],
-   "paraules": 105,
-   "minuts": 1
-  },
-  {
-   "id": "20261201-08",
-   "categoria": "successos",
-   "categoria_nom": "Successos",
-   "ambit": "Espanya",
-   "titol": "Retards a l'alta velocitat entre Barcelona i Madrid",
-   "text": "Els trens d'alta velocitat entre Barcelona i Madrid van tenir retards de fins a una hora i mitja dilluns 30 de novembre. Al vespre els retards continuaven.\n\nLa causa és una avaria en un canvi d'agulles, la peça que deixa passar un tren d'una via a una altra. Està entre Medinaceli i Ariza. Renfe diu que es va detectar divendres. Dilluns va afectar més perquè en dia feiner circulen més trens.\n\nEn aquest tram només hi ha una via i els trens s'hi han d'aturar. Això els fa perdre temps. Afecta tots els trens del corredor: AVE, Renfe, Iryo i Ouigo. Adif no sap quan tornarà la normalitat.",
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/mobilitat/retards-fins-hora-mitja-linia-d-alta-velocitat-barcelona-madrid_1_5928533.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Canvi d'agulles",
-     "significat": "Peça de la via que fa que el tren canviï de via."
-    },
-    {
-     "paraula": "Adif",
-     "significat": "Empresa que gestiona les vies del tren."
-    }
-   ],
-   "pregunta": "Quin és el retard màxim que hi va haver?",
-   "resposta": "Fins a una hora i mitja.",
-   "quiz": [
-    {
-     "pregunta": "Què ha causat els retards?",
-     "opcions": [
-      "Una avaria en un canvi d'agulles",
-      "Una vaga de maquinistes",
-      "Una nevada"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Entre quines dues localitats és l'avaria?",
-     "opcions": [
-      "Lleida i Saragossa",
-      "Girona i Figueres",
-      "Medinaceli i Ariza"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Per què dilluns va afectar més que el cap de setmana?",
-     "opcions": [
-      "Perquè plovia",
-      "Perquè hi circulen més trens en dia feiner",
-      "Perquè hi havia menys personal"
-     ],
-     "correcta": 1
-    }
-   ],
+   "ambit": "Món",
+   "titol": "L'oposició d'Israel pacta formar un govern sense Netanyahu",
+   "text": "A Israel, partits de l'oposició diuen que han pactat formar govern sense Benjamin Netanyahu. Ho ha anunciat Gadi Eisenkot, que lidera el partit Yashar. Segons l'acord, Naftali Bennett seria ministre de Finances i Yair Lapid, de Relacions Exteriors.\n\nEls partits del pacte sumen 48 dels 120 escons del Parlament. Per tenir majoria en calen 61. Per això necessiten el suport d'altres partits, com Judaisme Unit de la Torà, que té set escons.\n\nEisenkot vol votar el govern aquesta setmana. Diu que les converses amb Netanyahu han fracassat. Netanyahu li respon que Eisenkot vol governar amb diputats àrabs, i ha convocat els seus seguidors a protestar davant del Parlament.",
    "paraules": 108,
-   "minuts": 1
-  },
-  {
-   "id": "20261201-09",
-   "categoria": "ciencia",
-   "categoria_nom": "Ciència i tecnologia",
-   "ambit": "Catalunya",
-   "titol": "Investiguen per què la quimioteràpia falla en alguns tumors",
-   "text": "Un equip de l'Hospital del Mar de Barcelona estudia per què la quimioteràpia deixa de funcionar en alguns tumors. L'investigador Alexandre Calon dirigeix la recerca sobre el càncer de còlon i recte.\n\nHan vist que el platí d'alguns fàrmacs pot quedar-se més de dos anys en els fibroblasts. Són cèl·lules que no són canceroses i ajuden a sostenir els teixits. La quimioteràpia pot fer que creïn un entorn que ajudi les cèl·lules del càncer a resistir.\n\nAra faran un mapa dels tumors abans i després del tractament. També provaran minitumors fets al laboratori. Volen saber quins pacients es beneficiaran més de la quimioteràpia.",
+   "minuts": 1,
    "fonts": [
     {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/ciencia/20261130/11692351/como-influye-entorno-cancer-colon-eficacia-quimioterapia.html"
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/internacional/proxim-orient/l-oposicio-d-israel-acord-formar-govern-netanyahu_1_5929785.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Fibroblast",
-     "significat": "Cèl·lula que ajuda a sostenir els teixits del cos."
+     "paraula": "escó",
+     "significat": "Lloc d'un diputat al Parlament."
     },
     {
-     "paraula": "Quimioteràpia",
-     "significat": "Tractament amb medicaments contra el càncer."
+     "paraula": "oposició",
+     "significat": "Partits que no governen."
     }
    ],
-   "pregunta": "Què faran els investigadors amb els tumors?",
-   "resposta": "Un mapa abans i després del tractament.",
+   "pregunta": "Quants escons calen per tenir majoria?",
+   "resposta": "61.",
    "quiz": [
     {
-     "pregunta": "Què estudia l'equip de Calon?",
+     "pregunta": "Qui ha anunciat l'acord?",
      "opcions": [
-      "Per què la quimioteràpia falla en alguns tumors",
-      "Com construir un hospital",
-      "Com curar la grip"
+      "Gadi Eisenkot",
+      "Benjamin Netanyahu",
+      "Naftali Bennett"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quant de temps pot quedar el platí als fibroblasts?",
+     "pregunta": "Quants escons sumen els partits del pacte?",
      "opcions": [
-      "Unes hores",
-      "Més de dos anys",
-      "Només un dia"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Per què volen fer un mapa dels tumors?",
-     "opcions": [
-      "Per decorar el laboratori",
-      "Per comptar els pacients",
-      "Per veure els canvis lligats a la resistència i anticipar qui es beneficiarà"
+      "61",
+      "120",
+      "48"
      ],
      "correcta": 2
+    },
+    {
+     "pregunta": "Per què necessiten el suport d'altres partits?",
+     "opcions": [
+      "Per fer una festa",
+      "No arriben a la majoria",
+      "Per canviar de nom"
+     ],
+     "correcta": 1
     }
-   ],
-   "paraules": 103,
-   "minuts": 1
+   ]
   },
   {
-   "id": "20261201-10",
-   "categoria": "cultura",
-   "categoria_nom": "Cultura",
-   "ambit": "Catalunya",
-   "titol": "Roser Vilajosana guanya el Torneig de Dramatúrgia",
-   "text": "L'actriu Roser Vilajosana ha guanyat el XVI Torneig de Dramatúrgia del festival Temporada Alta amb el text «Guaret». És un concurs on els autors competeixen com si fossin boxejadors.\n\nA la final es va enfrontar a Xavi Morató, que defensava el text «Txiquilindongui». Els dos van pujar a un escenari amb forma de ring. Dos actors van llegir cada obra davant del públic.\n\n«Guaret» explica el dia que la Nahir, una científica, fa 30 anys. Hi surten un premi per la seva tesi, un sopar sorpresa de la família i una pràctica de conducció. Vilajosana va debutar com a dramaturga l'any passat.",
+   "id": "20261202-03",
+   "categoria": "economia",
+   "categoria_nom": "Economia",
+   "ambit": "Món",
+   "titol": "Ford deixarà de fabricar cotxes a Colònia el 2028",
+   "text": "L'empresa Ford ha anunciat que deixarà de fabricar cotxes a la seva fàbrica de Colònia, a Alemanya. Ho farà el juny del 2028. La fàbrica funciona des del 1931 i hi treballen unes 2.300 persones.\n\nFord explica que el seu negoci de cotxes a Europa perd diners. Segons l'empresa, ja no és possible produir cotxes amb beneficis en aquesta planta. El president de Ford Europa, Jim Baumbick, ha dit que no es pot tancar la diferència de costos a Alemanya.\n\nL'empresa promet ajudes als treballadors afectats, amb indemnitzacions pactades el 2025. La fabricació de peces continuarà a Alemanya. A més, crearà un grup de treball per decidir què es pot fer amb els terrenys.",
+   "paraules": 114,
+   "minuts": 1,
    "fonts": [
     {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/cultura/20261201/11697672/vilajosana-guaret-torneig-dramaturgia-temporada-alta.html"
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/economia/automocio/ford-deixara-produir-cotxes-seva-fabrica-colonia-alemanya_1_5929938.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Dramaturga",
-     "significat": "Persona que escriu obres de teatre."
+     "paraula": "indemnització",
+     "significat": "Diners que rep un treballador quan perd la feina."
     },
     {
-     "paraula": "Tesi",
-     "significat": "Treball d'investigació llarg que es presenta per acabar uns estudis."
+     "paraula": "planta",
+     "significat": "Fàbrica."
     }
    ],
-   "pregunta": "Quin text va guanyar el torneig?",
-   "resposta": "«Guaret».",
+   "pregunta": "Quan deixarà Ford de fabricar cotxes a Colònia?",
+   "resposta": "El juny del 2028.",
    "quiz": [
     {
-     "pregunta": "Com és l'escenari del torneig?",
+     "pregunta": "Quin tipus d'empresa és Ford?",
      "opcions": [
-      "Una piscina",
-      "Un ring de boxa",
-      "Una pista de gel"
+      "De cotxes",
+      "De roba",
+      "De joguines"
      ],
-     "correcta": 1
+     "correcta": 0
     },
     {
-     "pregunta": "Quants anys fa la Nahir?",
+     "pregunta": "Quantes persones treballen a la fàbrica?",
      "opcions": [
-      "20",
-      "40",
-      "30"
+      "Unes 230",
+      "Unes 23.000",
+      "Unes 2.300"
      ],
      "correcta": 2
     },
     {
-     "pregunta": "Contra qui va fer la final Vilajosana?",
+     "pregunta": "Per què tanca la producció?",
      "opcions": [
-      "Xavi Morató",
-      "Hansi Flick",
-      "Marc Martínez"
+      "Perd diners a Europa",
+      "No té clients",
+      "Hi ha un incendi"
      ],
      "correcta": 0
     }
-   ],
-   "paraules": 102,
-   "minuts": 1
+   ]
   },
   {
-   "id": "20261201-11",
+   "id": "20261202-04",
+   "categoria": "economia",
+   "categoria_nom": "Economia",
+   "ambit": "Món",
+   "titol": "Baixa la inflació a l'eurozona per primer cop en mesos",
+   "text": "Els preus han pujat una mica menys al novembre als països que fan servir l'euro. Ho ha publicat Eurostat, l'oficina d'estadística de la Unió Europea. La inflació ha estat del 3,7%, tres dècimes menys que a l'octubre.\n\nÉs la primera baixada en cinc mesos. Abans, els preus havien pujat durant quatre mesos seguits. Això vol dir que les coses s'han encarit més a poc a poc.\n\nL'energia ha estat el principal motiu. Continua més cara que fa un any, un 18,1%, però menys que a l'octubre. Els serveis, com ara el transport o l'oci, s'han encarit un 3,1% i els productes industrials un 1,1%. En canvi, els aliments frescos han pujat més: un 5,1%.",
+   "paraules": 114,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/economia/macroeconomia/inflacio-zona-euro-retrocedeix-cop-cinc-mesos_25_5929623.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "inflació",
+     "significat": "Pujada general dels preus."
+    },
+    {
+     "paraula": "Eurostat",
+     "significat": "Oficina d'estadística de la Unió Europea."
+    }
+   ],
+   "pregunta": "Quina va ser la inflació al novembre?",
+   "resposta": "El 3,7%.",
+   "quiz": [
+    {
+     "pregunta": "Qui ha publicat les dades?",
+     "opcions": [
+      "Eurostat",
+      "Ara",
+      "Ford"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quant van pujar els aliments frescos?",
+     "opcions": [
+      "Un 1,1%",
+      "Un 18,1%",
+      "Un 5,1%"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Què ha fet baixar la inflació?",
+     "opcions": [
+      "Els serveis",
+      "L'energia",
+      "Els aliments"
+     ],
+     "correcta": 1
+    }
+   ]
+  },
+  {
+   "id": "20261202-05",
+   "categoria": "esports",
+   "categoria_nom": "Esports",
+   "ambit": "Catalunya",
+   "titol": "El Barça rep l'Atlètic amb el liderat en joc",
+   "text": "Aquest dimecres, a les 21.30, el Barça juga contra l'Atlètic de Madrid al Camp Nou. És un partit de Lliga. El Barça és líder amb 39 punts de 42 possibles. L'Atlètic és segon, amb 34 punts.\n\nEl partit s'ha avançat perquè la Supercopa d'Espanya es jugarà a Turquia al febrer.\n\nEl Barça arriba després de guanyar 5 a 1 al Deportivo, amb tres gols de Raphinha. No podrà comptar amb Fermín López, sancionat, ni amb Frenkie de Jong, lesionat. L'Atlètic ha guanyat els últims sis partits fora de casa. Aquesta temporada, l'Atlètic ja va perdre 2 a 1 contra el Barça.",
+   "paraules": 101,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/esports/barca/partit-barca-atletic-madrid-lliga-2026-2027_1_5929605.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "líder",
+     "significat": "Equip que va primer a la classificació."
+    },
+    {
+     "paraula": "sancionat",
+     "significat": "Que no pot jugar per un càstig."
+    }
+   ],
+   "pregunta": "Quants punts té l'Atlètic de Madrid?",
+   "resposta": "34 punts.",
+   "quiz": [
+    {
+     "pregunta": "On es juga el partit?",
+     "opcions": [
+      "Al Camp Nou",
+      "Al Metropolitano",
+      "A Turquia"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quants gols va marcar Raphinha al Deportivo?",
+     "opcions": [
+      "Un",
+      "Dos",
+      "Tres"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Per què Fermín López no pot jugar?",
+     "opcions": [
+      "Està sancionat",
+      "Està de vacances",
+      "Té febre"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261202-06",
+   "categoria": "esports",
+   "categoria_nom": "Esports",
+   "ambit": "Catalunya",
+   "titol": "Reus i Europa eliminen dos equips de Primera",
+   "text": "La Copa del Rei ha donat dues sorpreses. El Reus ha guanyat 3 a 1 el Racing de Santander, que juga a Primera. Ricardo Vaz ha fet dos gols abans del descans i Andy Alarcón n'ha afegit un altre a la represa. El Racing només ha fet un gol.\n\nL'Europa, de Gràcia, ha eliminat el Rayo Vallecano. Anava perdent 1 a 3, però va remuntar i va empatar a 4. Després de la pròrroga, va guanyar als penals.\n\nEl Reus ingressa 35.000 euros amb la victòria. Podria enfrontar-se al Barça al sorteig de la setmana vinent. Altres equips de Primera, com el Llevant i l'Elx, també han quedat eliminats.",
+   "paraules": 109,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/esports/futbol/reus-elimina-rival-primera-provoca-bogeria-municipal_1_5930328.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "pròrroga",
+     "significat": "Temps extra quan el partit acaba empatat."
+    },
+    {
+     "paraula": "penals",
+     "significat": "Llançaments des de l'àrea per decidir un empat."
+    }
+   ],
+   "pregunta": "Quin equip de Primera va perdre contra el Reus?",
+   "resposta": "El Racing de Santander.",
+   "quiz": [
+    {
+     "pregunta": "Quin resultat va tenir el Reus contra el Racing?",
+     "opcions": [
+      "3 a 1",
+      "1 a 0",
+      "4 a 4"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Com va guanyar l'Europa al Rayo?",
+     "opcions": [
+      "Amb un gol al minut final",
+      "Als penals",
+      "Per sorteig"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quants diners ingressa el Reus?",
+     "opcions": [
+      "3.500 euros",
+      "350.000 euros",
+      "35.000 euros"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261202-07",
+   "categoria": "successos",
+   "categoria_nom": "Successos",
+   "ambit": "Món",
+   "titol": "Naufragi de migrants a Mauritània: un centenar de morts",
+   "text": "Una barca amb migrants que anaven del Senegal a les illes Canàries ha bolcat prop de Nouadhibou, a Mauritània. Segons les autoritats locals, almenys cent persones han mort i unes 200 estan desaparegudes.\n\nUn portaveu de l'Ajuntament de Bargny, al Senegal, diu que a bord hi havia 395 persones. La barca havia sortit feia gairebé dues setmanes. Els passatgers es van quedar sense aigua ni menjar, i l'armada de Mauritània la va remolcar fins a terra.\n\nUns 177 supervivents tornaran a Bargny. Les autoritats avisen que la xifra de víctimes pot pujar. Aquest novembre ha estat un rècord d'arribades a les Canàries, amb més de 16.000 persones.",
+   "paraules": 107,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/societat/immigracio/almenys-100-migrants-moren-naufragi-mauritania-dirigien-canaries_1_5930034.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "naufragi",
+     "significat": "Accident d'una embarcació que s'enfonsa o bolca."
+    },
+    {
+     "paraula": "migrant",
+     "significat": "Persona que se'n va a viure a un altre lloc."
+    }
+   ],
+   "pregunta": "On anava la barca?",
+   "resposta": "A les illes Canàries.",
+   "quiz": [
+    {
+     "pregunta": "Des de quin país va sortir la barca?",
+     "opcions": [
+      "Del Senegal",
+      "De Mauritània",
+      "Del Marroc"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quantes persones hi havia a bord?",
+     "opcions": [
+      "177",
+      "395",
+      "16.000"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Qui va remolcar la barca fins a terra?",
+     "opcions": [
+      "Els pescadors",
+      "L'armada de Mauritània",
+      "Una empresa"
+     ],
+     "correcta": 1
+    }
+   ]
+  },
+  {
+   "id": "20261202-08",
+   "categoria": "successos",
+   "categoria_nom": "Successos",
+   "ambit": "Catalunya",
+   "titol": "Tornarà el trànsit al carrer Comte d'Urgell de Barcelona",
+   "text": "El trànsit tornarà en part al carrer Comte d'Urgell, de Barcelona. Feia temps que era tallat per les obres de la línia L8 dels Ferrocarrils de la Generalitat. Es reobrirà per alleugerir un tram de la Diagonal, que té molts embussos.\n\nEl 20 de desembre es reobrirà el tram entre la plaça de Francesc Macià i el carrer de Buenos Aires, amb dos carrils cap al mar. El 26 de gener es reobrirà el tram entre Còrsega i Rosselló, amb dos carrils cap a la muntanya.\n\nL'avinguda de Josep Tarradellas recuperarà tres carrils. Els autobusos 63, 67 i X1 tornaran al seu recorregut. Laia Bonet, primera tinent d'alcalde, ho considera una bona notícia.",
+   "paraules": 113,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/societat/barcelona/barcelona-reobre-part-transit-carrer-urgell_25_5930114.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "embús",
+     "significat": "Cua de vehicles que gairebé no avancen."
+    },
+    {
+     "paraula": "tram",
+     "significat": "Part d'un carrer o d'un camí."
+    }
+   ],
+   "pregunta": "Quin dia es reobrirà el primer tram?",
+   "resposta": "El 20 de desembre.",
+   "quiz": [
+    {
+     "pregunta": "Per què era tallat el carrer?",
+     "opcions": [
+      "Per una cursa",
+      "Per obres de la L8",
+      "Per neu"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quins autobusos recuperen el seu recorregut?",
+     "opcions": [
+      "63, 67 i X1",
+      "1, 2 i 3",
+      "V15 i H6"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quin dia es reobre el tram entre Còrsega i Rosselló?",
+     "opcions": [
+      "El 26 de gener",
+      "El 20 de desembre",
+      "El 1 de gener"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261202-09",
    "categoria": "cultura",
    "categoria_nom": "Cultura",
    "ambit": "Món",
-   "titol": "L'editorial catalana Ekaré rep un premi a Guadalajara",
-   "text": "L'editorial catalana Ekaré ha rebut l'Homenatge al Mèrit Editorial de la Fira Internacional del Llibre (FIL) de Guadalajara, a Mèxic. És una de les màximes distincions de la fira. Ekaré publica llibres infantils i juvenils.\n\nLa van fundar el 1978 a Caracas Verónica Uribe i Carmen Diana Dearden. Volien llibres per a nens que parlessin de la realitat llatinoamericana. El 1998 el director actual, Pablo Larraguibel, es va traslladar a Barcelona i l'editorial el va seguir. Ara té la seu al barri de Gràcia.\n\nEntre els seus llibres hi ha «Vamos a cazar un oso», de Michael Rosen i Helen Oxenbury. El director diu que tracten els nens com a lectors intel·ligents.",
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/cultura/20261201/11697453/catalana-ekare-gana-homenaje-merito-editorial-maxima-distincion-fil.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Editorial",
-     "significat": "Empresa que publica llibres."
-    },
-    {
-     "paraula": "Distinció",
-     "significat": "Premi o reconeixement."
-    }
-   ],
-   "pregunta": "On es va fundar Ekaré?",
-   "resposta": "A Caracas, el 1978.",
-   "quiz": [
-    {
-     "pregunta": "Quin tipus de llibres publica Ekaré?",
-     "opcions": [
-      "De cuina",
-      "D'història antiga",
-      "Infantils i juvenils"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "En quin any es va fundar?",
-     "opcions": [
-      "1978",
-      "1998",
-      "2024"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Per què van crear l'editorial?",
-     "opcions": [
-      "Per guanyar premis",
-      "Per tenir llibres per a nens sobre la realitat llatinoamericana",
-      "Per vendre diaris"
-     ],
-     "correcta": 1
-    }
-   ],
-   "paraules": 112,
-   "minuts": 1
-  },
-  {
-   "id": "20261201-12",
-   "categoria": "cultura",
-   "categoria_nom": "Cultura",
-   "ambit": "Catalunya",
-   "titol": "El Museu Arqueològic de Tarragona reobre el 4 de desembre",
-   "text": "El Museu Nacional Arqueològic de Tarragona reobrirà el divendres 4 de desembre. Estava tancat des del 2018, fa vuit anys. Mentrestant, la col·lecció va estar al Tinglado 4 del port.\n\nEl museu és a la plaça del Rei. S'ha renovat l'edifici i s'ha creat una exposició permanent nova amb 1.050 peces. Explica què va ser Tàrraco i com vivia la gent. Per primera vegada es mostra un sostre pintat de la vil·la romana dels Munts.\n\nLa inauguració oficial és a migdia. A la tarda hi haurà una festa a la plaça, amb els castellers i concerts. Hi haurà jornades de portes obertes fins al 6 de gener.",
+   "titol": "Mor l'actor Michael Caine a 93 anys",
+   "text": "L'actor britànic Michael Caine ha mort als 93 anys. La seva família ha explicat que va morir en pau a casa, envoltat dels seus.\n\nVa néixer el 1933 a Londres, en una família treballadora. El seu primer gran paper va ser a la pel·lícula Zulu, del 1964. Després va fer Alfie, Get Carter i Educating Rita. Va sortir en més de 150 pel·lícules.\n\nVa guanyar dos Oscars, per Hannah i les seves germanes i per Les normes de la casa de la sidra. També va fer d'Alfred, el majordom de Batman, a les pel·lícules de Christopher Nolan. El 2023 va publicar la seva primera novel·la, Deadly Game.",
+   "paraules": 107,
+   "minuts": 1,
    "fonts": [
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/cultura/historia/museu-nacional-arqueologic-tarragona-reobrira-4-desembre-gran-festa-popular_1_5928187.html"
+     "enllac": "https://www.ara.cat/cultura/cinema/mor-michael-caine-l-elegancia-cinema_1_5930085.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Tàrraco",
-     "significat": "El nom que tenia Tarragona a l'època romana."
+     "paraula": "Oscar",
+     "significat": "Premi molt important del cinema."
     },
     {
-     "paraula": "Exposició permanent",
-     "significat": "Mostra que sempre es pot visitar al museu."
+     "paraula": "majordom",
+     "significat": "Persona que cuida una casa gran."
     }
    ],
-   "pregunta": "Quants anys ha estat tancat el museu?",
-   "resposta": "Vuit anys.",
+   "pregunta": "Quin personatge de Batman va fer Caine?",
+   "resposta": "Alfred, el majordom.",
    "quiz": [
     {
-     "pregunta": "Quin dia reobre el museu?",
+     "pregunta": "Quants anys tenia Michael Caine?",
      "opcions": [
-      "El 6 de gener",
-      "El 4 de desembre",
-      "El 23 de desembre"
+      "83",
+      "93",
+      "103"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quantes peces té la nova exposició?",
+     "pregunta": "En quantes pel·lícules va sortir?",
      "opcions": [
-      "1.050",
-      "105",
-      "10.500"
+      "En més de 150",
+      "En 15",
+      "En 50"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Què es mostra per primera vegada?",
+     "pregunta": "Quants Oscars va guanyar?",
      "opcions": [
-      "Una moneda d'or",
-      "Un vaixell sencer",
-      "Un sostre pintat d'una vil·la romana"
+      "Cap",
+      "Un",
+      "Dos"
      ],
      "correcta": 2
     }
+   ]
+  },
+  {
+   "id": "20261202-10",
+   "categoria": "cultura",
+   "categoria_nom": "Cultura",
+   "ambit": "Catalunya",
+   "titol": "Les pintures profanes de Sixena arriben a l'Aragó",
+   "text": "Les pintures profanes del monestir de Sixena han sortit del Museu Nacional d'Art de Catalunya (MNAC). Ha passat de matinada, per una ordre d'un jutge. Han anat al monestir de Vilanova de Sixena, a l'Aragó.\n\nSón vuit taulers medievals amb escenes de la cort i de batalles. Els van treure del monestir als anys seixanta. El MNAC els tenia en dipòsit per a les monges del monestir. Un camió escortat per la policia els ha portat.\n\nEl director del MNAC, Pepe Serra, assegura que arribaran en el mateix estat. Es podran veure al públic cap al 2028. Encara no se sap què passarà amb les pintures murals de la sala capitular, que també han de tornar.",
+   "paraules": 116,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/cultura/patrimoni/pintures-profanes-sixena-deixen-mnac-arriben-arago_1_5929804.html"
+    }
    ],
-   "paraules": 107,
-   "minuts": 1
+   "glossari": [
+    {
+     "paraula": "profà",
+     "significat": "Que no és religiós."
+    },
+    {
+     "paraula": "dipòsit",
+     "significat": "Cosa que es guarda temporalment en un lloc."
+    }
+   ],
+   "pregunta": "Quantes pintures s'han traslladat?",
+   "resposta": "Vuit taulers.",
+   "quiz": [
+    {
+     "pregunta": "Des de quin museu han sortit les pintures?",
+     "opcions": [
+      "Del Prado",
+      "Del MNAC",
+      "Del Louvre"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Qui ha ordenat el trasllat?",
+     "opcions": [
+      "Un jutge",
+      "El museu",
+      "Un alcalde"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quan es podran veure al públic?",
+     "opcions": [
+      "Cap al 2028",
+      "Demà",
+      "El 1936"
+     ],
+     "correcta": 0
+    }
+   ]
   }
  ]
 }
