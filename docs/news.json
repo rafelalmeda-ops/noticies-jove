@@ -1,245 +1,363 @@
 {
- "data": "2026-12-02",
- "actualitzat": "2026-12-02T07:30:00+01:00",
+ "data": "2026-12-03",
+ "actualitzat": "2026-12-03T07:30:00+01:00",
  "histories": [
   {
-   "id": "20261202-01",
+   "id": "20261203-01",
+   "categoria": "politica",
+   "categoria_nom": "Política",
+   "ambit": "Espanya",
+   "titol": "El PP i Vox preparen negociar un govern",
+   "text": "El PP i Vox volen negociar un acord per formar el nou Govern d'Espanya. Segons La Vanguardia, ja hi ha hagut contactes previs entre els dos partits. La negociació encara no ha començat de manera oficial.\n\nMiguel Tellado, del PP, ha dit que està optimista. Recorda que els dos partits ja governen junts a quatre comunitats: Extremadura, Aragó, Castella i Lleó i Andalusia. Ignacio Garriga, de Vox, vol parlar primer del programa i després de repartir càrrecs. Diu que aquest desembre podria haver-hi pacte.\n\nAra Alberto Núñez Feijóo i Santiago Abascal han de triar els seus equips negociadors. Sobre immigració, Tellado diu que les postures dels dos partits són semblants.",
+   "paraules": 110,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/politica/20261203/11699344/pp-vox-ven-optimismo-acuerdo-rapido-gobierno.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "negociar",
+     "significat": "Parlar per posar-se d'acord."
+    },
+    {
+     "paraula": "comunitats",
+     "significat": "Territoris d'Espanya amb govern propi, com Andalusia."
+    }
+   ],
+   "pregunta": "A quantes comunitats governen ja junts el PP i Vox?",
+   "resposta": "A quatre.",
+   "quiz": [
+    {
+     "pregunta": "Què volen fer el PP i Vox?",
+     "opcions": [
+      "Convocar eleccions noves",
+      "Negociar un acord de Govern",
+      "Canviar de líders"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quin mes veu Vox possible per al pacte?",
+     "opcions": [
+      "Gener",
+      "Març",
+      "Desembre"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Per què diu Tellado que serà fàcil?",
+     "opcions": [
+      "Ja governen junts en quatre comunitats",
+      "Tenen els mateixos líders",
+      "Han signat ja un acord"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261203-02",
    "categoria": "politica",
    "categoria_nom": "Política",
    "ambit": "Catalunya",
-   "titol": "Puigdemont tornarà a Catalunya el 12 de desembre",
-   "text": "Carles Puigdemont tornarà a Catalunya el 12 de desembre. Fa nou anys que viu a l'exili. Ha dit que el retorn serà solemne i institucional.\n\nArribarà amb un vol matinal des de Bèlgica fins a Barcelona. Els Mossos d'Esquadra l'acompanyaran, perquè el Ministeri de l'Interior ha aprovat que recuperi l'escorta. A les 11 hi haurà una concentració davant del Parlament, convocada per Òmnium, l'ANC i altres entitats.\n\nLa Mesa del Parlament, formada per Junts, PSC i ERC, ha aprovat obrir la cambra per rebre'l. El grup del PSC ha dit que no assistirà a la part pública de l'acte. El president Salvador Illa s'ha compromès a reunir-s'hi, però encara no hi ha data.",
-   "paraules": 113,
+   "titol": "Catalunya aprova una llei per a infants malalts",
+   "text": "El Parlament de Catalunya ha aprovat aquest dimecres una llei d'atenció pal·liativa pediàtrica. Serveix per cuidar infants i joves amb malalties greus i complexes. Segons El País, és la primera llei d'aquest tipus a Espanya.\n\nLa llei converteix aquesta atenció en un dret. Fins ara, moltes famílies depenien de la bona voluntat dels professionals i del lloc on vivien. La llei preveu atenció les 24 hores, recursos per a les unitats i formació per als professionals.\n\nVa tenir 122 vots a favor, cap en contra i 11 abstencions de Vox. Ara falta decidir com es finançarà. Segons El País, les famílies expliquen que fins ara havien de trucar als metges pel seu compte quan hi havia una urgència.",
+   "paraules": 118,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/politica/aixi-sera-retorn-puigdemont-12-desembre_1_5929784.html"
+     "nom": "El País",
+     "enllac": "https://elpais.com/sociedad/2026-12-02/cataluna-aprueba-una-ley-pionera-para-garantizar-los-cuidados-paliativos-a-los-ninos-hemos-dependido-mucho-tiempo-de-la-buena-voluntad-de-los-profesionales.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "exili",
-     "significat": "Viure fora del teu país per motius polítics."
+     "paraula": "atenció pal·liativa",
+     "significat": "Cures per millorar la vida de qui té una malaltia greu."
     },
     {
-     "paraula": "Mesa del Parlament",
-     "significat": "Grup que dirigeix el funcionament del Parlament."
+     "paraula": "abstenció",
+     "significat": "Quan algú no vota ni a favor ni en contra."
     }
    ],
-   "pregunta": "Des d'on tornarà Puigdemont?",
-   "resposta": "Des de Bèlgica.",
+   "pregunta": "Quants vots a favor va rebre la llei?",
+   "resposta": "122.",
    "quiz": [
     {
-     "pregunta": "Quin dia tornarà Puigdemont a Catalunya?",
+     "pregunta": "Què regula la nova llei?",
      "opcions": [
-      "El 12 de desembre",
-      "El 1 de desembre",
-      "El 16 de desembre"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quants anys fa que és a l'exili?",
-     "opcions": [
-      "Tres anys",
-      "Nou anys",
-      "Vint anys"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Qui l'acompanyarà quan arribi?",
-     "opcions": [
-      "La Guàrdia Civil",
-      "Els Mossos d'Esquadra",
-      "Els bombers"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261202-02",
-   "categoria": "politica",
-   "categoria_nom": "Política",
-   "ambit": "Món",
-   "titol": "L'oposició d'Israel pacta formar un govern sense Netanyahu",
-   "text": "A Israel, partits de l'oposició diuen que han pactat formar govern sense Benjamin Netanyahu. Ho ha anunciat Gadi Eisenkot, que lidera el partit Yashar. Segons l'acord, Naftali Bennett seria ministre de Finances i Yair Lapid, de Relacions Exteriors.\n\nEls partits del pacte sumen 48 dels 120 escons del Parlament. Per tenir majoria en calen 61. Per això necessiten el suport d'altres partits, com Judaisme Unit de la Torà, que té set escons.\n\nEisenkot vol votar el govern aquesta setmana. Diu que les converses amb Netanyahu han fracassat. Netanyahu li respon que Eisenkot vol governar amb diputats àrabs, i ha convocat els seus seguidors a protestar davant del Parlament.",
-   "paraules": 108,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/internacional/proxim-orient/l-oposicio-d-israel-acord-formar-govern-netanyahu_1_5929785.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "escó",
-     "significat": "Lloc d'un diputat al Parlament."
-    },
-    {
-     "paraula": "oposició",
-     "significat": "Partits que no governen."
-    }
-   ],
-   "pregunta": "Quants escons calen per tenir majoria?",
-   "resposta": "61.",
-   "quiz": [
-    {
-     "pregunta": "Qui ha anunciat l'acord?",
-     "opcions": [
-      "Gadi Eisenkot",
-      "Benjamin Netanyahu",
-      "Naftali Bennett"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quants escons sumen els partits del pacte?",
-     "opcions": [
-      "61",
-      "120",
-      "48"
+      "Escoles de música",
+      "Transport públic",
+      "Cures per a infants molt malalts"
      ],
      "correcta": 2
     },
     {
-     "pregunta": "Per què necessiten el suport d'altres partits?",
+     "pregunta": "Quants vots en contra va tenir?",
      "opcions": [
-      "Per fer una festa",
-      "No arriben a la majoria",
-      "Per canviar de nom"
+      "Cap",
+      "Onze",
+      "Cent vint-i-dos"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Què falta decidir encara?",
+     "opcions": [
+      "On serà el Parlament",
+      "Com es pagarà",
+      "Qui la va escriure"
      ],
      "correcta": 1
     }
    ]
   },
   {
-   "id": "20261202-03",
+   "id": "20261203-03",
    "categoria": "economia",
    "categoria_nom": "Economia",
-   "ambit": "Món",
-   "titol": "Ford deixarà de fabricar cotxes a Colònia el 2028",
-   "text": "L'empresa Ford ha anunciat que deixarà de fabricar cotxes a la seva fàbrica de Colònia, a Alemanya. Ho farà el juny del 2028. La fàbrica funciona des del 1931 i hi treballen unes 2.300 persones.\n\nFord explica que el seu negoci de cotxes a Europa perd diners. Segons l'empresa, ja no és possible produir cotxes amb beneficis en aquesta planta. El president de Ford Europa, Jim Baumbick, ha dit que no es pot tancar la diferència de costos a Alemanya.\n\nL'empresa promet ajudes als treballadors afectats, amb indemnitzacions pactades el 2025. La fabricació de peces continuarà a Alemanya. A més, crearà un grup de treball per decidir què es pot fer amb els terrenys.",
-   "paraules": 114,
+   "ambit": "Catalunya",
+   "titol": "L'ús de la intel·ligència artificial creix a les empreses catalanes",
+   "text": "El 24 % de les empreses catalanes de deu o més treballadors utilitzen alguna eina d'intel·ligència artificial (IA). Fa un any era el 14 %. Ho diu un informe de la Cambra de Comerç de Barcelona.\n\nCatalunya supera la mitjana d'Espanya, que és del 20 %, i la de la Unió Europea. La IA s'utilitza més en els serveis, amb un 27,4 %, que no pas en la indústria o la construcció, amb un 18 %.\n\nLa Cambra explica que, de moment, la IA no ha fet perdre molta feina. Però entre el 2023 i el 2025 hi va haver un 2,4 % menys de contractacions a Catalunya. Va ser més d'un 7 % menys en les feines més afectades.",
+   "paraules": 120,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/economia/automocio/ford-deixara-produir-cotxes-seva-fabrica-colonia-alemanya_1_5929938.html"
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/economia/20261202/11699320/ia-crece-24-empresa-catalana.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "indemnització",
-     "significat": "Diners que rep un treballador quan perd la feina."
+     "paraula": "intel·ligència artificial",
+     "significat": "Programes d'ordinador que fan tasques que semblen pròpies de persones."
     },
     {
-     "paraula": "planta",
-     "significat": "Fàbrica."
+     "paraula": "contractació",
+     "significat": "Quan una empresa fa un contracte a un treballador."
     }
    ],
-   "pregunta": "Quan deixarà Ford de fabricar cotxes a Colònia?",
-   "resposta": "El juny del 2028.",
+   "pregunta": "Quin percentatge d'empreses catalanes usa IA?",
+   "resposta": "El 24 %.",
    "quiz": [
     {
-     "pregunta": "Quin tipus d'empresa és Ford?",
+     "pregunta": "Quina organització ha fet l'informe?",
      "opcions": [
-      "De cotxes",
-      "De roba",
-      "De joguines"
+      "El Parlament",
+      "La Cambra de Comerç de Barcelona",
+      "Una escola"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quin percentatge era fa un any?",
+     "opcions": [
+      "El 14 %",
+      "El 20 %",
+      "El 7 %"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quantes persones treballen a la fàbrica?",
+     "pregunta": "On s'utilitza més la IA?",
      "opcions": [
-      "Unes 230",
-      "Unes 23.000",
-      "Unes 2.300"
+      "En la construcció",
+      "En l'aigua",
+      "En els serveis"
      ],
      "correcta": 2
-    },
-    {
-     "pregunta": "Per què tanca la producció?",
-     "opcions": [
-      "Perd diners a Europa",
-      "No té clients",
-      "Hi ha un incendi"
-     ],
-     "correcta": 0
     }
    ]
   },
   {
-   "id": "20261202-04",
+   "id": "20261203-04",
    "categoria": "economia",
    "categoria_nom": "Economia",
-   "ambit": "Món",
-   "titol": "Baixa la inflació a l'eurozona per primer cop en mesos",
-   "text": "Els preus han pujat una mica menys al novembre als països que fan servir l'euro. Ho ha publicat Eurostat, l'oficina d'estadística de la Unió Europea. La inflació ha estat del 3,7%, tres dècimes menys que a l'octubre.\n\nÉs la primera baixada en cinc mesos. Abans, els preus havien pujat durant quatre mesos seguits. Això vol dir que les coses s'han encarit més a poc a poc.\n\nL'energia ha estat el principal motiu. Continua més cara que fa un any, un 18,1%, però menys que a l'octubre. Els serveis, com ara el transport o l'oci, s'han encarit un 3,1% i els productes industrials un 1,1%. En canvi, els aliments frescos han pujat més: un 5,1%.",
-   "paraules": 114,
+   "ambit": "Espanya",
+   "titol": "Més de 544.000 estrangers regularitzats ja treballen a Espanya",
+   "text": "El Govern diu que 544.800 persones estrangeres treballen a Espanya després d'acollir-se a la regularització extraordinària. Aquest procés va començar a l'abril. La dada és del 30 de novembre.\n\nEl 18,4 % treballa en bars i restaurants i el 14,2 % en la construcció. Segons El País, són els sectors que ja tenen més estrangers.\n\nAntonio Garamendi, president de la patronal CEOE, va dir que a les empreses els falta gent i que cal una immigració ordenada. El partit Vox va respondre que portar mà d'obra barata perjudica el treball a Espanya. Cada part defensa una idea diferent sobre el paper de la immigració.",
+   "paraules": 104,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/economia/macroeconomia/inflacio-zona-euro-retrocedeix-cop-cinc-mesos_25_5929623.html"
+     "nom": "El País",
+     "enllac": "https://elpais.com/economia/2026-12-03/en-que-trabajan-los-extranjeros-regularizados-del-18-de-la-hosteleria-al-5-de-la-industria.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "inflació",
-     "significat": "Pujada general dels preus."
+     "paraula": "regularització",
+     "significat": "Procés perquè una persona estrangera tingui papers per viure i treballar legalment."
     },
     {
-     "paraula": "Eurostat",
-     "significat": "Oficina d'estadística de la Unió Europea."
+     "paraula": "patronal",
+     "significat": "Organització que representa les empreses."
     }
    ],
-   "pregunta": "Quina va ser la inflació al novembre?",
-   "resposta": "El 3,7%.",
+   "pregunta": "Quin percentatge treballa en bars i restaurants?",
+   "resposta": "El 18,4 %.",
    "quiz": [
     {
-     "pregunta": "Qui ha publicat les dades?",
+     "pregunta": "Quantes persones estrangeres treballen gràcies al procés?",
      "opcions": [
-      "Eurostat",
-      "Ara",
-      "Ford"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quant van pujar els aliments frescos?",
-     "opcions": [
-      "Un 1,1%",
-      "Un 18,1%",
-      "Un 5,1%"
+      "54.480",
+      "5 milions",
+      "544.800"
      ],
      "correcta": 2
     },
     {
-     "pregunta": "Què ha fet baixar la inflació?",
+     "pregunta": "Quan va començar la regularització?",
      "opcions": [
-      "Els serveis",
-      "L'energia",
-      "Els aliments"
+      "A l'abril",
+      "A l'octubre",
+      "Al gener"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Què va dir Garamendi?",
+     "opcions": [
+      "Que sobren treballadors",
+      "Que a les empreses els falta gent",
+      "Que cal tancar fronteres"
      ],
      "correcta": 1
     }
    ]
   },
   {
-   "id": "20261202-05",
+   "id": "20261203-05",
+   "categoria": "medi_ambient",
+   "categoria_nom": "Medi ambient",
+   "ambit": "Món",
+   "titol": "Les bateries es dupliquen, però se'n recicla poc",
+   "text": "Les bateries que es venen al món s'han més que duplicat en 14 anys. El 2010 eren 11,1 milions de tones i el 2024 van ser 25,8 milions. Ho diu el primer Monitor Global de Bateries, d'un institut de l'ONU anomenat Unitar.\n\nEl cotxe elèctric i els sistemes d'emmagatzemar energia expliquen part de l'augment. Es calcula que el 2030 seran 38 milions de tones.\n\nEl 2024 es van generar 15,6 milions de tones de bateries ja usades. Només es va poder comprovar que el 57 % es gestionava segons la norma. L'informe demana millorar la recollida i el reciclatge, per exemple deixant les piles usades quan es fa la compra.",
+   "paraules": 110,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/clima-y-medio-ambiente/2026-12-03/el-coche-electrico-impulsa-que-las-baterias-se-dupliquen-en-14-anos-pero-solo-el-57-de-las-usadas-se-reciclan.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "reciclatge",
+     "significat": "Tornar a aprofitar els materials d'objectes usats."
+    },
+    {
+     "paraula": "emmagatzemar",
+     "significat": "Guardar per utilitzar més tard."
+    }
+   ],
+   "pregunta": "Quantes tones de bateries es van vendre el 2024?",
+   "resposta": "25,8 milions.",
+   "quiz": [
+    {
+     "pregunta": "Què ha publicat l'institut de l'ONU?",
+     "opcions": [
+      "El primer Monitor Global de Bateries",
+      "Un llibre de cuina",
+      "Una llei nova"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quin percentatge d'usades es gestiona bé?",
+     "opcions": [
+      "El 90 %",
+      "El 57 %",
+      "El 10 %"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Què demana l'informe?",
+     "opcions": [
+      "Prohibir els cotxes",
+      "Fabricar més bateries",
+      "Millorar la recollida i el reciclatge"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261203-06",
+   "categoria": "medi_ambient",
+   "categoria_nom": "Medi ambient",
+   "ambit": "Món",
+   "titol": "Els països negocien per desbloquejar l'informe del clima",
+   "text": "Negociadors de prop de 200 països es reuneixen aquesta setmana per Zoom. Volen desbloquejar el calendari i el pressupost de l'IPCC, el grup d'experts de l'ONU sobre el canvi climàtic. Segons El País, la reunió acaba dijous. La trobada anterior, a Etiòpia, va acabar sense acord.\n\nL'IPCC no fa ciència nova. Els seus experts reuneixen milers d'estudis per explicar com evoluciona el clima. Fins ara ha publicat sis informes i el setè hauria d'estar llest el 2028.\n\nSegons El País, l'Aràbia Saudita i Rússia bloquegen el calendari, i l'Índia s'hi ha afegit perquè hi ha pocs científics del sud global. La UE i alguns estats insulars volen avançar. Si no hi ha acord, l'IPCC podria quedar aturat.",
+   "paraules": 117,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/clima-y-medio-ambiente/2026-12-02/claves-de-la-reunion-que-busca-sacar-de-la-paralisis-al-ipcc-la-ciencia-climatica-se-juega-su-futuro.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "IPCC",
+     "significat": "Grup d'experts de l'ONU que explica el canvi climàtic."
+    },
+    {
+     "paraula": "pressupost",
+     "significat": "Diners previstos per a un projecte."
+    }
+   ],
+   "pregunta": "Per a quin any s'espera el setè informe?",
+   "resposta": "Per al 2028.",
+   "quiz": [
+    {
+     "pregunta": "Com és la reunió d'aquesta setmana?",
+     "opcions": [
+      "En un estadi",
+      "Per Zoom",
+      "Dins d'un avió"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quants informes ha publicat l'IPCC fins ara?",
+     "opcions": [
+      "Sis",
+      "Dos",
+      "Vint"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Què passa si no hi ha acord?",
+     "opcions": [
+      "Es prohibeix el clima",
+      "Es fa un informe més curt",
+      "L'IPCC podria quedar aturat"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261203-07",
    "categoria": "esports",
    "categoria_nom": "Esports",
    "ambit": "Catalunya",
-   "titol": "El Barça rep l'Atlètic amb el liderat en joc",
-   "text": "Aquest dimecres, a les 21.30, el Barça juga contra l'Atlètic de Madrid al Camp Nou. És un partit de Lliga. El Barça és líder amb 39 punts de 42 possibles. L'Atlètic és segon, amb 34 punts.\n\nEl partit s'ha avançat perquè la Supercopa d'Espanya es jugarà a Turquia al febrer.\n\nEl Barça arriba després de guanyar 5 a 1 al Deportivo, amb tres gols de Raphinha. No podrà comptar amb Fermín López, sancionat, ni amb Frenkie de Jong, lesionat. L'Atlètic ha guanyat els últims sis partits fora de casa. Aquesta temporada, l'Atlètic ja va perdre 2 a 1 contra el Barça.",
-   "paraules": 101,
+   "titol": "El Barça guanya l'Atlètic amb un gol de Lamine Yamal",
+   "text": "El Barça ha guanyat 2-0 l'Atlètic de Madrid al Camp Nou, en un partit de la Lliga. Segons El País, l'Atlètic ha quedat a vuit punts.\n\nEl primer gol va ser de penal. Lamine Yamal va provocar la falta i Raphinha va marcar. Després, Lamine va fer el segon gol després de driblar diversos rivals.\n\nL'entrenador, Hansi Flick, va canviar l'alineació per protegir millor la defensa. L'equip va jugar amb més calma i menys risc que d'habitud.\n\nLamine Yamal es va retirar lesionat després del gol, i al Camp Nou hi va haver preocupació. Aquest cop, Julián Álvarez no va ser protagonista.",
+   "paraules": 102,
    "minuts": 1,
    "fonts": [
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/deportes/futbol/2026-12-02/lamine-hace-buena-a-la-defensa-del-barca.html"
+    },
     {
      "nom": "Ara",
      "enllac": "https://www.ara.cat/esports/barca/partit-barca-atletic-madrid-lliga-2026-2027_1_5929605.html"
@@ -247,328 +365,454 @@
    ],
    "glossari": [
     {
-     "paraula": "líder",
-     "significat": "Equip que va primer a la classificació."
+     "paraula": "penal",
+     "significat": "Tir directe a porteria per una falta dins de l'àrea."
     },
     {
-     "paraula": "sancionat",
-     "significat": "Que no pot jugar per un càstig."
+     "paraula": "alineació",
+     "significat": "Els jugadors que l'entrenador posa a jugar."
     }
    ],
-   "pregunta": "Quants punts té l'Atlètic de Madrid?",
-   "resposta": "34 punts.",
+   "pregunta": "Quin va ser el resultat del partit?",
+   "resposta": "El Barça va guanyar 2-0.",
    "quiz": [
     {
-     "pregunta": "On es juga el partit?",
+     "pregunta": "Qui va marcar el penal?",
      "opcions": [
-      "Al Camp Nou",
-      "Al Metropolitano",
-      "A Turquia"
+      "Lamine Yamal",
+      "Raphinha",
+      "Julián Álvarez"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "A quants punts ha quedat l'Atlètic?",
+     "opcions": [
+      "A vuit punts",
+      "A dos punts",
+      "A vint punts"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quants gols va marcar Raphinha al Deportivo?",
+     "pregunta": "Què va passar amb Lamine després del gol?",
      "opcions": [
-      "Un",
-      "Dos",
-      "Tres"
+      "Va fer un tercer gol",
+      "Va canviar d'equip",
+      "Es va retirar lesionat"
      ],
      "correcta": 2
-    },
-    {
-     "pregunta": "Per què Fermín López no pot jugar?",
-     "opcions": [
-      "Està sancionat",
-      "Està de vacances",
-      "Té febre"
-     ],
-     "correcta": 0
     }
    ]
   },
   {
-   "id": "20261202-06",
+   "id": "20261203-08",
    "categoria": "esports",
    "categoria_nom": "Esports",
-   "ambit": "Catalunya",
-   "titol": "Reus i Europa eliminen dos equips de Primera",
-   "text": "La Copa del Rei ha donat dues sorpreses. El Reus ha guanyat 3 a 1 el Racing de Santander, que juga a Primera. Ricardo Vaz ha fet dos gols abans del descans i Andy Alarcón n'ha afegit un altre a la represa. El Racing només ha fet un gol.\n\nL'Europa, de Gràcia, ha eliminat el Rayo Vallecano. Anava perdent 1 a 3, però va remuntar i va empatar a 4. Després de la pròrroga, va guanyar als penals.\n\nEl Reus ingressa 35.000 euros amb la victòria. Podria enfrontar-se al Barça al sorteig de la setmana vinent. Altres equips de Primera, com el Llevant i l'Elx, també han quedat eliminats.",
-   "paraules": 109,
+   "ambit": "Espanya",
+   "titol": "El Reial Madrid guanya 0-4 a la Reial Societat",
+   "text": "El Reial Madrid ha guanyat 4-0 a la Reial Societat a Sant Sebastià, en un partit de la Lliga. Segons El País, el protagonista va ser el jugador turc Arda Güler.\n\nGüler va dirigir el joc del Madrid i va marcar un gol de falta. El xut va fer una corba al voltant de la barrera.\n\nLa Reial Societat va encadenar la quarta derrota seguida. Ara és el segon equip que ha rebut més gols de la Lliga.\n\nEl Madrid venia d'una derrota contra l'Alabès. Jude Bellingham no va poder jugar perquè havia estat expulsat en aquell partit, però va veure el partit des de la llotja.",
+   "paraules": 107,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/esports/futbol/reus-elimina-rival-primera-provoca-bogeria-municipal_1_5930328.html"
+     "nom": "El País",
+     "enllac": "https://elpais.com/deportes/futbol/2026-12-02/el-madrid-de-guler-derrite-a-la-real-sociedad.html"
+    },
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/deportes/20261203/11699366/mou-gana-0-4-habla-arb"
     }
    ],
    "glossari": [
     {
-     "paraula": "pròrroga",
-     "significat": "Temps extra quan el partit acaba empatat."
+     "paraula": "falta",
+     "significat": "Infracció d'un jugador contra un altre."
     },
     {
-     "paraula": "penals",
-     "significat": "Llançaments des de l'àrea per decidir un empat."
+     "paraula": "llotja",
+     "significat": "Lloc elevat de l'estadi des d'on veuen el partit alguns convidats."
     }
    ],
-   "pregunta": "Quin equip de Primera va perdre contra el Reus?",
-   "resposta": "El Racing de Santander.",
+   "pregunta": "Qui va marcar el gol de falta?",
+   "resposta": "Arda Güler.",
    "quiz": [
     {
-     "pregunta": "Quin resultat va tenir el Reus contra el Racing?",
+     "pregunta": "Contra qui va jugar el Madrid?",
      "opcions": [
-      "3 a 1",
-      "1 a 0",
-      "4 a 4"
+      "Contra l'Atlètic",
+      "Contra l'Alabès",
+      "Contra la Reial Societat"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Quantes derrotes seguides porta la Reial Societat?",
+     "opcions": [
+      "Quatre",
+      "Una",
+      "Deu"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Com va guanyar l'Europa al Rayo?",
+     "pregunta": "Per què no va jugar Bellingham?",
      "opcions": [
-      "Amb un gol al minut final",
-      "Als penals",
-      "Per sorteig"
+      "Perquè estava malalt",
+      "Perquè estava expulsat del partit anterior",
+      "Perquè era de vacances"
+     ],
+     "correcta": 1
+    }
+   ]
+  },
+  {
+   "id": "20261203-09",
+   "categoria": "successos",
+   "categoria_nom": "Successos",
+   "ambit": "Catalunya",
+   "titol": "Badalona: més de 209 quilos de haixix",
+   "text": "La Guàrdia Urbana de Badalona ha trobat més de 209 quilos de haixix. L'actuació va ser el 20 de novembre al barri de la Morera.\n\nEls agents van entrar en un pis de l'avinguda de Roma i hi van trobar molts paquets amb aquesta droga. En total eren 209,684 quilos. També hi havia 24.000 euros en efectiu.\n\nVa ser detingut un home de 36 anys, que viu a Badalona i no tenia antecedents. Ha passat a disposició judicial.\n\nL'alcalde, Xavier Garcia Albiol, ha felicitat la Guàrdia Urbana. Ha dit que el tràfic de droga posa en risc la salut pública i la convivència als barris.",
+   "paraules": 105,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/local/barcelones-nord/20261202/11699303/guardia-urbana-badalona-interviene-mas-209-kilos-hachis-barrio-morera.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "haixix",
+     "significat": "Una droga feta amb la planta del cànem."
+    },
+    {
+     "paraula": "antecedents",
+     "significat": "Delictes comesos abans."
+    }
+   ],
+   "pregunta": "Quants diners en efectiu van trobar?",
+   "resposta": "24.000 euros.",
+   "quiz": [
+    {
+     "pregunta": "Què va trobar la Guàrdia Urbana?",
+     "opcions": [
+      "Joies robades",
+      "Més de 209 quilos de haixix",
+      "Cotxes antics"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quants diners ingressa el Reus?",
+     "pregunta": "Quina edat tenia l'home detingut?",
      "opcions": [
-      "3.500 euros",
-      "350.000 euros",
-      "35.000 euros"
+      "36 anys",
+      "60 anys",
+      "20 anys"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Per què va felicitar l'alcalde els agents?",
+     "opcions": [
+      "Per guanyar un partit",
+      "Per obrir una escola",
+      "Per treure droga del carrer"
      ],
      "correcta": 2
     }
    ]
   },
   {
-   "id": "20261202-07",
+   "id": "20261203-10",
    "categoria": "successos",
    "categoria_nom": "Successos",
-   "ambit": "Món",
-   "titol": "Naufragi de migrants a Mauritània: un centenar de morts",
-   "text": "Una barca amb migrants que anaven del Senegal a les illes Canàries ha bolcat prop de Nouadhibou, a Mauritània. Segons les autoritats locals, almenys cent persones han mort i unes 200 estan desaparegudes.\n\nUn portaveu de l'Ajuntament de Bargny, al Senegal, diu que a bord hi havia 395 persones. La barca havia sortit feia gairebé dues setmanes. Els passatgers es van quedar sense aigua ni menjar, i l'armada de Mauritània la va remolcar fins a terra.\n\nUns 177 supervivents tornaran a Bargny. Les autoritats avisen que la xifra de víctimes pot pujar. Aquest novembre ha estat un rècord d'arribades a les Canàries, amb més de 16.000 persones.",
-   "paraules": 107,
+   "ambit": "Espanya",
+   "titol": "Detingut per enganyar hotels amb cartes falses",
+   "text": "La Policia Nacional ha detingut un home acusat d'estafar més d'un milió d'euros a empreses que gestionen cadenes d'hotels. Ho ha explicat aquest dimecres en un comunicat. Se l'acusa d'estafa i de falsificar documents.\n\nSegons la policia, el sospitós enviava cartes de pagament falses. Hi imitava els segells de les autoritats tributàries. Així demanava als hotels transferències molt més grans que les que tocava pagar.\n\nAlgunes vegades demanava pagar abans uns impostos o taxes municipals. Després presentava justificants falsos.\n\nLa policia també investiga la dona del detingut i ha demanat bloquejar els comptes. Recomana a les empreses comprovar per telèfon o en persona qualsevol canvi de dades bancàries.",
+   "paraules": 108,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/immigracio/almenys-100-migrants-moren-naufragi-mauritania-dirigien-canaries_1_5930034.html"
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/sucesos/20261202/11699024/arrestado-crear-cartas-pago-falsos-sellos-tributarios-estafar-mas-millon-euros-cadenas-hoteleras.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "naufragi",
-     "significat": "Accident d'una embarcació que s'enfonsa o bolca."
+     "paraula": "estafa",
+     "significat": "Enganyar algú per quedar-se els seus diners."
     },
     {
-     "paraula": "migrant",
-     "significat": "Persona que se'n va a viure a un altre lloc."
+     "paraula": "impostos",
+     "significat": "Diners que es paguen a l'Estat per tenir serveis públics."
     }
    ],
-   "pregunta": "On anava la barca?",
-   "resposta": "A les illes Canàries.",
+   "pregunta": "Quant diners es van estafar?",
+   "resposta": "Més d'un milió d'euros.",
    "quiz": [
     {
-     "pregunta": "Des de quin país va sortir la barca?",
+     "pregunta": "Qui va fer la detenció?",
      "opcions": [
-      "Del Senegal",
-      "De Mauritània",
-      "Del Marroc"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quantes persones hi havia a bord?",
-     "opcions": [
-      "177",
-      "395",
-      "16.000"
+      "Els bombers",
+      "La Policia Nacional",
+      "Els mestres"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Qui va remolcar la barca fins a terra?",
+     "pregunta": "Quin document falsificava el sospitós?",
      "opcions": [
-      "Els pescadors",
-      "L'armada de Mauritània",
-      "Una empresa"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261202-08",
-   "categoria": "successos",
-   "categoria_nom": "Successos",
-   "ambit": "Catalunya",
-   "titol": "Tornarà el trànsit al carrer Comte d'Urgell de Barcelona",
-   "text": "El trànsit tornarà en part al carrer Comte d'Urgell, de Barcelona. Feia temps que era tallat per les obres de la línia L8 dels Ferrocarrils de la Generalitat. Es reobrirà per alleugerir un tram de la Diagonal, que té molts embussos.\n\nEl 20 de desembre es reobrirà el tram entre la plaça de Francesc Macià i el carrer de Buenos Aires, amb dos carrils cap al mar. El 26 de gener es reobrirà el tram entre Còrsega i Rosselló, amb dos carrils cap a la muntanya.\n\nL'avinguda de Josep Tarradellas recuperarà tres carrils. Els autobusos 63, 67 i X1 tornaran al seu recorregut. Laia Bonet, primera tinent d'alcalde, ho considera una bona notícia.",
-   "paraules": 113,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/barcelona/barcelona-reobre-part-transit-carrer-urgell_25_5930114.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "embús",
-     "significat": "Cua de vehicles que gairebé no avancen."
-    },
-    {
-     "paraula": "tram",
-     "significat": "Part d'un carrer o d'un camí."
-    }
-   ],
-   "pregunta": "Quin dia es reobrirà el primer tram?",
-   "resposta": "El 20 de desembre.",
-   "quiz": [
-    {
-     "pregunta": "Per què era tallat el carrer?",
-     "opcions": [
-      "Per una cursa",
-      "Per obres de la L8",
-      "Per neu"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quins autobusos recuperen el seu recorregut?",
-     "opcions": [
-      "63, 67 i X1",
-      "1, 2 i 3",
-      "V15 i H6"
+      "Cartes de pagament amb segells falsos",
+      "Bitllets de tren",
+      "Carnets de biblioteca"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quin dia es reobre el tram entre Còrsega i Rosselló?",
+     "pregunta": "Què recomana la policia a les empreses?",
      "opcions": [
-      "El 26 de gener",
-      "El 20 de desembre",
-      "El 1 de gener"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261202-09",
-   "categoria": "cultura",
-   "categoria_nom": "Cultura",
-   "ambit": "Món",
-   "titol": "Mor l'actor Michael Caine a 93 anys",
-   "text": "L'actor britànic Michael Caine ha mort als 93 anys. La seva família ha explicat que va morir en pau a casa, envoltat dels seus.\n\nVa néixer el 1933 a Londres, en una família treballadora. El seu primer gran paper va ser a la pel·lícula Zulu, del 1964. Després va fer Alfie, Get Carter i Educating Rita. Va sortir en més de 150 pel·lícules.\n\nVa guanyar dos Oscars, per Hannah i les seves germanes i per Les normes de la casa de la sidra. També va fer d'Alfred, el majordom de Batman, a les pel·lícules de Christopher Nolan. El 2023 va publicar la seva primera novel·la, Deadly Game.",
-   "paraules": 107,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/cultura/cinema/mor-michael-caine-l-elegancia-cinema_1_5930085.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Oscar",
-     "significat": "Premi molt important del cinema."
-    },
-    {
-     "paraula": "majordom",
-     "significat": "Persona que cuida una casa gran."
-    }
-   ],
-   "pregunta": "Quin personatge de Batman va fer Caine?",
-   "resposta": "Alfred, el majordom.",
-   "quiz": [
-    {
-     "pregunta": "Quants anys tenia Michael Caine?",
-     "opcions": [
-      "83",
-      "93",
-      "103"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "En quantes pel·lícules va sortir?",
-     "opcions": [
-      "En més de 150",
-      "En 15",
-      "En 50"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quants Oscars va guanyar?",
-     "opcions": [
-      "Cap",
-      "Un",
-      "Dos"
+      "Pagar sempre de pressa",
+      "No tenir comptes",
+      "Comprovar els canvis de dades bancàries"
      ],
      "correcta": 2
     }
    ]
   },
   {
-   "id": "20261202-10",
-   "categoria": "cultura",
-   "categoria_nom": "Cultura",
-   "ambit": "Catalunya",
-   "titol": "Les pintures profanes de Sixena arriben a l'Aragó",
-   "text": "Les pintures profanes del monestir de Sixena han sortit del Museu Nacional d'Art de Catalunya (MNAC). Ha passat de matinada, per una ordre d'un jutge. Han anat al monestir de Vilanova de Sixena, a l'Aragó.\n\nSón vuit taulers medievals amb escenes de la cort i de batalles. Els van treure del monestir als anys seixanta. El MNAC els tenia en dipòsit per a les monges del monestir. Un camió escortat per la policia els ha portat.\n\nEl director del MNAC, Pepe Serra, assegura que arribaran en el mateix estat. Es podran veure al públic cap al 2028. Encara no se sap què passarà amb les pintures murals de la sala capitular, que també han de tornar.",
+   "id": "20261203-11",
+   "categoria": "ciencia",
+   "categoria_nom": "Ciència i tecnologia",
+   "ambit": "Món",
+   "titol": "Gaia publica el mapa més gran de la nostra galàxia",
+   "text": "El telescopi espacial Gaia, de l'Agència Espacial Europea, ha publicat un nou catàleg d'observacions. Inclou dades de 2.800 milions d'objectes del cel. Per a uns 2.000 milions d'estrelles, mesura la posició, la distància i el moviment.\n\nGaia ha trobat 23 nous forats negres inactius. Un és el més proper a la Terra que es coneix. És a uns 650 anys llum i viu acompanyat d'una estrella morta, una nana blanca.\n\nEls forats negres inactius s'han descobert pels petits canvis que provoquen en el moviment de les seves estrelles veïnes. També s'han trobat milers de possibles planetes fora del sistema solar. Els experts creuen que n'hi ha més.",
+   "paraules": 107,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/ciencia/20261202/11698094/nuevo-mapa-mision-gaia-detalla-lactea-galaxias-vecinas.html"
+    },
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/ciencia/2026-12-02/el-mayor-mapa-de-via-lactea-descubre-decenas-de-agujeros-negros-y-cientos-de-exoplanetas-en-nuestro-vecindario-cosmico.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "forat negre",
+     "significat": "Zona de l'espai amb una gravetat tan forta que atrapa fins i tot la llum."
+    },
+    {
+     "paraula": "nana blanca",
+     "significat": "Estrella que ja ha gastat el combustible."
+    }
+   ],
+   "pregunta": "Quants forats negres nous ha trobat Gaia?",
+   "resposta": "23.",
+   "quiz": [
+    {
+     "pregunta": "Qui ha publicat el catàleg?",
+     "opcions": [
+      "Una escola",
+      "El telescopi Gaia",
+      "Un museu"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "A quina distància és el forat negre més proper?",
+     "opcions": [
+      "A uns 650 anys llum",
+      "A 5 quilòmetres",
+      "A 10 anys llum de Mart"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Com es descobreixen aquests forats negres?",
+     "opcions": [
+      "Perquè fan molta llum",
+      "Perquè fan soroll",
+      "Pels canvis en el moviment de les seves estrelles"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261203-12",
+   "categoria": "ciencia",
+   "categoria_nom": "Ciència i tecnologia",
+   "ambit": "Món",
+   "titol": "Troben a l'asteroide Bennu peces clau per a la vida",
+   "text": "Uns científics han trobat molècules importants per a la vida en mostres de l'asteroide Bennu. Es diuen fosfoèsters. Ho publica avui la revista Nature. El descobriment ajuda a entendre com va començar la vida.\n\nLes mostres van arribar a la Terra el 2023 amb la nau Osiris-Rex, de la NASA. Eren dues porcions de només 20 mil·ligrams cada una. L'estudi l'han liderat científics del Japó, amb col·legues dels Estats Units.\n\nSense fosfoèsters no es poden formar l'ADN ni l'ARN. Fins ara no se sabia si ja existien a la Terra abans de la vida. El descobriment indica que es poden formar en llocs sense vida.\n\nOsiris-Rex ja va cap a l'asteroide Apophis, on arribarà el 2029.",
    "paraules": 116,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/cultura/patrimoni/pintures-profanes-sixena-deixen-mnac-arriben-arago_1_5929804.html"
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/ciencia/20261202/11698287/halladas-moleculas-esenciales-vida-asteroide-bennu.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "profà",
-     "significat": "Que no és religiós."
+     "paraula": "asteroide",
+     "significat": "Roca gran que viatja per l'espai."
     },
     {
-     "paraula": "dipòsit",
-     "significat": "Cosa que es guarda temporalment en un lloc."
+     "paraula": "molècula",
+     "significat": "Grup d'àtoms units que forma una substància."
     }
    ],
-   "pregunta": "Quantes pintures s'han traslladat?",
-   "resposta": "Vuit taulers.",
+   "pregunta": "Quina nau va portar les mostres de Bennu?",
+   "resposta": "Osiris-Rex.",
    "quiz": [
     {
-     "pregunta": "Des de quin museu han sortit les pintures?",
+     "pregunta": "Què s'ha trobat a Bennu?",
      "opcions": [
-      "Del Prado",
-      "Del MNAC",
-      "Del Louvre"
+      "Aigua líquida",
+      "Fosfoèsters, molècules importants per a la vida",
+      "Restes d'una nau"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Qui ha ordenat el trasllat?",
+     "pregunta": "Quant pesava cada mostra analitzada?",
      "opcions": [
-      "Un jutge",
-      "El museu",
-      "Un alcalde"
+      "20 mil·ligrams",
+      "20 quilos",
+      "2 tones"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quan es podran veure al públic?",
+     "pregunta": "Cap a quin asteroide va ara Osiris-Rex?",
      "opcions": [
-      "Cap al 2028",
-      "Demà",
-      "El 1936"
+      "Bennu",
+      "La Lluna",
+      "Apophis"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261203-13",
+   "categoria": "cultura",
+   "categoria_nom": "Cultura",
+   "ambit": "Món",
+   "titol": "Mor el saxofonista Maceo Parker, mestre del funk",
+   "text": "El saxofonista nord-americà Maceo Parker ha mort als 83 anys. Ho va anunciar el seu compte oficial de Facebook el dimecres 2 de desembre. Va ser una figura clau del funk.\n\nVa ser conegut per la banda de James Brown. El seu saxo se sent en cançons com I Got You (I Feel Good). A mitjan anys setanta va entrar en el grup de George Clinton i, més tard, va col·laborar amb Prince.\n\nVa néixer el 1943 a Kinston, a Carolina del Nord. Va fer prop de quinze àlbums en solitari entre el funk, el soul i el jazz. Segons El País, va actuar moltes vegades a Espanya, amb concerts que de vegades passaven de tres hores.",
+   "paraules": 117,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/cultura/2026-12-02/muere-a-los-83-anos-maceo-parker-icono-del-funk-y-saxofonista-de-james-brown.html"
+    },
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/cultura/musica/mor-saxofonista-maceo-parker-als-83-anys_1_5931220.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "funk",
+     "significat": "Estil de música amb un ritme molt marcat."
+    },
+    {
+     "paraula": "en solitari",
+     "significat": "Tocant sol, sense el grup."
+    }
+   ],
+   "pregunta": "Quin instrument tocava Maceo Parker?",
+   "resposta": "El saxofon.",
+   "quiz": [
+    {
+     "pregunta": "Amb quin cantant va ser molt conegut?",
+     "opcions": [
+      "Bad Bunny",
+      "Raimon",
+      "James Brown"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Quants anys tenia quan va morir?",
+     "opcions": [
+      "83",
+      "60",
+      "95"
      ],
      "correcta": 0
+    },
+    {
+     "pregunta": "Quants àlbums va fer en solitari?",
+     "opcions": [
+      "Només un",
+      "Prop de quinze",
+      "Més de cent"
+     ],
+     "correcta": 1
+    }
+   ]
+  },
+  {
+   "id": "20261203-14",
+   "categoria": "cultura",
+   "categoria_nom": "Cultura",
+   "ambit": "Món",
+   "titol": "Florència reuneix les tres taules de Paolo Uccello",
+   "text": "Les tres taules de La batalla de San Romano, de Paolo Uccello, s'han tornat a reunir a Florència. Fa gairebé dos segles que estaven separades. Es poden veure des d'aquest dijous al palau Pitti.\n\nLa pintura es va fer el 1438. Lorenzo de Mèdici, anomenat el Magnífic, la va comprar. Als segles posteriors, dues taules es van vendre. Una va anar a la National Gallery de Londres el 1857 i l'altra al Louvre, a París. La tercera es va quedar als Uffizi.\n\nLes obres formen part de l'exposició Magnífic 1492, oberta fins a l'1 de març del 2027. Se'n mostren a la fosca, per conservar-les, i a l'altura original: més de dos metres.",
+   "paraules": 113,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/cultura/2026-12-03/florencia-reune-casi-dos-siglos-despues-las-tres-tablas-de-la-obra-maestra-de-paolo-uccello-genio-incomprendido-del-renacimiento.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "taula",
+     "significat": "Pintura feta sobre una peça de fusta."
+    },
+    {
+     "paraula": "exposició",
+     "significat": "Mostra d'obres perquè la gent les vegi."
+    }
+   ],
+   "pregunta": "Fins quan es pot veure l'exposició?",
+   "resposta": "Fins a l'1 de març del 2027.",
+   "quiz": [
+    {
+     "pregunta": "On s'han reunit les tres taules?",
+     "opcions": [
+      "Al Louvre",
+      "Al palau Pitti de Florència",
+      "A Londres"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Qui va comprar la pintura al segle XV?",
+     "opcions": [
+      "Lorenzo de Mèdici",
+      "Un rei de França",
+      "Un pintor anglès"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Per què la sala està a les fosques?",
+     "opcions": [
+      "Perquè no hi ha llum",
+      "Per amagar-les",
+      "Per conservar millor les obres"
+     ],
+     "correcta": 2
     }
    ]
   }
