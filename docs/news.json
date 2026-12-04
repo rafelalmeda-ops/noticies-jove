@@ -1,818 +1,814 @@
 {
- "data": "2026-12-03",
- "actualitzat": "2026-12-03T07:30:00+01:00",
+ "data": "2026-12-04",
+ "actualitzat": "2026-12-04T07:30:00+01:00",
  "histories": [
   {
-   "id": "20261203-01",
-   "categoria": "politica",
-   "categoria_nom": "Política",
-   "ambit": "Espanya",
-   "titol": "El PP i Vox preparen negociar un govern",
-   "text": "El PP i Vox volen negociar un acord per formar el nou Govern d'Espanya. Segons La Vanguardia, ja hi ha hagut contactes previs entre els dos partits. La negociació encara no ha començat de manera oficial.\n\nMiguel Tellado, del PP, ha dit que està optimista. Recorda que els dos partits ja governen junts a quatre comunitats: Extremadura, Aragó, Castella i Lleó i Andalusia. Ignacio Garriga, de Vox, vol parlar primer del programa i després de repartir càrrecs. Diu que aquest desembre podria haver-hi pacte.\n\nAra Alberto Núñez Feijóo i Santiago Abascal han de triar els seus equips negociadors. Sobre immigració, Tellado diu que les postures dels dos partits són semblants.",
-   "paraules": 110,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/politica/20261203/11699344/pp-vox-ven-optimismo-acuerdo-rapido-gobierno.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "negociar",
-     "significat": "Parlar per posar-se d'acord."
-    },
-    {
-     "paraula": "comunitats",
-     "significat": "Territoris d'Espanya amb govern propi, com Andalusia."
-    }
-   ],
-   "pregunta": "A quantes comunitats governen ja junts el PP i Vox?",
-   "resposta": "A quatre.",
-   "quiz": [
-    {
-     "pregunta": "Què volen fer el PP i Vox?",
-     "opcions": [
-      "Convocar eleccions noves",
-      "Negociar un acord de Govern",
-      "Canviar de líders"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quin mes veu Vox possible per al pacte?",
-     "opcions": [
-      "Gener",
-      "Març",
-      "Desembre"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Per què diu Tellado que serà fàcil?",
-     "opcions": [
-      "Ja governen junts en quatre comunitats",
-      "Tenen els mateixos líders",
-      "Han signat ja un acord"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261203-02",
+   "id": "20261204-01",
    "categoria": "politica",
    "categoria_nom": "Política",
    "ambit": "Catalunya",
-   "titol": "Catalunya aprova una llei per a infants malalts",
-   "text": "El Parlament de Catalunya ha aprovat aquest dimecres una llei d'atenció pal·liativa pediàtrica. Serveix per cuidar infants i joves amb malalties greus i complexes. Segons El País, és la primera llei d'aquest tipus a Espanya.\n\nLa llei converteix aquesta atenció en un dret. Fins ara, moltes famílies depenien de la bona voluntat dels professionals i del lloc on vivien. La llei preveu atenció les 24 hores, recursos per a les unitats i formació per als professionals.\n\nVa tenir 122 vots a favor, cap en contra i 11 abstencions de Vox. Ara falta decidir com es finançarà. Segons El País, les famílies expliquen que fins ara havien de trucar als metges pel seu compte quan hi havia una urgència.",
-   "paraules": 118,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/sociedad/2026-12-02/cataluna-aprueba-una-ley-pionera-para-garantizar-los-cuidados-paliativos-a-los-ninos-hemos-dependido-mucho-tiempo-de-la-buena-voluntad-de-los-profesionales.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "atenció pal·liativa",
-     "significat": "Cures per millorar la vida de qui té una malaltia greu."
-    },
-    {
-     "paraula": "abstenció",
-     "significat": "Quan algú no vota ni a favor ni en contra."
-    }
-   ],
-   "pregunta": "Quants vots a favor va rebre la llei?",
-   "resposta": "122.",
-   "quiz": [
-    {
-     "pregunta": "Què regula la nova llei?",
-     "opcions": [
-      "Escoles de música",
-      "Transport públic",
-      "Cures per a infants molt malalts"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Quants vots en contra va tenir?",
-     "opcions": [
-      "Cap",
-      "Onze",
-      "Cent vint-i-dos"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Què falta decidir encara?",
-     "opcions": [
-      "On serà el Parlament",
-      "Com es pagarà",
-      "Qui la va escriure"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261203-03",
-   "categoria": "economia",
-   "categoria_nom": "Economia",
-   "ambit": "Catalunya",
-   "titol": "L'ús de la intel·ligència artificial creix a les empreses catalanes",
-   "text": "El 24 % de les empreses catalanes de deu o més treballadors utilitzen alguna eina d'intel·ligència artificial (IA). Fa un any era el 14 %. Ho diu un informe de la Cambra de Comerç de Barcelona.\n\nCatalunya supera la mitjana d'Espanya, que és del 20 %, i la de la Unió Europea. La IA s'utilitza més en els serveis, amb un 27,4 %, que no pas en la indústria o la construcció, amb un 18 %.\n\nLa Cambra explica que, de moment, la IA no ha fet perdre molta feina. Però entre el 2023 i el 2025 hi va haver un 2,4 % menys de contractacions a Catalunya. Va ser més d'un 7 % menys en les feines més afectades.",
-   "paraules": 120,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/economia/20261202/11699320/ia-crece-24-empresa-catalana.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "intel·ligència artificial",
-     "significat": "Programes d'ordinador que fan tasques que semblen pròpies de persones."
-    },
-    {
-     "paraula": "contractació",
-     "significat": "Quan una empresa fa un contracte a un treballador."
-    }
-   ],
-   "pregunta": "Quin percentatge d'empreses catalanes usa IA?",
-   "resposta": "El 24 %.",
-   "quiz": [
-    {
-     "pregunta": "Quina organització ha fet l'informe?",
-     "opcions": [
-      "El Parlament",
-      "La Cambra de Comerç de Barcelona",
-      "Una escola"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quin percentatge era fa un any?",
-     "opcions": [
-      "El 14 %",
-      "El 20 %",
-      "El 7 %"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "On s'utilitza més la IA?",
-     "opcions": [
-      "En la construcció",
-      "En l'aigua",
-      "En els serveis"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261203-04",
-   "categoria": "economia",
-   "categoria_nom": "Economia",
-   "ambit": "Espanya",
-   "titol": "Més de 544.000 estrangers regularitzats ja treballen a Espanya",
-   "text": "El Govern diu que 544.800 persones estrangeres treballen a Espanya després d'acollir-se a la regularització extraordinària. Aquest procés va començar a l'abril. La dada és del 30 de novembre.\n\nEl 18,4 % treballa en bars i restaurants i el 14,2 % en la construcció. Segons El País, són els sectors que ja tenen més estrangers.\n\nAntonio Garamendi, president de la patronal CEOE, va dir que a les empreses els falta gent i que cal una immigració ordenada. El partit Vox va respondre que portar mà d'obra barata perjudica el treball a Espanya. Cada part defensa una idea diferent sobre el paper de la immigració.",
-   "paraules": 104,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/economia/2026-12-03/en-que-trabajan-los-extranjeros-regularizados-del-18-de-la-hosteleria-al-5-de-la-industria.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "regularització",
-     "significat": "Procés perquè una persona estrangera tingui papers per viure i treballar legalment."
-    },
-    {
-     "paraula": "patronal",
-     "significat": "Organització que representa les empreses."
-    }
-   ],
-   "pregunta": "Quin percentatge treballa en bars i restaurants?",
-   "resposta": "El 18,4 %.",
-   "quiz": [
-    {
-     "pregunta": "Quantes persones estrangeres treballen gràcies al procés?",
-     "opcions": [
-      "54.480",
-      "5 milions",
-      "544.800"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Quan va començar la regularització?",
-     "opcions": [
-      "A l'abril",
-      "A l'octubre",
-      "Al gener"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Què va dir Garamendi?",
-     "opcions": [
-      "Que sobren treballadors",
-      "Que a les empreses els falta gent",
-      "Que cal tancar fronteres"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261203-05",
-   "categoria": "medi_ambient",
-   "categoria_nom": "Medi ambient",
-   "ambit": "Món",
-   "titol": "Les bateries es dupliquen, però se'n recicla poc",
-   "text": "Les bateries que es venen al món s'han més que duplicat en 14 anys. El 2010 eren 11,1 milions de tones i el 2024 van ser 25,8 milions. Ho diu el primer Monitor Global de Bateries, d'un institut de l'ONU anomenat Unitar.\n\nEl cotxe elèctric i els sistemes d'emmagatzemar energia expliquen part de l'augment. Es calcula que el 2030 seran 38 milions de tones.\n\nEl 2024 es van generar 15,6 milions de tones de bateries ja usades. Només es va poder comprovar que el 57 % es gestionava segons la norma. L'informe demana millorar la recollida i el reciclatge, per exemple deixant les piles usades quan es fa la compra.",
-   "paraules": 110,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/clima-y-medio-ambiente/2026-12-03/el-coche-electrico-impulsa-que-las-baterias-se-dupliquen-en-14-anos-pero-solo-el-57-de-las-usadas-se-reciclan.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "reciclatge",
-     "significat": "Tornar a aprofitar els materials d'objectes usats."
-    },
-    {
-     "paraula": "emmagatzemar",
-     "significat": "Guardar per utilitzar més tard."
-    }
-   ],
-   "pregunta": "Quantes tones de bateries es van vendre el 2024?",
-   "resposta": "25,8 milions.",
-   "quiz": [
-    {
-     "pregunta": "Què ha publicat l'institut de l'ONU?",
-     "opcions": [
-      "El primer Monitor Global de Bateries",
-      "Un llibre de cuina",
-      "Una llei nova"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quin percentatge d'usades es gestiona bé?",
-     "opcions": [
-      "El 90 %",
-      "El 57 %",
-      "El 10 %"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Què demana l'informe?",
-     "opcions": [
-      "Prohibir els cotxes",
-      "Fabricar més bateries",
-      "Millorar la recollida i el reciclatge"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261203-06",
-   "categoria": "medi_ambient",
-   "categoria_nom": "Medi ambient",
-   "ambit": "Món",
-   "titol": "Els països negocien per desbloquejar l'informe del clima",
-   "text": "Negociadors de prop de 200 països es reuneixen aquesta setmana per Zoom. Volen desbloquejar el calendari i el pressupost de l'IPCC, el grup d'experts de l'ONU sobre el canvi climàtic. Segons El País, la reunió acaba dijous. La trobada anterior, a Etiòpia, va acabar sense acord.\n\nL'IPCC no fa ciència nova. Els seus experts reuneixen milers d'estudis per explicar com evoluciona el clima. Fins ara ha publicat sis informes i el setè hauria d'estar llest el 2028.\n\nSegons El País, l'Aràbia Saudita i Rússia bloquegen el calendari, i l'Índia s'hi ha afegit perquè hi ha pocs científics del sud global. La UE i alguns estats insulars volen avançar. Si no hi ha acord, l'IPCC podria quedar aturat.",
+   "titol": "Europa avala l'amnistia a dos dirigents d'ERC",
+   "text": "El Tribunal de Justícia de la Unió Europea ha tombat una petició del Tribunal Superior de Justícia de Catalunya (TSJC). El tribunal europeu la considera \"manifestament inadmissible\". Amb això avala que s'apliqui la llei d'amnistia a Josep Maria Jové i Lluís Salvadó, dos dirigents d'ERC.\n\nSón els únics antics alts càrrecs del Govern de l'1 d'octubre que encara no n'havien gaudit. El TSJC havia esperat la resposta d'Europa abans de decidir.\n\nEl TSJC dubtava si els diners públics usats per organitzar el referèndum podien afectar els interessos financers de la Unió Europea. Aquest cas quedaria fora de l'amnistia. Segons el tribunal europeu, això no es pot dir pel simple fet que una part d'un territori se separi.",
    "paraules": 117,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "El País",
-     "enllac": "https://elpais.com/clima-y-medio-ambiente/2026-12-02/claves-de-la-reunion-que-busca-sacar-de-la-paralisis-al-ipcc-la-ciencia-climatica-se-juega-su-futuro.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "IPCC",
-     "significat": "Grup d'experts de l'ONU que explica el canvi climàtic."
-    },
-    {
-     "paraula": "pressupost",
-     "significat": "Diners previstos per a un projecte."
-    }
-   ],
-   "pregunta": "Per a quin any s'espera el setè informe?",
-   "resposta": "Per al 2028.",
-   "quiz": [
-    {
-     "pregunta": "Com és la reunió d'aquesta setmana?",
-     "opcions": [
-      "En un estadi",
-      "Per Zoom",
-      "Dins d'un avió"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quants informes ha publicat l'IPCC fins ara?",
-     "opcions": [
-      "Sis",
-      "Dos",
-      "Vint"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Què passa si no hi ha acord?",
-     "opcions": [
-      "Es prohibeix el clima",
-      "Es fa un informe més curt",
-      "L'IPCC podria quedar aturat"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261203-07",
-   "categoria": "esports",
-   "categoria_nom": "Esports",
-   "ambit": "Catalunya",
-   "titol": "El Barça guanya l'Atlètic amb un gol de Lamine Yamal",
-   "text": "El Barça ha guanyat 2-0 l'Atlètic de Madrid al Camp Nou, en un partit de la Lliga. Segons El País, l'Atlètic ha quedat a vuit punts.\n\nEl primer gol va ser de penal. Lamine Yamal va provocar la falta i Raphinha va marcar. Després, Lamine va fer el segon gol després de driblar diversos rivals.\n\nL'entrenador, Hansi Flick, va canviar l'alineació per protegir millor la defensa. L'equip va jugar amb més calma i menys risc que d'habitud.\n\nLamine Yamal es va retirar lesionat després del gol, i al Camp Nou hi va haver preocupació. Aquest cop, Julián Álvarez no va ser protagonista.",
-   "paraules": 102,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/deportes/futbol/2026-12-02/lamine-hace-buena-a-la-defensa-del-barca.html"
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/politica/20261203/11700324/tribunal-justicia-ue-abre-puerta-amnistia-jove-salvado.html"
     },
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/esports/barca/partit-barca-atletic-madrid-lliga-2026-2027_1_5929605.html"
+     "enllac": "https://www.ara.cat/politica/tjue-dona-llum-verda-l-amnistia-jove-salvado_1_5932589.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "penal",
-     "significat": "Tir directe a porteria per una falta dins de l'àrea."
+     "paraula": "amnistia",
+     "significat": "Perdó legal que fa que certes accions deixin de ser castigades."
     },
     {
-     "paraula": "alineació",
-     "significat": "Els jugadors que l'entrenador posa a jugar."
+     "paraula": "inadmissible",
+     "significat": "Que un tribunal no pot ni tan sols examinar."
     }
    ],
-   "pregunta": "Quin va ser el resultat del partit?",
-   "resposta": "El Barça va guanyar 2-0.",
+   "pregunta": "Quins dos dirigents d'ERC afecta la decisió?",
+   "resposta": "Josep Maria Jové i Lluís Salvadó.",
    "quiz": [
     {
-     "pregunta": "Qui va marcar el penal?",
+     "pregunta": "Què ha decidit el tribunal europeu?",
      "opcions": [
-      "Lamine Yamal",
-      "Raphinha",
-      "Julián Álvarez"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "A quants punts ha quedat l'Atlètic?",
-     "opcions": [
-      "A vuit punts",
-      "A dos punts",
-      "A vint punts"
+      "Ha avalat aplicar l'amnistia",
+      "Ha negat l'amnistia",
+      "Ha convocat eleccions"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Què va passar amb Lamine després del gol?",
+     "pregunta": "Quin tribunal català havia fet la petició?",
      "opcions": [
-      "Va fer un tercer gol",
-      "Va canviar d'equip",
-      "Es va retirar lesionat"
+      "El Tribunal Suprem",
+      "El TSJC",
+      "El Tribunal de Comptes"
      ],
-     "correcta": 2
+     "correcta": 1
+    },
+    {
+     "pregunta": "Per què dubtava el TSJC?",
+     "opcions": [
+      "Per l'efecte sobre els interessos financers de la UE",
+      "Per falta de jutges",
+      "Per un canvi de govern"
+     ],
+     "correcta": 0
     }
    ]
   },
   {
-   "id": "20261203-08",
-   "categoria": "esports",
-   "categoria_nom": "Esports",
+   "id": "20261204-02",
+   "categoria": "politica",
+   "categoria_nom": "Política",
    "ambit": "Espanya",
-   "titol": "El Reial Madrid guanya 0-4 a la Reial Societat",
-   "text": "El Reial Madrid ha guanyat 4-0 a la Reial Societat a Sant Sebastià, en un partit de la Lliga. Segons El País, el protagonista va ser el jugador turc Arda Güler.\n\nGüler va dirigir el joc del Madrid i va marcar un gol de falta. El xut va fer una corba al voltant de la barrera.\n\nLa Reial Societat va encadenar la quarta derrota seguida. Ara és el segon equip que ha rebut més gols de la Lliga.\n\nEl Madrid venia d'una derrota contra l'Alabès. Jude Bellingham no va poder jugar perquè havia estat expulsat en aquell partit, però va veure el partit des de la llotja.",
-   "paraules": 107,
+   "titol": "Feijóo i Abascal comencen a parlar d'un govern",
+   "text": "Alberto Núñez Feijóo, del PP, i Santiago Abascal, de Vox, es van reunir dimecres en un hotel de Madrid. Volen començar a negociar el nou Govern d'Espanya després de les eleccions del 29 de novembre.\n\nVan acordar crear equips de negociació reduïts. No n'han dit els noms. Les converses seran discretes, i els acords es faran públics quan estiguin tancats, segons un comunicat dels dos partits.\n\nEl president del Senat, Pedro Rollán, ha dit que la investidura de Feijóo podria ser entre el 15 i el 20 de gener. Ha reconegut que és un calendari ambiciós. Les noves Corts es constitueixen el 23 de desembre.",
+   "paraules": 105,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "El País",
-     "enllac": "https://elpais.com/deportes/futbol/2026-12-02/el-madrid-de-guler-derrite-a-la-real-sociedad.html"
-    },
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/deportes/20261203/11699366/mou-gana-0-4-habla-arb"
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/politica/feijoo-abascal-reuneixen-formar-govern-mes-aviat-possible_1_5932024.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "falta",
-     "significat": "Infracció d'un jugador contra un altre."
+     "paraula": "investidura",
+     "significat": "Votació del Congrés perquè un candidat esdevingui president del Govern."
     },
     {
-     "paraula": "llotja",
-     "significat": "Lloc elevat de l'estadi des d'on veuen el partit alguns convidats."
+     "paraula": "Corts",
+     "significat": "El Congrés dels Diputats i el Senat junts."
     }
    ],
-   "pregunta": "Qui va marcar el gol de falta?",
-   "resposta": "Arda Güler.",
+   "pregunta": "Quan podria ser la investidura de Feijóo, segons Rollán?",
+   "resposta": "Entre el 15 i el 20 de gener.",
    "quiz": [
     {
-     "pregunta": "Contra qui va jugar el Madrid?",
+     "pregunta": "On es van reunir Feijóo i Abascal?",
      "opcions": [
-      "Contra l'Atlètic",
-      "Contra l'Alabès",
-      "Contra la Reial Societat"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Quantes derrotes seguides porta la Reial Societat?",
-     "opcions": [
-      "Quatre",
-      "Una",
-      "Deu"
+      "En un hotel de Madrid",
+      "Al Congrés",
+      "A Barcelona"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Per què no va jugar Bellingham?",
+     "pregunta": "Quina data diu el text per constituir les Corts?",
      "opcions": [
-      "Perquè estava malalt",
-      "Perquè estava expulsat del partit anterior",
-      "Perquè era de vacances"
+      "15 de gener",
+      "23 de desembre",
+      "29 de novembre"
      ],
      "correcta": 1
+    },
+    {
+     "pregunta": "Per què han fet equips petits i discrets?",
+     "opcions": [
+      "Per fer les converses amb discreció",
+      "Perquè no hi ha prou gent",
+      "Per acabar abans de Nadal"
+     ],
+     "correcta": 0
     }
    ]
   },
   {
-   "id": "20261203-09",
-   "categoria": "successos",
-   "categoria_nom": "Successos",
-   "ambit": "Catalunya",
-   "titol": "Badalona: més de 209 quilos de haixix",
-   "text": "La Guàrdia Urbana de Badalona ha trobat més de 209 quilos de haixix. L'actuació va ser el 20 de novembre al barri de la Morera.\n\nEls agents van entrar en un pis de l'avinguda de Roma i hi van trobar molts paquets amb aquesta droga. En total eren 209,684 quilos. També hi havia 24.000 euros en efectiu.\n\nVa ser detingut un home de 36 anys, que viu a Badalona i no tenia antecedents. Ha passat a disposició judicial.\n\nL'alcalde, Xavier Garcia Albiol, ha felicitat la Guàrdia Urbana. Ha dit que el tràfic de droga posa en risc la salut pública i la convivència als barris.",
+   "id": "20261204-03",
+   "categoria": "economia",
+   "categoria_nom": "Economia",
+   "ambit": "Espanya",
+   "titol": "Aena ajorna el seu pla estratègic",
+   "text": "Aena, l'empresa que gestiona els aeroports d'Espanya, ha decidit ajornar la presentació del seu pla estratègic per als anys 2027 a 2031. Pensava presentar-lo abans que acabés l'any. Preveu unes inversions d'uns 13.000 milions d'euros.\n\nL'empresa ho explica pel resultat de les eleccions i per la seva estructura d'accionistes. L'Estat, a través d'Enaire, té el 51% del capital. Un nou govern podria influir en els plans de futur.\n\nLes inversions dels aeroports ja estan aprovades en un altre document, el DORA III, i no depenen d'aquest pla. Preveu 9.991 milions d'euros, dels quals 1.765 milions són per a la primera fase de l'ampliació del Prat.",
    "paraules": 105,
    "minuts": 1,
    "fonts": [
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/local/barcelones-nord/20261202/11699303/guardia-urbana-badalona-interviene-mas-209-kilos-hachis-barrio-morera.html"
+     "enllac": "https://www.lavanguardia.com/economia/20261203/11700138/aena-aplaza-presentacion-plan-estrategico-13-000-millones-resultado-electoral.html"
+    },
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/economia/aerolinies/aena-posposa-presentacio-pla-estrategic-davant-canvi-govern-l_1_5932339.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "haixix",
-     "significat": "Una droga feta amb la planta del cànem."
+     "paraula": "ajornar",
+     "significat": "Deixar una cosa per a més endavant."
     },
     {
-     "paraula": "antecedents",
-     "significat": "Delictes comesos abans."
+     "paraula": "capital",
+     "significat": "Part d'una empresa que pertany als seus propietaris."
     }
    ],
-   "pregunta": "Quants diners en efectiu van trobar?",
-   "resposta": "24.000 euros.",
+   "pregunta": "Quin percentatge d'Aena té l'Estat?",
+   "resposta": "El 51%.",
    "quiz": [
     {
-     "pregunta": "Què va trobar la Guàrdia Urbana?",
+     "pregunta": "Què ha ajornat Aena?",
      "opcions": [
-      "Joies robades",
-      "Més de 209 quilos de haixix",
-      "Cotxes antics"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quina edat tenia l'home detingut?",
-     "opcions": [
-      "36 anys",
-      "60 anys",
-      "20 anys"
+      "El pla estratègic",
+      "La venda dels aeroports",
+      "Les obres del Prat"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Per què va felicitar l'alcalde els agents?",
+     "pregunta": "Quants milions d'euros calcula el pla?",
      "opcions": [
-      "Per guanyar un partit",
-      "Per obrir una escola",
-      "Per treure droga del carrer"
+      "Uns 3.000",
+      "Uns 13.000",
+      "Uns 51.000"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Per què l'ajorna?",
+     "opcions": [
+      "Pel resultat de les eleccions",
+      "Per falta de diners",
+      "Per una vaga"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261204-04",
+   "categoria": "economia",
+   "categoria_nom": "Economia",
+   "ambit": "Espanya",
+   "titol": "El Banc d'Espanya veu preus de l'habitatge més alts",
+   "text": "El Banc d'Espanya ha publicat el seu informe d'estabilitat financera de la tardor. Diu que els preus de l'habitatge pugen en tots els municipis de més de 25.000 habitants. En el 38% d'aquests municipis, els preus han crescut més d'un 10% entre 2025 i 2026. Abans de la pandèmia, això gairebé no passava.\n\nSegons el Banc, hi ha més gent que vol pis que pisos disponibles. A més, la renda de les llars només ha pujat un 2,1% en un any. Per això costa molt accedir a un habitatge.\n\nAixí i tot, el Banc d'Espanya no veu risc de bombolla immobiliària. Diu que la situació no és com la del 2007, perquè les hipoteques es concedeixen amb criteris estables.",
+   "paraules": 119,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/economia/banc-d-espanya-no-veu-risc-bombolla-immobiliaria-pujada-dels-preus_1_5931867.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "bombolla immobiliària",
+     "significat": "Pujada de preus de pisos massa gran que després pot caure de cop."
+    },
+    {
+     "paraula": "hipoteca",
+     "significat": "Préstec que es demana per comprar una casa."
+    }
+   ],
+   "pregunta": "Quant ha pujat la renda de les llars?",
+   "resposta": "Un 2,1%.",
+   "quiz": [
+    {
+     "pregunta": "Què diu l'informe dels preus?",
+     "opcions": [
+      "Pugen en molts municipis",
+      "Baixen arreu",
+      "No canvien"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "En quin percentatge de municipis han pujat més d'un 10%?",
+     "opcions": [
+      "Un 10%",
+      "Un 38%",
+      "Un 25%"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Per què costa accedir a un pis?",
+     "opcions": [
+      "Hi ha més demanda que oferta",
+      "Hi ha massa pisos",
+      "No hi ha hipoteques"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261204-05",
+   "categoria": "medi_ambient",
+   "categoria_nom": "Medi ambient",
+   "ambit": "Món",
+   "titol": "Un super-Niño escalfarà el Pacífic aquest hivern",
+   "text": "L'Organització Meteorològica Mundial ha avisat que el fenomen d'El Niño, ara molt fort, arribarà al punt més alt entre el desembre i el gener. L'han anomenat super-Niño.\n\nÉs un escalfament de l'aigua de l'oceà Pacífic. En el moment més extrem, podria estar 3,6 graus per sobre del normal. Hi ha un 80% de possibilitats que duri fins entre març i maig del 2027.\n\nEls seus efectes arriben a tot el planeta. L'organització calcula que 49 milions de persones podrien patir inseguretat alimentària greu. Segons el servei europeu Copernicus, al sud d'Europa l'hivern podria ser més càlid i amb més pluja. Els meteoròlegs avisen que és una tendència amb molta incertesa.",
+   "paraules": 110,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/societat/medi-ambient/super-nino-portara-hivern-mes-calid-plujos-sud-d-europa-fins-durara_1_5931877.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "fenomen",
+     "significat": "Fet de la natura que es pot observar."
+    },
+    {
+     "paraula": "incertesa",
+     "significat": "Falta de seguretat sobre què passarà."
+    }
+   ],
+   "pregunta": "Quantes persones podrien tenir inseguretat alimentària greu?",
+   "resposta": "49 milions.",
+   "quiz": [
+    {
+     "pregunta": "Què és el super-Niño?",
+     "opcions": [
+      "Un escalfament de l'aigua del Pacífic",
+      "Un huracà a l'Atlàntic",
+      "Una glaciació"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Fins quan podria durar, amb un 80% de possibilitats?",
+     "opcions": [
+      "Fins al gener",
+      "Entre març i maig del 2027",
+      "Fins a l'estiu"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Com podria ser l'hivern al sud d'Europa?",
+     "opcions": [
+      "Més fred i sec",
+      "Igual que sempre",
+      "Més càlid i amb més pluja"
      ],
      "correcta": 2
     }
    ]
   },
   {
-   "id": "20261203-10",
-   "categoria": "successos",
-   "categoria_nom": "Successos",
-   "ambit": "Espanya",
-   "titol": "Detingut per enganyar hotels amb cartes falses",
-   "text": "La Policia Nacional ha detingut un home acusat d'estafar més d'un milió d'euros a empreses que gestionen cadenes d'hotels. Ho ha explicat aquest dimecres en un comunicat. Se l'acusa d'estafa i de falsificar documents.\n\nSegons la policia, el sospitós enviava cartes de pagament falses. Hi imitava els segells de les autoritats tributàries. Així demanava als hotels transferències molt més grans que les que tocava pagar.\n\nAlgunes vegades demanava pagar abans uns impostos o taxes municipals. Després presentava justificants falsos.\n\nLa policia també investiga la dona del detingut i ha demanat bloquejar els comptes. Recomana a les empreses comprovar per telèfon o en persona qualsevol canvi de dades bancàries.",
-   "paraules": 108,
+   "id": "20261204-06",
+   "categoria": "medi_ambient",
+   "categoria_nom": "Medi ambient",
+   "ambit": "Món",
+   "titol": "El clima extrem pot costar 112.000 milions a Europa",
+   "text": "Una investigació de la revista científica Communications Earth & Environment calcula el cost de les onades de calor, les sequeres i les inundacions d'aquest estiu a Europa. Podria arribar als 112.000 milions d'euros.\n\nLes pèrdues més grans són a França, Alemanya, Itàlia i Espanya. A Espanya s'estimen en 16.200 milions, sobretot per la sequera. L'estudi diu que la xifra podria pujar fins als 304.000 milions el 2030, pels efectes acumulats d'aquests fenòmens.\n\nEls autors també calculen que els aliments podrien encarir-se entre 0,3 i 0,8 punts a la zona euro fins al maig del 2027. Reclamen millorar les previsions. Així les administracions podran respondre més ràpid.",
+   "paraules": 106,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/societat/medi-ambient/fenomens-extrems-d-aquest-estiu-costar-112-000-milions-d-euros-europa_25_5932564.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "sequera",
+     "significat": "Període llarg amb molt poca pluja."
+    },
+    {
+     "paraula": "zona euro",
+     "significat": "Els països europeus que fan servir l'euro."
+    }
+   ],
+   "pregunta": "Quant podrien costar els fenòmens extrems d'aquest estiu?",
+   "resposta": "112.000 milions d'euros.",
+   "quiz": [
+    {
+     "pregunta": "Quins fenòmens estudia la investigació?",
+     "opcions": [
+      "Calor, sequeres i inundacions",
+      "Només incendis",
+      "Només terratrèmols"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quanta pèrdua s'estima a Espanya?",
+     "opcions": [
+      "112.000 milions",
+      "304.000 milions",
+      "16.200 milions"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Què reclamen els autors?",
+     "opcions": [
+      "Millorar les previsions",
+      "Tancar fronteres",
+      "Pujar els preus"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261204-07",
+   "categoria": "esports",
+   "categoria_nom": "Esports",
+   "ambit": "Catalunya",
+   "titol": "Lamine Yamal no jugarà més aquest any",
+   "text": "El Barça ha anunciat que Lamine Yamal té una petita lesió al bíceps femoral de la cama dreta. No tornarà a jugar fins al 2027.\n\nEl davanter va demanar el canvi al minut 60 del partit contra l'Atlètic de Madrid, que el Barça va guanyar. Després del partit, l'entrenador, Hansi Flick, va dir que estava cansat. Les proves del dijous van mostrar la lesió.\n\nSe saltarà els partits de Lliga contra el Celta, el Màlaga i la Reial Societat. Tampoc jugarà contra el Manchester City a la Champions ni els setzens de Copa. El Barça espera que torni pel derbi contra l'Espanyol a Cornellà, el primer cap de setmana de gener. Ara mateix hi ha cinc jugadors lesionats a la infermeria.",
+   "paraules": 121,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/esports/barca/lamine-yamal-no-tornara-jugar-fins-l-any-ve_1_5932211.html"
+    },
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/deportes/futbol/2026-12-03/lamine-yamal-con-una-pequena-lesion-en-el-biceps-femoral-baja-hasta-enero.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "bíceps femoral",
+     "significat": "Múscul de la part del darrere de la cuixa."
+    },
+    {
+     "paraula": "setzens de Copa",
+     "significat": "Una ronda de la Copa del Rei amb partit únic."
+    }
+   ],
+   "pregunta": "Contra quin equip va jugar Yamal quan es va lesionar?",
+   "resposta": "Contra l'Atlètic de Madrid.",
+   "quiz": [
+    {
+     "pregunta": "Quina lesió té Lamine Yamal?",
+     "opcions": [
+      "Al genoll",
+      "Al bíceps femoral",
+      "A l'espatlla"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Contra quin rival de la Champions no jugarà?",
+     "opcions": [
+      "El Manchester City",
+      "El Celta",
+      "L'Espanyol"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quan s'espera que torni?",
+     "opcions": [
+      "Al gener, pel derbi",
+      "Al desembre",
+      "A l'estiu"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261204-08",
+   "categoria": "esports",
+   "categoria_nom": "Esports",
+   "ambit": "Món",
+   "titol": "Sis rècords del món en un dia de natació",
+   "text": "La tercera jornada del Mundial de piscina curta, a Pequín, va deixar sis nous rècords del món. La piscina curta fa 25 metres.\n\nEl xinès Zhanshuo Zhang, de 19 anys, va batre el rècord dels 400 lliures. Era el més antic de la piscina curta i el tenia el francès Yannick Agnel des del 2012. El francès Léon Marchand va batre el dels 200 papallona. Va nedar 55 centèsimes més ràpid que el japonès Tomoru Honda.\n\nA 50 metres esquena, Sara Curtis va fer rècord a les sèries. Només nou hores després, Claire Curzan el va superar per una centèsima. Kate Douglas va batre el dels 100 lliures, i el relleu femení dels Estats Units, el dels 4x200.",
+   "paraules": 118,
    "minuts": 1,
    "fonts": [
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/sucesos/20261202/11699024/arrestado-crear-cartas-pago-falsos-sellos-tributarios-estafar-mas-millon-euros-cadenas-hoteleras.html"
+     "enllac": "https://www.lavanguardia.com/deportes/20261203/11700144/lluvia-records-mundo-seis-jornada-historia-zhang-marchand-douglas-curzan.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "estafa",
-     "significat": "Enganyar algú per quedar-se els seus diners."
+     "paraula": "rècord del món",
+     "significat": "La millor marca de la història en una prova."
     },
     {
-     "paraula": "impostos",
-     "significat": "Diners que es paguen a l'Estat per tenir serveis públics."
+     "paraula": "relleu",
+     "significat": "Prova en què cada nedador d'un equip neda un tram."
     }
    ],
-   "pregunta": "Quant diners es van estafar?",
-   "resposta": "Més d'un milió d'euros.",
+   "pregunta": "Quants rècords del món es van batre en la jornada?",
+   "resposta": "Sis.",
    "quiz": [
     {
-     "pregunta": "Qui va fer la detenció?",
+     "pregunta": "On es fa el Mundial?",
      "opcions": [
-      "Els bombers",
-      "La Policia Nacional",
-      "Els mestres"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quin document falsificava el sospitós?",
-     "opcions": [
-      "Cartes de pagament amb segells falsos",
-      "Bitllets de tren",
-      "Carnets de biblioteca"
+      "A Pequín",
+      "A París",
+      "A Tòquio"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Què recomana la policia a les empreses?",
+     "pregunta": "Quants anys té Zhanshuo Zhang?",
      "opcions": [
-      "Pagar sempre de pressa",
-      "No tenir comptes",
-      "Comprovar els canvis de dades bancàries"
+      "25",
+      "19",
+      "30"
      ],
-     "correcta": 2
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quant més ràpid va ser Marchand que el rècord anterior?",
+     "opcions": [
+      "55 centèsimes",
+      "Una centèsima",
+      "Nou segons"
+     ],
+     "correcta": 0
     }
    ]
   },
   {
-   "id": "20261203-11",
+   "id": "20261204-09",
+   "categoria": "successos",
+   "categoria_nom": "Successos",
+   "ambit": "Espanya",
+   "titol": "Detinguts per explotar repartidors de paqueteria",
+   "text": "La Policia Nacional ha desmantellat un grup criminal que explotava repartidors de paqueteria. Hi ha dotze detinguts a Barcelona i dos més a Saragossa. Segons la policia, el grup feia treballar almenys 25 persones amb jornades molt llargues i sous per sota del mínim legal. Moltes eren estrangeres sense papers.\n\nEl grup creava empreses, una darrere l'altra, i les deixava amb deutes i sous sense pagar. També feia servir les dades dels treballadors, sense que ho sabessin, per fer-los falsos autònoms. Algunes empreses devien més de 160.000 euros a la Seguretat Social.\n\nEls detinguts van ser arrestats el 19 de novembre. Els acusen de pertànyer a un grup criminal i de delictes contra els drets dels treballadors.",
+   "paraules": 117,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/sucesos/20261203/11699867/cae-grupo-criminal-dedicado-explotar-repartidores-paqueteria.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "explotar",
+     "significat": "Aprofitar-se d'algú fent-lo treballar en males condicions."
+    },
+    {
+     "paraula": "fals autònom",
+     "significat": "Treballador que figura com a autònom però en realitat depèn d'una empresa."
+    }
+   ],
+   "pregunta": "Quantes persones van ser detingudes a Barcelona?",
+   "resposta": "Dotze.",
+   "quiz": [
+    {
+     "pregunta": "Qui ha desmantellat el grup?",
+     "opcions": [
+      "Els Mossos",
+      "La Policia Nacional",
+      "La Guàrdia Civil"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Almenys quantes persones explotaven?",
+     "opcions": [
+      "25",
+      "12",
+      "160"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Què feien amb les empreses?",
+     "opcions": [
+      "Les tancaven amb deutes i en creaven d'altres",
+      "Les venien",
+      "Les donaven"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261204-10",
+   "categoria": "successos",
+   "categoria_nom": "Successos",
+   "ambit": "Espanya",
+   "titol": "Acaben les obres de la línia Madrid-Andalusia",
+   "text": "El Ministeri de Transports ha anunciat que les obres de la línia d'alta velocitat entre Madrid i Andalusia ja han acabat. Ho ha fet després d'una reunió del comitè d'experts en matèria ferroviària.\n\nLes obres es van fer després de l'accident ferroviari d'Urda, a Toledo, del 28 d'octubre. El ministeri no ha dit quan reobrirà la línia. Segons les seves fonts, el servei només es reprendrà quan acabin tots els processos de seguretat i les verificacions.\n\nEls pròxims dies, els tècnics faran proves per comprovar l'estat de la infraestructura i revisar les obres. El ministeri també diu que continua reforçant la seguretat de la línia, amb Adif, l'Agència Estatal de Seguretat Ferroviària i les empreses operadores.",
+   "paraules": 116,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/societat/transports-anuncia-final-obres-linia-madrid-andalusia-despres-l-accident-ferroviari-d-urda_25_5932640.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "alta velocitat",
+     "significat": "Tren molt ràpid que va per vies pròpies."
+    },
+    {
+     "paraula": "infraestructura",
+     "significat": "Les vies, estacions i instal·lacions que fa servir un servei."
+    }
+   ],
+   "pregunta": "Qui ha anunciat que les obres han acabat?",
+   "resposta": "El Ministeri de Transports.",
+   "quiz": [
+    {
+     "pregunta": "Quina línia té les obres acabades?",
+     "opcions": [
+      "Madrid-Andalusia",
+      "Barcelona-València",
+      "Madrid-Galícia"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quan va ser l'accident d'Urda?",
+     "opcions": [
+      "Al 28 d'octubre",
+      "Al 3 de desembre",
+      "Al 15 de gener"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quan reobrirà la línia?",
+     "opcions": [
+      "No s'ha dit la data",
+      "Aquest divendres",
+      "Demà"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261204-11",
+   "categoria": "ciencia",
+   "categoria_nom": "Ciència i tecnologia",
+   "ambit": "Espanya",
+   "titol": "Operen una pacient de Madrid des de la Xina",
+   "text": "Una dona de Madrid va ser operada d'un tumor al tòrax per un cirurgià que era a Xangai, a 11.000 quilòmetres. És el segon cas al món i el primer a Espanya de cirurgia intercontinental d'aquest tipus.\n\nEl cirurgià, Diego González Rivas, va controlar un braç robòtic. Només va fer falta una incisió de dos centímetres. L'operació va durar 15 minuts. Un equip mèdic vigilava la pacient a Madrid. El tumor era benigne. La pacient va rebre l'alta l'endemà.\n\nEl repte més gran va ser el retard de 180 mil·lisegons del senyal entre la Xina i Espanya. Les dades es van enviar per satèl·lit. El cirurgià ho va explicar en una jornada organitzada per Sanitas i La Vanguardia.",
+   "paraules": 118,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/ciencia/20261203/11700284/mujer-madrid-tumor-torax-operada-china-brazo-robotico.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "benigne",
+     "significat": "Que no és perillós i no s'estén pel cos."
+    },
+    {
+     "paraula": "incisió",
+     "significat": "Tall petit que fa un cirurgià."
+    }
+   ],
+   "pregunta": "Quant va durar l'operació?",
+   "resposta": "15 minuts.",
+   "quiz": [
+    {
+     "pregunta": "Des d'on operava el cirurgià?",
+     "opcions": [
+      "Des de Xangai",
+      "Des de Londres",
+      "Des de Madrid"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quina mida tenia la incisió?",
+     "opcions": [
+      "Dos centímetres",
+      "Deu centímetres",
+      "Un metre"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quin va ser el repte més gran?",
+     "opcions": [
+      "El retard del senyal",
+      "La falta de metges",
+      "El preu"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261204-12",
    "categoria": "ciencia",
    "categoria_nom": "Ciència i tecnologia",
    "ambit": "Món",
-   "titol": "Gaia publica el mapa més gran de la nostra galàxia",
-   "text": "El telescopi espacial Gaia, de l'Agència Espacial Europea, ha publicat un nou catàleg d'observacions. Inclou dades de 2.800 milions d'objectes del cel. Per a uns 2.000 milions d'estrelles, mesura la posició, la distància i el moviment.\n\nGaia ha trobat 23 nous forats negres inactius. Un és el més proper a la Terra que es coneix. És a uns 650 anys llum i viu acompanyat d'una estrella morta, una nana blanca.\n\nEls forats negres inactius s'han descobert pels petits canvis que provoquen en el moviment de les seves estrelles veïnes. També s'han trobat milers de possibles planetes fora del sistema solar. Els experts creuen que n'hi ha més.",
-   "paraules": 107,
+   "titol": "Gaia descobreix el forat negre més proper",
+   "text": "El telescopi espacial Gaia, de l'Agència Espacial Europea, ha publicat un nou catàleg amb cinc anys i mig de dades. Inclou observacions de 2.800 milions d'objectes celestes.\n\nEntre els descobriments hi ha el forat negre inactiu més proper a la Terra, a uns 650 anys llum. Té una massa d'uns deu Sols. L'han trobat perquè fa moure una estrella nana blanca, que el volta cada 170 dies.\n\nEn total, Gaia ha descobert 26 forats negres inactius. N'hi ha un de 37 masses solars, un rècord. El catàleg també inclou milers de possibles planetes fora del sistema solar. Uns 550 es consideren pràcticament confirmats. Els científics diuen que les dades permetran fer nous descobriments.",
+   "paraules": 113,
    "minuts": 1,
    "fonts": [
     {
      "nom": "La Vanguardia",
      "enllac": "https://www.lavanguardia.com/ciencia/20261202/11698094/nuevo-mapa-mision-gaia-detalla-lactea-galaxias-vecinas.html"
-    },
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/ciencia/2026-12-02/el-mayor-mapa-de-via-lactea-descubre-decenas-de-agujeros-negros-y-cientos-de-exoplanetas-en-nuestro-vecindario-cosmico.html"
     }
    ],
    "glossari": [
     {
      "paraula": "forat negre",
-     "significat": "Zona de l'espai amb una gravetat tan forta que atrapa fins i tot la llum."
+     "significat": "Objecte de l'espai amb una gravetat tan forta que res en pot escapar."
     },
     {
-     "paraula": "nana blanca",
-     "significat": "Estrella que ja ha gastat el combustible."
+     "paraula": "any llum",
+     "significat": "Distància que recorre la llum en un any."
     }
    ],
-   "pregunta": "Quants forats negres nous ha trobat Gaia?",
-   "resposta": "23.",
+   "pregunta": "A quants anys llum és el forat negre més proper?",
+   "resposta": "A uns 650 anys llum.",
    "quiz": [
     {
-     "pregunta": "Qui ha publicat el catàleg?",
+     "pregunta": "Quin telescopi ha fet el catàleg?",
      "opcions": [
-      "Una escola",
-      "El telescopi Gaia",
-      "Un museu"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "A quina distància és el forat negre més proper?",
-     "opcions": [
-      "A uns 650 anys llum",
-      "A 5 quilòmetres",
-      "A 10 anys llum de Mart"
+      "Gaia",
+      "Hubble",
+      "Webb"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Com es descobreixen aquests forats negres?",
+     "pregunta": "Quants forats negres inactius ha descobert Gaia en total?",
      "opcions": [
-      "Perquè fan molta llum",
-      "Perquè fan soroll",
-      "Pels canvis en el moviment de les seves estrelles"
+      "26",
+      "550",
+      "2.800"
      ],
-     "correcta": 2
+     "correcta": 0
+    },
+    {
+     "pregunta": "Com han trobat el forat negre proper?",
+     "opcions": [
+      "Pel moviment d'una estrella",
+      "Per la llum que emet",
+      "Amb una sonda"
+     ],
+     "correcta": 0
     }
    ]
   },
   {
-   "id": "20261203-12",
-   "categoria": "ciencia",
-   "categoria_nom": "Ciència i tecnologia",
-   "ambit": "Món",
-   "titol": "Troben a l'asteroide Bennu peces clau per a la vida",
-   "text": "Uns científics han trobat molècules importants per a la vida en mostres de l'asteroide Bennu. Es diuen fosfoèsters. Ho publica avui la revista Nature. El descobriment ajuda a entendre com va començar la vida.\n\nLes mostres van arribar a la Terra el 2023 amb la nau Osiris-Rex, de la NASA. Eren dues porcions de només 20 mil·ligrams cada una. L'estudi l'han liderat científics del Japó, amb col·legues dels Estats Units.\n\nSense fosfoèsters no es poden formar l'ADN ni l'ARN. Fins ara no se sabia si ja existien a la Terra abans de la vida. El descobriment indica que es poden formar en llocs sense vida.\n\nOsiris-Rex ja va cap a l'asteroide Apophis, on arribarà el 2029.",
-   "paraules": 116,
+   "id": "20261204-13",
+   "categoria": "cultura",
+   "categoria_nom": "Cultura",
+   "ambit": "Catalunya",
+   "titol": "El museu de Tàrraco reobre després de vuit anys",
+   "text": "El Museu Nacional Arqueològic de Tarragona reobre aquest divendres la seva seu de la plaça del Rei. Havia estat vuit anys tancat. El museu explica la vida a Tàrraco, la ciutat romana que va ser capital d'una província molt gran durant quatre segles. Els seus monuments són Patrimoni Mundial de la Unesco des del 2000.\n\nS'hi poden veure més de 1.050 objectes d'una col·lecció de més de 54.000 peces. Gran part estaven als magatzems. La restauració ha costat més d'un milió d'euros.\n\nEl recorregut va del soterrani a la segona planta i s'organitza com sis exposicions. Hi ha interactius per caminar per un carrer de Tàrraco, entrar en una casa romana o comprar una dotzena d'ous per dos sestercis.",
+   "paraules": 119,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/cultura/patrimoni/preu-dels-ous-muralles-nou-mnat-comprensible-tarraco-romana_1_5932289.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "museografia",
+     "significat": "Manera de presentar i explicar les peces d'un museu."
+    },
+    {
+     "paraula": "Patrimoni Mundial",
+     "significat": "Lloc que la Unesco protegeix perquè és important per a tothom."
+    }
+   ],
+   "pregunta": "Quants anys ha estat tancat el museu?",
+   "resposta": "Vuit anys.",
+   "quiz": [
+    {
+     "pregunta": "Quan reobre el museu?",
+     "opcions": [
+      "Aquest divendres",
+      "El mes que ve",
+      "L'any passat"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quants objectes es poden veure?",
+     "opcions": [
+      "Més de 54.000",
+      "Més de 1.050",
+      "Uns 12"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Per què va costar més d'un milió d'euros?",
+     "opcions": [
+      "Per la restauració de peces",
+      "Per comprar l'edifici",
+      "Per fer entrades"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261204-14",
+   "categoria": "cultura",
+   "categoria_nom": "Cultura",
+   "ambit": "Catalunya",
+   "titol": "Mazoni presenta cançons sobre la mentida",
+   "text": "El cantautor Jaume Pla, conegut com Mazoni, actuarà el dimecres 9 de desembre al teatre L'Aliança del Poblenou, a Barcelona. Serà dins del Festival Clàssics.\n\nPresentarà un projecte nou: Les cançons de la mentida. Hi col·labora el Cruïlla. També l'han coproduït el festival Càntut de Cassà de la Selva i Dansàneu. Ja el va presentar al Càntut el novembre passat.\n\nSegons l'organització, les cançons parlen de formes diferents de la mentida. Van de l'engany al gènere fantàstic i de l'exageració a la traïció. Hi haurà balades i també cançons infantils. El concert és a les 20.30 h i l'entrada costa 20 euros. Encara en queden a la venda.",
+   "paraules": 108,
    "minuts": 1,
    "fonts": [
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/ciencia/20261202/11698287/halladas-moleculas-esenciales-vida-asteroide-bennu.html"
+     "enllac": "https://www.lavanguardia.com/qf/planes/20261204/11700247/mazoni-repasa-multiples-formas-mentira-festival-classics.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "asteroide",
-     "significat": "Roca gran que viatja per l'espai."
+     "paraula": "cantautor",
+     "significat": "Persona que escriu i canta les seves pròpies cançons."
     },
     {
-     "paraula": "molècula",
-     "significat": "Grup d'àtoms units que forma una substància."
+     "paraula": "coproduir",
+     "significat": "Fer una obra entre dues o més entitats."
     }
    ],
-   "pregunta": "Quina nau va portar les mostres de Bennu?",
-   "resposta": "Osiris-Rex.",
+   "pregunta": "Quant costa l'entrada del concert?",
+   "resposta": "20 euros.",
    "quiz": [
     {
-     "pregunta": "Què s'ha trobat a Bennu?",
+     "pregunta": "Com es diu el projecte nou?",
      "opcions": [
-      "Aigua líquida",
-      "Fosfoèsters, molècules importants per a la vida",
-      "Restes d'una nau"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quant pesava cada mostra analitzada?",
-     "opcions": [
-      "20 mil·ligrams",
-      "20 quilos",
-      "2 tones"
+      "Les cançons de la mentida",
+      "Esgarrapada",
+      "Càntut"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Cap a quin asteroide va ara Osiris-Rex?",
+     "pregunta": "On serà el concert?",
      "opcions": [
-      "Bennu",
-      "La Lluna",
-      "Apophis"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261203-13",
-   "categoria": "cultura",
-   "categoria_nom": "Cultura",
-   "ambit": "Món",
-   "titol": "Mor el saxofonista Maceo Parker, mestre del funk",
-   "text": "El saxofonista nord-americà Maceo Parker ha mort als 83 anys. Ho va anunciar el seu compte oficial de Facebook el dimecres 2 de desembre. Va ser una figura clau del funk.\n\nVa ser conegut per la banda de James Brown. El seu saxo se sent en cançons com I Got You (I Feel Good). A mitjan anys setanta va entrar en el grup de George Clinton i, més tard, va col·laborar amb Prince.\n\nVa néixer el 1943 a Kinston, a Carolina del Nord. Va fer prop de quinze àlbums en solitari entre el funk, el soul i el jazz. Segons El País, va actuar moltes vegades a Espanya, amb concerts que de vegades passaven de tres hores.",
-   "paraules": 117,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/cultura/2026-12-02/muere-a-los-83-anos-maceo-parker-icono-del-funk-y-saxofonista-de-james-brown.html"
-    },
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/cultura/musica/mor-saxofonista-maceo-parker-als-83-anys_1_5931220.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "funk",
-     "significat": "Estil de música amb un ritme molt marcat."
-    },
-    {
-     "paraula": "en solitari",
-     "significat": "Tocant sol, sense el grup."
-    }
-   ],
-   "pregunta": "Quin instrument tocava Maceo Parker?",
-   "resposta": "El saxofon.",
-   "quiz": [
-    {
-     "pregunta": "Amb quin cantant va ser molt conegut?",
-     "opcions": [
-      "Bad Bunny",
-      "Raimon",
-      "James Brown"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Quants anys tenia quan va morir?",
-     "opcions": [
-      "83",
-      "60",
-      "95"
+      "A L'Aliança del Poblenou",
+      "Al Palau",
+      "A Tarragona"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quants àlbums va fer en solitari?",
+     "pregunta": "De què parlen les cançons?",
      "opcions": [
-      "Només un",
-      "Prop de quinze",
-      "Més de cent"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261203-14",
-   "categoria": "cultura",
-   "categoria_nom": "Cultura",
-   "ambit": "Món",
-   "titol": "Florència reuneix les tres taules de Paolo Uccello",
-   "text": "Les tres taules de La batalla de San Romano, de Paolo Uccello, s'han tornat a reunir a Florència. Fa gairebé dos segles que estaven separades. Es poden veure des d'aquest dijous al palau Pitti.\n\nLa pintura es va fer el 1438. Lorenzo de Mèdici, anomenat el Magnífic, la va comprar. Als segles posteriors, dues taules es van vendre. Una va anar a la National Gallery de Londres el 1857 i l'altra al Louvre, a París. La tercera es va quedar als Uffizi.\n\nLes obres formen part de l'exposició Magnífic 1492, oberta fins a l'1 de març del 2027. Se'n mostren a la fosca, per conservar-les, i a l'altura original: més de dos metres.",
-   "paraules": 113,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/cultura/2026-12-03/florencia-reune-casi-dos-siglos-despues-las-tres-tablas-de-la-obra-maestra-de-paolo-uccello-genio-incomprendido-del-renacimiento.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "taula",
-     "significat": "Pintura feta sobre una peça de fusta."
-    },
-    {
-     "paraula": "exposició",
-     "significat": "Mostra d'obres perquè la gent les vegi."
-    }
-   ],
-   "pregunta": "Fins quan es pot veure l'exposició?",
-   "resposta": "Fins a l'1 de març del 2027.",
-   "quiz": [
-    {
-     "pregunta": "On s'han reunit les tres taules?",
-     "opcions": [
-      "Al Louvre",
-      "Al palau Pitti de Florència",
-      "A Londres"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Qui va comprar la pintura al segle XV?",
-     "opcions": [
-      "Lorenzo de Mèdici",
-      "Un rei de França",
-      "Un pintor anglès"
+      "De formes de la mentida",
+      "Dels esports",
+      "Del temps"
      ],
      "correcta": 0
-    },
-    {
-     "pregunta": "Per què la sala està a les fosques?",
-     "opcions": [
-      "Perquè no hi ha llum",
-      "Per amagar-les",
-      "Per conservar millor les obres"
-     ],
-     "correcta": 2
     }
    ]
   }
