@@ -1,678 +1,474 @@
 {
- "data": "2026-12-05",
- "actualitzat": "2026-12-05T08:00:00+01:00",
+ "data": "2026-12-06",
+ "actualitzat": "2026-12-06T06:59:56+01:00",
  "histories": [
   {
-   "id": "20261205-01",
+   "id": "20261206-01",
    "categoria": "politica",
    "categoria_nom": "Política",
    "ambit": "Espanya",
-   "titol": "El PSOE crea una comissió gestora de 22 persones",
-   "text": "El PSOE ha format una comissió gestora de 22 persones. Dirigirà el partit mentre es prepara la successió de Pedro Sánchez, que va dimitir dilluns passat.\n\nLa presidenta serà Francina Armengol. Rebeca Torró farà de coordinadora. Hi ha 12 dones i 10 homes. Armengol és presidenta del Congrés dels Diputats en funcions. Torró és secretària d'organització de l'executiva sortint. Tots els líders territorials del partit, també els del PSC, van acordar la composició per unanimitat.\n\nAquest dissabte, el comitè federal del partit ha de ratificar la proposta. El partit encara no ha fixat quins candidats competiran per dirigir-lo en el futur.",
-   "paraules": 101,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/politica/20261205/11701286/psoe-activa-hoy-gestora-plural-pilotara-transicion-sanchez.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Comissió gestora",
-     "significat": "Grup que dirigeix un partit de manera temporal."
-    },
-    {
-     "paraula": "Ratificar",
-     "significat": "Aprovar de manera oficial una decisió ja proposada."
-    }
-   ],
-   "pregunta": "Quantes persones formen la comissió gestora del PSOE?",
-   "resposta": "Vint-i-dues.",
-   "quiz": [
-    {
-     "pregunta": "Què ha creat el PSOE?",
-     "opcions": [
-      "Una comissió gestora",
-      "Un nou partit",
-      "Una escola política"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Qui presidirà la gestora?",
-     "opcions": [
-      "Rebeca Torró",
-      "Francina Armengol",
-      "Pedro Sánchez"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Per què es forma la gestora?",
-     "opcions": [
-      "Per dirigir el partit durant la successió",
-      "Per canviar el nom del partit",
-      "Per preparar unes eleccions europees"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261205-02",
-   "categoria": "politica",
-   "categoria_nom": "Política",
-   "ambit": "Espanya",
-   "titol": "Madrid celebra el 48è aniversari de la Constitució",
-   "text": "Aquest divendres s'ha celebrat a Madrid el 48è aniversari de la Constitució. L'acte va tenir lloc a la Reial Casa de Correus.\n\nLa presidenta de la Comunitat, Isabel Díaz Ayuso, va demanar que no s'oblidi la gent de Ceuta i Melilla. També va parlar un jove de Ceuta, que va agrair el suport rebut.\n\nLa delegada del Govern en funcions, Pilar Trinidad, va animar els joves a sentir la Constitució com a pròpia. Va dir que la democràcia necessita joves informats i exigents.\n\nEl seu discurs va recuperar un espai que el Govern central no tenia en aquest acte des del 2023.",
-   "paraules": 102,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/local/madrid/20261204/11701063/madrid-celebra-constitucion-guinos-concordia-transicion.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Constitució",
-     "significat": "Llei més important d'un país, que fixa els drets i el funcionament de l'Estat."
-    },
-    {
-     "paraula": "Delegada del Govern",
-     "significat": "Persona que representa el Govern central en un territori."
-    }
-   ],
-   "pregunta": "Quin aniversari de la Constitució es va celebrar?",
-   "resposta": "El 48è.",
-   "quiz": [
-    {
-     "pregunta": "Què es va celebrar a Madrid?",
-     "opcions": [
-      "Un aniversari de la Constitució",
-      "Unes eleccions",
-      "Una fira de llibres"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "On va tenir lloc l'acte?",
-     "opcions": [
-      "Al Congrés",
-      "A la Reial Casa de Correus",
-      "Al Palau Reial"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Què va dir Pilar Trinidad als joves?",
-     "opcions": [
-      "Que sentin la Constitució com a pròpia",
-      "Que votin cada any",
-      "Que estudiïn lleis"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261205-03",
-   "categoria": "economia",
-   "categoria_nom": "Economia",
-   "ambit": "Espanya",
-   "titol": "L'OCDE preveu un creixement més lent per a Espanya",
-   "text": "L'OCDE ha publicat les seves previsions econòmiques. L'organització diu que l'economia d'Espanya creixerà un 2,6% aquest any. L'any vinent creixerà un 1,9% i el 2028 un 1,8%.\n\nEspanya creix més que la mitjana de la zona euro. Aquesta zona només creixerà un 1% aquest any.\n\nPerò els preus pugen. L'OCDE calcula que la inflació mitjana serà del 3,8% aquest any i del 3,6% el 2027. Això vol dir que les coses costen més.\n\nEl consum de les famílies empeny l'economia. Moltes famílies gasten part dels seus estalvis per mantenir el nivell de vida.\n\nL'organització també avisa que una guerra llarga a l'Orient Pròxim podria encarir l'energia.",
-   "paraules": 106,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/economia/20261204/11700919/espana-cerrara-ano-mayores-tasas-inflacion-economias-occidentales.html"
-    },
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/economia/macroeconomia/l-ocde-preveu-moderacio-creixement-d-espanya-avisa-l-alta-inflacio_1_5933210.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "OCDE",
-     "significat": "Organització internacional que estudia l'economia dels països."
-    },
-    {
-     "paraula": "Inflació",
-     "significat": "Pujada general dels preus al llarg del temps."
-    }
-   ],
-   "pregunta": "Quina inflació mitjana prevé l'OCDE per a aquest any?",
-   "resposta": "Un 3,8%.",
-   "quiz": [
-    {
-     "pregunta": "Què ha publicat l'OCDE?",
-     "opcions": [
-      "Previsions econòmiques",
-      "Una nova llei",
-      "Una llista de feines"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quant creixerà Espanya aquest any?",
-     "opcions": [
-      "Un 1,9%",
-      "Un 2,6%",
-      "Un 3,8%"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Què podria encarir l'energia?",
-     "opcions": [
-      "Una guerra llarga a l'Orient Pròxim",
-      "Una nova festa",
-      "El canvi d'hora"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261205-04",
-   "categoria": "economia",
-   "categoria_nom": "Economia",
-   "ambit": "Catalunya",
-   "titol": "Els preus de l'habitatge pugen menys a Catalunya",
-   "text": "El preu del metre quadrat d'habitatge a Catalunya ha pujat un 8,4% entre gener i setembre. A tot l'Estat ha pujat un 9,9%. Són dades de l'INE, l'institut d'estadística de l'Estat.\n\nNomés el País Basc ha tingut una pujada menor, d'un 7,9%. A Madrid ha pujat un 9,8%. Això sí, a Catalunya i al País Basc els habitatges ja eren dels més cars.\n\nLa pujada més gran ha estat a Melilla, amb un 15,1%. Després hi ha Ceuta, amb un 14,2%, l'Aragó, amb un 12,6%, i Múrcia, amb un 12%.\n\nAquesta és la pujada anual més baixa a Catalunya des de finals del 2024.",
+   "titol": "El PSOE aprova una direcció provisional amb Armengol",
+   "text": "El comitè federal del PSOE va aprovar dissabte, per unanimitat, la composició de la comissió gestora. Aquest grup dirigirà el partit de manera provisional. La presidenta és Francina Armengol.\n\nPedro Sánchez va dimitir fa cinc dies i no tutelarà la successió. Molts representants territorials volen que el nou líder no s'esculli amb presses. Defensen esperar a les eleccions municipals i autonòmiques del maig vinent.\n\nArmengol va dir que el PSOE tindrà una posició ferma davant del futur govern del PP i Vox. També va recordar que més de vuit milions de persones van votar els socialistes. Aquest partit ha aconseguit 117 diputats al Congrés.",
    "paraules": 104,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/economia/immobiliari/catalunya-segon-territori-compra-d-habitatge-s-encareix-menys_25_5933106.html"
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/politica/20261206/11701809/armengol-asume-timon-psoe-transicion-recorrido.html"
+    },
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/espana/elecciones-generales/2026-12-06/el-psoe-inicia-su-rearme-con-una-imagen-de-armonia-alrededor-de-armengol.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "INE",
-     "significat": "Institut que recull i publica dades estadístiques de l'Estat."
+     "paraula": "comissió gestora",
+     "significat": "Grup que dirigeix un partit de manera temporal."
+    },
+    {
+     "paraula": "successió",
+     "significat": "Procés per escollir qui substituirà un líder."
     }
    ],
-   "pregunta": "Quin territori té una pujada menor que Catalunya?",
-   "resposta": "El País Basc.",
+   "pregunta": "Quan volen esperar molts territoris per escollir el nou líder?",
+   "resposta": "Després de les eleccions municipals i autonòmiques del maig.",
    "quiz": [
     {
-     "pregunta": "Quant ha pujat el preu a Catalunya?",
+     "pregunta": "Què va aprovar el comitè federal del PSOE?",
      "opcions": [
-      "Un 8,4%",
-      "Un 15,1%",
-      "Un 9,9%"
+      "Una comissió gestora",
+      "Un pressupost nou",
+      "Una llei electoral"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "On ha pujat més el preu?",
+     "pregunta": "Quants diputats té el PSOE al Congrés?",
      "opcions": [
-      "A Múrcia",
-      "A Melilla",
-      "A Catalunya"
+      "98",
+      "117",
+      "150"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quina és la pujada mitjana a tot l'Estat?",
+     "pregunta": "Per què es vol esperar per triar el nou líder?",
      "opcions": [
-      "Un 7,9%",
-      "Un 12%",
-      "Un 9,9%"
+      "No es vol fer amb presses",
+      "No hi ha candidats",
+      "Falten diners"
      ],
-     "correcta": 2
+     "correcta": 0
     }
    ]
   },
   {
-   "id": "20261205-05",
+   "id": "20261206-02",
+   "categoria": "politica",
+   "categoria_nom": "Política",
+   "ambit": "Espanya",
+   "titol": "La patronal i Vox discrepen sobre la mà d'obra estrangera",
+   "text": "Vox i la patronal CEOE han tingut el primer enfrontament després de les eleccions generals del 29 de novembre. Vox i el PP negocien ara el nou govern.\n\nEl president de la CEOE, Antonio Garamendi, va dir dimarts que a Espanya \"falta gent\". Ho va respondre quan li van preguntar si el país pot prescindir de treballadors estrangers.\n\nEl diputat de Vox Carlos H. Quero li va contestar a la xarxa X. Va escriure que, segons ell, la immigració ajuda que els salaris no pugin. Vox i Garamendi ja havien discrepat en anys anteriors.\n\nEl diari El País explica que això pot complicar les converses amb el PP.",
+   "paraules": 108,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/espana/2026-12-06/el-enfrentamiento-de-vox-con-la-ceoe-dificulta-la-negociacion-del-nuevo-gobierno-con-el-pp.html"
+    },
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/economia/20261206/11701797/garamendi-invita-negociacion-pp-vox.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "patronal",
+     "significat": "Organització que representa les empreses."
+    },
+    {
+     "paraula": "immigració",
+     "significat": "Arribada de persones d'altres països per viure-hi."
+    }
+   ],
+   "pregunta": "Què va dir Garamendi sobre la gent a Espanya?",
+   "resposta": "Que a Espanya falta gent.",
+   "quiz": [
+    {
+     "pregunta": "Quina organització presideix Antonio Garamendi?",
+     "opcions": [
+      "La CEOE",
+      "Comissions Obreres",
+      "L'UGT"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quin dia van ser les eleccions generals?",
+     "opcions": [
+      "15 de novembre",
+      "29 de novembre",
+      "6 de desembre"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Qui va respondre a Garamendi a la xarxa X?",
+     "opcions": [
+      "Un diputat de Vox",
+      "Un ministre",
+      "Un sindicalista"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261206-03",
+   "categoria": "economia",
+   "categoria_nom": "Economia",
+   "ambit": "Catalunya",
+   "titol": "Cues a l'aeroport del Prat per una vaga de seguretat",
+   "text": "Les persones que treballen al control de seguretat de l'aeroport del Prat fan vaga durant el pont de la Puríssima. A les terminals hi ha hagut cues llargues. Alguns viatgers han arribat quatre hores abans del vol.\n\nHi ha serveis mínims del 90%. Aena i les aerolínies demanen als passatgers que arribin amb més temps del normal. Aquests dies s'esperen un 20% més de vols que l'any passat.\n\nEl sindicat CSIF va convocar la protesta. Demana més personal i menys feina per a la plantilla. També hi haurà vaga dimarts, dia de tornada del pont. Pot allargar-se fins després de Nadal.",
+   "paraules": 101,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/economia/aerolinies/continuen-llargues-cues-prat-segona-jornada-vaga-dels-treballadors-control-seguretat_25_5934242.html"
+    },
+    {
+     "nom": "Ara (guia per als viatgers)",
+     "enllac": "https://www.ara.cat/economia/aerolinies/vaga-prat-durara-protesta-pots-perds-vol-cues-control-seguretat_1_5934299.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "serveis mínims",
+     "significat": "Treballs que s'han de mantenir encara que hi hagi vaga."
+    },
+    {
+     "paraula": "plantilla",
+     "significat": "Conjunt de treballadors d'una empresa."
+    }
+   ],
+   "pregunta": "Què demana el sindicat CSIF?",
+   "resposta": "Més personal i menys sobrecàrrega de feina.",
+   "quiz": [
+    {
+     "pregunta": "On hi ha cues llargues per la vaga?",
+     "opcions": [
+      "A l'aeroport del Prat",
+      "A l'estació de Sants",
+      "Al port de Barcelona"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quin percentatge té els serveis mínims?",
+     "opcions": [
+      "50%",
+      "75%",
+      "90%"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Per què s'espera molta gent a l'aeroport?",
+     "opcions": [
+      "Hi ha més vols que l'any passat",
+      "Hi ha menys avions",
+      "L'aeroport és nou"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261206-04",
    "categoria": "medi_ambient",
    "categoria_nom": "Medi ambient",
-   "ambit": "Espanya",
-   "titol": "El vaixell Med Emre arriba a Cartagena sense fuites",
-   "text": "El vaixell Med Emre va naufragar a Eivissa. Portava 7.000 tones de gasoil. Aquest divendres ha arribat al port de Cartagena, a Múrcia.\n\nUna inspecció sota l'aigua ha mostrat que el vaixell no té danys a l'estructura. Tampoc perd combustible. Tampoc té problemes de flotabilitat. Els plans d'emergència marítima continuen activats. Per això s'ha autoritzat que entri al port.\n\nL'operatiu ha mobilitzat més de 150 persones i una quinzena d'embarcacions. S'han posat barreres per evitar la contaminació. Quan el vaixell estigui amarrat, tindrà un doble perímetre de protecció al voltant.\n\nDissabte està previst començar una inspecció a fons. Després es traurà el gasoil del vaixell.",
+   "ambit": "Món",
+   "titol": "Dos satèl·lits europeus vigilaran el clima des de l'espai",
+   "text": "Aquest desembre dos satèl·lits meteorològics europeus volaran junts al voltant de la Terra. S'anomenen Metop-SG A1 i B1. Eumetsat i l'Agència Espacial Europea dirigeixen el projecte.\n\nEl primer va sortir a l'agost del 2025. El segon es llançarà el dia 17. Els instruments eren massa grans per a un sol satèl·lit i es van repartir en dos.\n\nVolen a uns 800 quilòmetres d'altura i passen d'un pol a l'altre. Així veuen tot el planeta cada dia. Les dades serveixen per fer millors previsions del temps. Cada satèl·lit pot funcionar uns vuit anys. Hi ha previstes dues parelles més de satèl·lits com aquests.",
+   "paraules": 102,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/clima-y-medio-ambiente/2026-12-06/una-nueva-revolucion-en-los-satelites-europeos-frente-al-clima-extremo.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "òrbita polar",
+     "significat": "Camí que fa un satèl·lit passant per sobre dels dos pols."
+    },
+    {
+     "paraula": "previsió",
+     "significat": "Anunci de com serà el temps els propers dies."
+    }
+   ],
+   "pregunta": "A quina altura volen els satèl·lits?",
+   "resposta": "A uns 800 quilòmetres.",
+   "quiz": [
+    {
+     "pregunta": "Quin dia es llançarà el segon satèl·lit?",
+     "opcions": [
+      "El 7",
+      "El 17",
+      "El 27"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Per què es van fer dos satèl·lits?",
+     "opcions": [
+      "Els instruments no cabien en un",
+      "Era més barat",
+      "Volien fer una prova"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Per a què serveixen les dades?",
+     "opcions": [
+      "Per fer previsions del temps",
+      "Per fer telefonades",
+      "Per vigilar el trànsit"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261206-05",
+   "categoria": "esports",
+   "categoria_nom": "Esports",
+   "ambit": "Catalunya",
+   "titol": "El Barça goleja el Celta per 4 a 1",
+   "text": "El Barça va guanyar dissabte el Celta per 4 a 1 al Camp Nou. Amb aquesta victòria continua al capdamunt de la Lliga. Té nou punts més que el Reial Madrid.\n\nL'entrenador, Hansi Flick, va fer molts canvis perquè hi havia jugadors lesionats. Lamine Yamal no va jugar. Al minut 5, l'àrbitre va anul·lar un penal contra el Barça després de revisar-lo al monitor. Gavi va marcar abans del descans. A la represa va marcar Gordon.\n\nRaphinha va sortir de la banqueta i va fer dos gols més. Ja en porta 21 en 15 partits. Dimarts, el Barça rebrà el Manchester City a la Champions.",
    "paraules": 105,
    "minuts": 1,
    "fonts": [
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/medi-ambient/vaixell-med-emre-cartagena-fuites-gasoil-danys-estructurals_25_5933748.html"
+     "enllac": "https://www.ara.cat/esports/barca/guia-partit-barca-celta-lliga-horari-veure-l-alineacions_1_5933264.html"
+    },
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/deportes/futbol/2026-12-05/los-meritorios-del-barca-se-reivindican-goleando-al-celta.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Amarrar",
-     "significat": "Lligar un vaixell al moll perquè quedi quiet."
+     "paraula": "represa",
+     "significat": "Segona part d'un partit."
     },
     {
-     "paraula": "Naufragar",
-     "significat": "Quedar un vaixell fora de control o enfonsat al mar."
+     "paraula": "lesionat",
+     "significat": "Jugador que s'ha fet mal i no pot jugar."
     }
    ],
-   "pregunta": "Quantes tones de gasoil portava el vaixell?",
-   "resposta": "7.000 tones.",
-   "quiz": [
-    {
-     "pregunta": "On ha arribat el Med Emre?",
-     "opcions": [
-      "Al port de Cartagena",
-      "Al port de Barcelona",
-      "Al port de València"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quantes embarcacions ha mobilitzat l'operatiu?",
-     "opcions": [
-      "Una quinzena",
-      "Només una",
-      "Unes mil"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Per què s'han posat barreres al voltant?",
-     "opcions": [
-      "Per evitar la contaminació",
-      "Per fer una festa",
-      "Per amagar el vaixell"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261205-06",
-   "categoria": "esports",
-   "categoria_nom": "Esports",
-   "ambit": "Espanya",
-   "titol": "Espanya femenina tanca l'any amb una golejada a Veneçuela",
-   "text": "La selecció femenina d'Espanya va guanyar per 5-2 a Veneçuela. El partit amistós es va jugar a Riazor, a la Corunya.\n\nEva Navarro va marcar al minut dos. Veneçuela va empatar al minut vuit. Després Salma Paralluelo i Clara Pinedo van fer dos gols més. A la segona part, Claudia Pina va marcar dos gols.\n\nHi va haver el retorn d'Aitana Bonmatí, Olga Carmona i Claudia Pina. També van debutar dues jugadores noves.\n\nEls diners de les 10.259 entrades venudes aniran a infants afectats pel terratrèmol que va sacsejar Veneçuela al juny.\n\nEspanya acaba el 2026 amb vuit victòries, un empat i una derrota.",
-   "paraules": 104,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/deportes/futbol/20261205/11701403/espana-despide-ano-goleada-venezuela-coruna.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Amistós",
-     "significat": "Partit que no val per a cap competició oficial."
-    }
-   ],
-   "pregunta": "A qui aniran els diners de les entrades?",
-   "resposta": "A infants afectats pel terratrèmol a Veneçuela.",
+   "pregunta": "Quants gols porta Raphinha aquesta temporada?",
+   "resposta": "21 gols en 15 partits.",
    "quiz": [
     {
      "pregunta": "Quin va ser el resultat del partit?",
      "opcions": [
-      "Espanya 5, Veneçuela 2",
-      "Espanya 2, Veneçuela 5",
-      "Espanya 3, Veneçuela 3"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Qui va marcar al minut dos?",
-     "opcions": [
-      "Claudia Pina",
-      "Eva Navarro",
-      "Clara Pinedo"
+      "2 a 0",
+      "4 a 1",
+      "3 a 3"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Per què es destinaran els diners de les entrades?",
+     "pregunta": "Qui rebrà el Barça dimarts?",
      "opcions": [
-      "Per ajudar infants afectats per un terratrèmol",
-      "Per arreglar el camp",
-      "Per pagar els viatges"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261205-07",
-   "categoria": "esports",
-   "categoria_nom": "Esports",
-   "ambit": "Catalunya",
-   "titol": "El Barça rep el Celta sense Lamine Yamal",
-   "text": "Aquest dissabte a les 21 h, el Barça rep el Celta de Vigo al Camp Nou. És la jornada 15 de la Lliga.\n\nEl conjunt de Hansi Flick arriba després de guanyar l'Atlètic de Madrid per 2 a 1. Té sis punts més que el Reial Madrid i lidera la classificació.\n\nLamine Yamal no podrà jugar. Va patir una lesió al bíceps femoral de la cuixa dreta. Estarà de baixa aproximadament un mes. Es perdrà els partits que queden del 2026. Si evoluciona bé, tornarà a principis de gener.\n\nAndreas Christensen tampoc estarà disponible per al partit contra el Celta.",
-   "paraules": 100,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/esports/barca/guia-partit-barca-celta-lliga-horari-veure-l-alineacions_1_5933264.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Bíceps femoral",
-     "significat": "Múscul de la part de darrere de la cuixa."
-    }
-   ],
-   "pregunta": "Quant temps estarà de baixa Lamine Yamal?",
-   "resposta": "Aproximadament un mes.",
-   "quiz": [
-    {
-     "pregunta": "Quin equip rep el Barça?",
-     "opcions": [
-      "L'Atlètic",
+      "El Manchester City",
       "El Celta",
-      "El Reial Madrid"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quants punts d'avantatge té el Barça sobre el Madrid?",
-     "opcions": [
-      "Sis",
-      "Dos",
-      "Deu"
+      "L'Atlètic"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Per què no jugarà Lamine Yamal?",
+     "pregunta": "Per què Flick va fer tants canvis?",
      "opcions": [
-      "Té una lesió a la cuixa",
-      "Està castigat",
-      "Viatja amb la selecció"
+      "Hi havia jugadors lesionats",
+      "Volia castigar l'equip",
+      "Plovia molt"
      ],
      "correcta": 0
     }
    ]
   },
   {
-   "id": "20261205-08",
-   "categoria": "successos",
-   "categoria_nom": "Successos",
-   "ambit": "Catalunya",
-   "titol": "Presó per a 27 detinguts en una operació antidroga",
-   "text": "Un jutge de Barcelona ha enviat a presó provisional 27 detinguts. Formen part d'una gran operació contra el narcotràfic a Catalunya i Madrid.\n\nL'operació va tenir lloc dimarts de matinada. En total hi va haver 39 detinguts i 38 registres en moltes ciutats, com Barcelona, Mataró, Sabadell, Tarragona i Getafe.\n\nS'investiga una organització criminal. Els agents van trobar cocaïna, armes i diners en efectiu. L'operació es diu Alius. La presó és sense fiança. La causa és oberta per organització criminal i delictes contra la salut pública.\n\nHi van participar un miler d'agents dels Mossos d'Esquadra, la Guàrdia Civil i Vigilància Duanera.",
-   "paraules": 101,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/sucesos/20261204/11701347/prision-27-detenidos-investigacion-trafico-drogas.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Presó provisional",
-     "significat": "Presó abans del judici, mentre continua la investigació."
-    },
-    {
-     "paraula": "Narcotràfic",
-     "significat": "Venda il·legal de drogues en gran quantitat."
-    }
-   ],
-   "pregunta": "Quants detinguts hi va haver en total?",
-   "resposta": "39.",
-   "quiz": [
-    {
-     "pregunta": "Quants detinguts van anar a presó?",
-     "opcions": [
-      "27",
-      "39",
-      "38"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Com es diu l'operació?",
-     "opcions": [
-      "Sweetdog",
-      "Alius",
-      "Sixena"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quins cossos policials hi van participar?",
-     "opcions": [
-      "Mossos, Guàrdia Civil i Vigilància Duanera",
-      "Només els bombers",
-      "Només la Policia Local"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261205-09",
+   "id": "20261206-06",
    "categoria": "successos",
    "categoria_nom": "Successos",
    "ambit": "Espanya",
-   "titol": "La Guàrdia Civil desmunta una xarxa de falsos cadells",
-   "text": "La Guàrdia Civil ha desmantellat una organització que venia cadells falsos per internet. L'operació es diu Sweetdog i s'ha fet a Alicante.\n\nHi ha 12 víctimes i 10 persones investigades. El perjudici econòmic és de 16.000 euros.\n\nTot va començar amb la denúncia d'una persona. Volia comprar un cadell de raça bòxer. Va pagar una reserva. Després els venedors li van demanar més diners per al transport, l'assegurança i la gàbia. El cadell mai no va arribar.\n\nEls agents van seguir els moviments bancaris per identificar els deu presumptes autors. La Guàrdia Civil ha bloquejat tres pàgines web amb anuncis fraudulents. Així no poden enganyar més gent.",
-   "paraules": 107,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/sucesos/20261204/11701054/desarticulada-alicante-red-dedicada-falsa-venta-cachorros-internet.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Desmantellar",
-     "significat": "Desfer una organització i aturar la seva activitat."
-    },
-    {
-     "paraula": "Fraudulent",
-     "significat": "Fet per enganyar algú i treure-li diners."
-    }
-   ],
-   "pregunta": "Quantes pàgines web ha bloquejat la Guàrdia Civil?",
-   "resposta": "Tres.",
-   "quiz": [
-    {
-     "pregunta": "Què venia la xarxa?",
-     "opcions": [
-      "Cadells falsos",
-      "Cotxes usats",
-      "Entrades de concert"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quantes víctimes hi ha?",
-     "opcions": [
-      "12",
-      "10",
-      "16"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Per què els venedors demanaven més diners?",
-     "opcions": [
-      "Deien que eren per al transport i altres despeses",
-      "Per fer un regal",
-      "Per pagar impostos"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261205-10",
-   "categoria": "ciencia",
-   "categoria_nom": "Ciència i tecnologia",
-   "ambit": "Espanya",
-   "titol": "Operen una dona a Madrid amb un cirurgià a Xangai",
-   "text": "Una dona de Madrid ha estat operada d'un tumor al tòrax per un cirurgià que era a Xangai. El metge, Diego González Rivas, va fer servir un braç robòtic. Entre els dos hospitals hi havia 11.000 quilòmetres.\n\nÉs el primer cas a Espanya i el segon al món d'una operació d'aquest tipus. N'hi va bastar una incisió de dos centímetres. L'operació va durar 15 minuts.\n\nEl tumor era benigne, és a dir, no era cancerós. La pacient va rebre l'alta l'endemà.\n\nEl senyal va viatjar per satèl·lit. El gran repte va ser el retard de 180 mil·lisegons entre la Xina i Espanya.",
-   "paraules": 102,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/ciencia/20261203/11700284/mujer-madrid-tumor-torax-operada-china-brazo-robotico.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Incisió",
-     "significat": "Tall petit que fa un cirurgià a la pell."
-    },
-    {
-     "paraula": "Benigne",
-     "significat": "Que no és perillós i no s'estén pel cos."
-    }
-   ],
-   "pregunta": "Quant va durar l'operació?",
-   "resposta": "Quinze minuts.",
-   "quiz": [
-    {
-     "pregunta": "Des d'on va operar el cirurgià?",
-     "opcions": [
-      "Des de Xangai",
-      "Des de París",
-      "Des de Barcelona"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quina mida va tenir la incisió?",
-     "opcions": [
-      "Dos centímetres",
-      "Vint centímetres",
-      "Un metre"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quin va ser el gran repte?",
-     "opcions": [
-      "El retard del senyal",
-      "La falta de llum",
-      "El soroll del quiròfan"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261205-11",
-   "categoria": "ciencia",
-   "categoria_nom": "Ciència i tecnologia",
-   "ambit": "Món",
-   "titol": "Carles III presenta uns principis per a la intel·ligència artificial",
-   "text": "El rei Carles III ha presentat al Palau de Buckingham un decàleg per orientar la intel·ligència artificial (IA). Empreses com Nvidia, Google i Microsoft l'han signat.\n\nS'anomena Principis de Dumfries House. Van sortir d'una trobada que el rei va convocar al setembre a Escòcia.\n\nEl text demana un desenvolupament prudent i transparent de la IA. Defensa que hi hagi supervisió humana i que els beneficis i els costos es repartin amb justícia. El document vol que la tecnologia respecti el medi ambient. També vol que la IA ampliï les oportunitats de feina i d'estudi.\n\nEls principis no són obligatoris. Un expert, Stuart Russell, ha demanat més implicació dels governs.",
-   "paraules": 109,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/economia/tecnologia/carles-iii-pacta-gegants-tecnologics-decaleg-guiar-desenvolupament-ia_25_5933415.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Decàleg",
-     "significat": "Llista de deu normes o principis."
-    },
-    {
-     "paraula": "Vinculant",
-     "significat": "Que s'ha de complir obligatòriament."
-    }
-   ],
-   "pregunta": "Els principis són obligatoris?",
-   "resposta": "No, no són vinculants.",
-   "quiz": [
-    {
-     "pregunta": "Què ha presentat Carles III?",
-     "opcions": [
-      "Un decàleg sobre la IA",
-      "Un robot",
-      "Una nova llei"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "On es va fer la trobada que els va originar?",
-     "opcions": [
-      "A Escòcia",
-      "A Madrid",
-      "A Nova York"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Per què Stuart Russell demana més implicació dels governs?",
-     "opcions": [
-      "Perquè els principis no són obligatoris",
-      "Perquè no hi ha empreses",
-      "Perquè la IA ha desaparegut"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261205-12",
-   "categoria": "cultura",
-   "categoria_nom": "Cultura",
-   "ambit": "Catalunya",
-   "titol": "El Manga Barcelona arrenca amb les entrades esgotades",
-   "text": "Aquest dissabte comença el Manga Barcelona. Es fa a Fira Barcelona Gran Via i dura fins dimarts. Ocupa els pavellons 3 i 5, que sumen 92.000 metres quadrats.\n\nLes entrades de dia i els abonaments generals per a les tres primeres jornades ja s'han esgotat.\n\nEls dos últims anys hi han anat 167.000 visitants. És una xifra rècord. És fàcil que aquest any s'iguali.\n\nSegons l'Ara, l'èxit de públic és gairebé una rutina per a aquest saló. El saló és un dels esdeveniments culturals més populars del país. S'hi reuneixen aficionats al manga i a l'anime, els còmics i els dibuixos animats japonesos.",
+   "titol": "Salvament Marítim rescata 523 persones a Canàries",
+   "text": "Salvament Marítim va rescatar dissabte 523 persones a les Illes Canàries. Viatjaven en nou embarcacions. Sis eren cayucos que van arribar a El Hierro. Les altres eren neumàtiques que van arribar a Lanzarote i a Gran Canària.\n\nA El Hierro hi havia onze menors. Venien del Senegal i de Gàmbia. Els viatges havien durat entre cinc i vuit dies.\n\nUna de les embarcacions havia sortit de Gàmbia amb persones de l'Afganistan i del Pakistan. Això és poc habitual des d'aquest punt de sortida. Els equips de rescat continuen buscant set homes que es van llançar a l'aigua per nedar fins a Gran Canària.",
    "paraules": 103,
    "minuts": 1,
    "fonts": [
     {
      "nom": "Ara",
-     "enllac": "https://llegim.ara.cat/comic/10-imprescindibles-manga-barcelona-2026_1_5933579.html"
+     "enllac": "https://www.ara.cat/societat/emergencia-social/salvament-maritim-rescata-523-migrants-canaries-busca-set-desapareguts_25_5934825.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Manga",
-     "significat": "Còmic japonès."
+     "paraula": "cayuco",
+     "significat": "Barca de fusta llarga i estreta que fan servir els migrants."
     },
     {
-     "paraula": "Abonament",
-     "significat": "Entrada que serveix per a diversos dies."
+     "paraula": "menor",
+     "significat": "Persona que encara no ha fet 18 anys."
     }
    ],
-   "pregunta": "Quants visitants hi van anar els dos últims anys?",
-   "resposta": "167.000.",
+   "pregunta": "Quantes persones va rescatar Salvament Marítim?",
+   "resposta": "523 persones.",
    "quiz": [
     {
-     "pregunta": "Quan comença el Manga Barcelona?",
+     "pregunta": "Quantes embarcacions es van rescatar?",
      "opcions": [
-      "Aquest dissabte",
-      "Dimarts",
-      "El mes vinent"
+      "Tres",
+      "Nou",
+      "Vint"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quants menors hi havia a El Hierro?",
+     "opcions": [
+      "Onze",
+      "Cinc",
+      "Trenta"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quants metres quadrats ocupa?",
+     "pregunta": "Què continuen fent els equips de rescat?",
      "opcions": [
-      "92.000",
-      "167.000",
-      "3.000"
+      "Buscar set homes",
+      "Netejar la platja",
+      "Reparar cayucos"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261206-07",
+   "categoria": "ciencia",
+   "categoria_nom": "Ciència i tecnologia",
+   "ambit": "Món",
+   "titol": "La sonda xinesa Tianwen-2 recull mostres d'un asteroide",
+   "text": "La sonda xinesa Tianwen-2 ha arribat a l'asteroide Kamo'oalewa, a uns 20 milions de quilòmetres de la Terra. El braç robòtic de la nau ha agafat material de la superfície i ha tornat a enlairar-se.\n\nKamo'oalewa és un quasisatèl·lit. Gira al voltant del Sol, però des de la Terra sembla una petita lluna que ens acompanya. Mesura uns 20 metres i dona una volta sobre si mateix cada 28 minuts.\n\nÉs el cos més petit del qual s'han agafat mostres. La càpsula hauria d'aterrar a la Terra a finals del 2027. La Xina seria el tercer país que porta mostres d'un asteroide, després del Japó i dels Estats Units.",
+   "paraules": 109,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/ciencia/2026-12-05/china-consigue-muestras-de-un-asteroide-a-20-millones-de-kilometros-de-la-tierra.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "asteroide",
+     "significat": "Roca petita que viatja per l'espai."
+    },
+    {
+     "paraula": "mostra",
+     "significat": "Troç petit d'una cosa que s'estudia."
+    }
+   ],
+   "pregunta": "Quan hauria d'arribar la càpsula a la Terra?",
+   "resposta": "A finals del 2027.",
+   "quiz": [
+    {
+     "pregunta": "Com es diu l'asteroide?",
+     "opcions": [
+      "Kamo'oalewa",
+      "Bennu",
+      "Itokawa"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Per què les entrades de les primeres jornades ja no es poden comprar?",
+     "pregunta": "Quant mesura aproximadament?",
      "opcions": [
-      "Perquè s'han esgotat",
-      "Perquè s'ha cancel·lat",
-      "Perquè són gratis"
+      "20 metres",
+      "900 metres",
+      "20 quilòmetres"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quins països han portat mostres d'asteroides abans?",
+     "opcions": [
+      "El Japó i els Estats Units",
+      "Rússia i França",
+      "Canadà i Índia"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261206-08",
+   "categoria": "cultura",
+   "categoria_nom": "Cultura",
+   "ambit": "Catalunya",
+   "titol": "Recuperen a Castellbisbal les restes de dotze soldats republicans",
+   "text": "Uns arqueòlegs han recuperat al cementiri de Castellbisbal les restes de dotze soldats republicans. Van morir el 1939, durant la Guerra Civil. Les excavacions van durar del 14 de setembre al 20 de novembre.\n\nLa Direcció General de Memòria Democràtica i l'Ajuntament van dirigir la feina. Segons els testimonis, els soldats van morir en combats els dies 24 i 25 de gener de 1939.\n\nL'impuls va venir d'alumnes de l'Institut Escola Les Vinyes. El 2024 van conèixer l'existència de les fosses al projecte \"La memòria oblidada\" i en van demanar l'obertura. Entre les troballes hi ha botes, botons i llapis. Falta localitzar una altra fossa amb tres soldats.",
+   "paraules": 108,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/cultura/memoria-historica/recuperen-castellbisbal-restes-dotze-soldats-republicans-guerra-civil_1_5934384.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "arqueòleg",
+     "significat": "Persona que estudia el passat a partir de restes antigues."
+    },
+    {
+     "paraula": "fossa",
+     "significat": "Forat a terra on s'enterren cossos."
+    }
+   ],
+   "pregunta": "Qui va demanar obrir les fosses?",
+   "resposta": "Alumnes de l'Institut Escola Les Vinyes.",
+   "quiz": [
+    {
+     "pregunta": "Quantes restes de soldats s'han recuperat?",
+     "opcions": [
+      "Tres",
+      "Dotze",
+      "Vint"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quin alumnat va impulsar la feina?",
+     "opcions": [
+      "Els de l'Institut Escola Les Vinyes",
+      "Els d'una universitat",
+      "Els d'una escola de Girona"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quins objectes han aparegut?",
+     "opcions": [
+      "Botes, botons i llapis",
+      "Ordinadors i mòbils",
+      "Joies d'or"
      ],
      "correcta": 0
     }
