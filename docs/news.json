@@ -1,198 +1,247 @@
 {
- "data": "2026-12-06",
- "actualitzat": "2026-12-06T06:59:56+01:00",
+ "data": "2026-12-07",
+ "actualitzat": "2026-12-07T09:00:00+01:00",
  "histories": [
   {
-   "id": "20261206-01",
+   "id": "20261207-01",
    "categoria": "politica",
    "categoria_nom": "Política",
    "ambit": "Espanya",
-   "titol": "El PSOE aprova una direcció provisional amb Armengol",
-   "text": "El comitè federal del PSOE va aprovar dissabte, per unanimitat, la composició de la comissió gestora. Aquest grup dirigirà el partit de manera provisional. La presidenta és Francina Armengol.\n\nPedro Sánchez va dimitir fa cinc dies i no tutelarà la successió. Molts representants territorials volen que el nou líder no s'esculli amb presses. Defensen esperar a les eleccions municipals i autonòmiques del maig vinent.\n\nArmengol va dir que el PSOE tindrà una posició ferma davant del futur govern del PP i Vox. També va recordar que més de vuit milions de persones van votar els socialistes. Aquest partit ha aconseguit 117 diputats al Congrés.",
-   "paraules": 104,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/politica/20261206/11701809/armengol-asume-timon-psoe-transicion-recorrido.html"
-    },
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/espana/elecciones-generales/2026-12-06/el-psoe-inicia-su-rearme-con-una-imagen-de-armonia-alrededor-de-armengol.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "comissió gestora",
-     "significat": "Grup que dirigeix un partit de manera temporal."
-    },
-    {
-     "paraula": "successió",
-     "significat": "Procés per escollir qui substituirà un líder."
-    }
-   ],
-   "pregunta": "Quan volen esperar molts territoris per escollir el nou líder?",
-   "resposta": "Després de les eleccions municipals i autonòmiques del maig.",
-   "quiz": [
-    {
-     "pregunta": "Què va aprovar el comitè federal del PSOE?",
-     "opcions": [
-      "Una comissió gestora",
-      "Un pressupost nou",
-      "Una llei electoral"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quants diputats té el PSOE al Congrés?",
-     "opcions": [
-      "98",
-      "117",
-      "150"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Per què es vol esperar per triar el nou líder?",
-     "opcions": [
-      "No es vol fer amb presses",
-      "No hi ha candidats",
-      "Falten diners"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261206-02",
-   "categoria": "politica",
-   "categoria_nom": "Política",
-   "ambit": "Espanya",
-   "titol": "La patronal i Vox discrepen sobre la mà d'obra estrangera",
-   "text": "Vox i la patronal CEOE han tingut el primer enfrontament després de les eleccions generals del 29 de novembre. Vox i el PP negocien ara el nou govern.\n\nEl president de la CEOE, Antonio Garamendi, va dir dimarts que a Espanya \"falta gent\". Ho va respondre quan li van preguntar si el país pot prescindir de treballadors estrangers.\n\nEl diputat de Vox Carlos H. Quero li va contestar a la xarxa X. Va escriure que, segons ell, la immigració ajuda que els salaris no pugin. Vox i Garamendi ja havien discrepat en anys anteriors.\n\nEl diari El País explica que això pot complicar les converses amb el PP.",
-   "paraules": 108,
+   "titol": "Feijóo prefereix un govern de coalició amb Vox",
+   "text": "Alberto Núñez Feijóo, líder del PP, vol formar un govern de coalició amb Vox. Ho va dir diumenge, Dia de la Constitució, al Congrés dels Diputats. Segons ell, una coalició ben pactada dona estabilitat al país.\n\nVox encara no ha respost si vol entrar al govern. El partit de Santiago Abascal diu que primer vol arribar a un acord sobre el programa. Vox ja forma part de quatre governs autonòmics: Andalusia, Aragó, Castella i Lleó i Extremadura. A les Illes Balears i a la Comunitat Valenciana dona suport al PP des de fora.\n\nLes eleccions generals van ser el 29 de novembre. Segons l'Ara, el PP espera pactar el programa abans de Nadal. La investidura de Feijóo seria després de Reis.",
+   "paraules": 121,
    "minuts": 1,
    "fonts": [
     {
      "nom": "El País",
-     "enllac": "https://elpais.com/espana/2026-12-06/el-enfrentamiento-de-vox-con-la-ceoe-dificulta-la-negociacion-del-nuevo-gobierno-con-el-pp.html"
+     "enllac": "https://elpais.com/espana/2026-12-07/feijoo-presiona-a-abascal-para-formar-una-coalicion-mientras-vox-guarda-sus-cartas.html"
     },
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/economia/20261206/11701797/garamendi-invita-negociacion-pp-vox.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "patronal",
-     "significat": "Organització que representa les empreses."
-    },
-    {
-     "paraula": "immigració",
-     "significat": "Arribada de persones d'altres països per viure-hi."
-    }
-   ],
-   "pregunta": "Què va dir Garamendi sobre la gent a Espanya?",
-   "resposta": "Que a Espanya falta gent.",
-   "quiz": [
-    {
-     "pregunta": "Quina organització presideix Antonio Garamendi?",
-     "opcions": [
-      "La CEOE",
-      "Comissions Obreres",
-      "L'UGT"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quin dia van ser les eleccions generals?",
-     "opcions": [
-      "15 de novembre",
-      "29 de novembre",
-      "6 de desembre"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Qui va respondre a Garamendi a la xarxa X?",
-     "opcions": [
-      "Un diputat de Vox",
-      "Un ministre",
-      "Un sindicalista"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261206-03",
-   "categoria": "economia",
-   "categoria_nom": "Economia",
-   "ambit": "Catalunya",
-   "titol": "Cues a l'aeroport del Prat per una vaga de seguretat",
-   "text": "Les persones que treballen al control de seguretat de l'aeroport del Prat fan vaga durant el pont de la Puríssima. A les terminals hi ha hagut cues llargues. Alguns viatgers han arribat quatre hores abans del vol.\n\nHi ha serveis mínims del 90%. Aena i les aerolínies demanen als passatgers que arribin amb més temps del normal. Aquests dies s'esperen un 20% més de vols que l'any passat.\n\nEl sindicat CSIF va convocar la protesta. Demana més personal i menys feina per a la plantilla. També hi haurà vaga dimarts, dia de tornada del pont. Pot allargar-se fins després de Nadal.",
-   "paraules": 101,
-   "minuts": 1,
-   "fonts": [
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/economia/aerolinies/continuen-llargues-cues-prat-segona-jornada-vaga-dels-treballadors-control-seguretat_25_5934242.html"
-    },
-    {
-     "nom": "Ara (guia per als viatgers)",
-     "enllac": "https://www.ara.cat/economia/aerolinies/vaga-prat-durara-protesta-pots-perds-vol-cues-control-seguretat_1_5934299.html"
+     "enllac": "https://www.ara.cat/politica/madrid-celebra-constitucio-despres-triomf-pp-vox_1_5934872.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "serveis mínims",
-     "significat": "Treballs que s'han de mantenir encara que hi hagi vaga."
+     "paraula": "coalició",
+     "significat": "Govern format per més d'un partit."
     },
     {
-     "paraula": "plantilla",
-     "significat": "Conjunt de treballadors d'una empresa."
+     "paraula": "investidura",
+     "significat": "Votació perquè un candidat esdevingui president del govern."
     }
    ],
-   "pregunta": "Què demana el sindicat CSIF?",
-   "resposta": "Més personal i menys sobrecàrrega de feina.",
+   "pregunta": "Quin govern vol formar Feijóo?",
+   "resposta": "Un govern de coalició amb Vox.",
    "quiz": [
     {
-     "pregunta": "On hi ha cues llargues per la vaga?",
+     "pregunta": "Què vol formar Feijóo?",
      "opcions": [
-      "A l'aeroport del Prat",
-      "A l'estació de Sants",
-      "Al port de Barcelona"
+      "Un govern de coalició amb Vox",
+      "Un govern només del PP",
+      "Un govern amb el PSOE"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quin percentatge té els serveis mínims?",
+     "pregunta": "Quan van ser les eleccions generals?",
      "opcions": [
-      "50%",
-      "75%",
-      "90%"
+      "El 6 de desembre",
+      "El 29 de novembre",
+      "El 17 de desembre"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Què diu Vox abans de decidir si entra al govern?",
+     "opcions": [
+      "Que vol un acord sobre el programa",
+      "Que vol noves eleccions",
+      "Que vol esperar fins a Reis"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261207-02",
+   "categoria": "politica",
+   "categoria_nom": "Política",
+   "ambit": "Catalunya",
+   "titol": "Illa viatja a Nova York per homenatjar Pau Casals",
+   "text": "El president de la Generalitat, Salvador Illa, fa un viatge de cinc dies als Estats Units. Visitarà Nova York i Boston. Hi va després d'assistir diumenge a Madrid als actes del Dia de la Constitució.\n\nAquest dilluns anirà a un concert a la seu de les Nacions Unides. És un homenatge a Pau Casals pels 150 anys del seu naixement. Casals era violoncel·lista i director d'orquestra. L'octubre del 1971 va fer allà un discurs de tres minuts, quan va rebre la medalla de la pau de l'ONU.\n\nIlla també es reunirà amb alts càrrecs de l'ONU. Fonts del Govern diuen que vol reforçar el compromís de Catalunya amb els organismes internacionals.",
+   "paraules": 111,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/politica/20261207/11702208/illa-abraza-espiritu-pau-casals-viaje-institucional-nueva-york-boston.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "violoncel·lista",
+     "significat": "Músic que toca el violoncel, un instrument de corda gran."
+    },
+    {
+     "paraula": "ONU",
+     "significat": "Organització on col·laboren països de tot el món."
+    }
+   ],
+   "pregunta": "Quin homenatge farà Illa a l'ONU?",
+   "resposta": "Un concert pels 150 anys del naixement de Pau Casals.",
+   "quiz": [
+    {
+     "pregunta": "Quantes dies dura el viatge d'Illa?",
+     "opcions": [
+      "Tres dies",
+      "Cinc dies",
+      "Deu dies"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "A qui es fa l'homenatge a l'ONU?",
+     "opcions": [
+      "A Pablo Picasso",
+      "A Salvador Dalí",
+      "A Pau Casals"
      ],
      "correcta": 2
     },
     {
-     "pregunta": "Per què s'espera molta gent a l'aeroport?",
+     "pregunta": "Quin discurs va fer Casals a l'ONU el 1971?",
      "opcions": [
-      "Hi ha més vols que l'any passat",
-      "Hi ha menys avions",
-      "L'aeroport és nou"
+      "Un d'una hora",
+      "Un de tres minuts",
+      "Un de deu minuts"
      ],
-     "correcta": 0
+     "correcta": 1
     }
    ]
   },
   {
-   "id": "20261206-04",
+   "id": "20261207-03",
+   "categoria": "economia",
+   "categoria_nom": "Economia",
+   "ambit": "Món",
+   "titol": "Mercedes evita tancar fàbriques si es treballa més",
+   "text": "Mercedes-Benz i els sindicats han signat un acord a Alemanya. L'empresa de cotxes no tancarà cap fàbrica al país. A canvi, els treballadors faran més hores.\n\nLa jornada passarà de 35 a 37,5 hores a la setmana, sense cobrar més. Els empleats també renuncien a alguns pagaments extra. Mercedes es compromet a invertir més de 7.000 milions d'euros en les seves plantes alemanyes. Té una desena de centres al país.\n\nL'empresa passa per una crisi, com altres fabricants alemanys. Els costos de producció són alts, la demanda està estancada i la competència xinesa és forta. Britta Seeger, directora de recursos humans, va dir que l'acord ajuda a assegurar llocs de feina.",
+   "paraules": 111,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/economia/20261206/11702288/mercedes-alargara-jornada-plantilla-evitar-cierres.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "sindicat",
+     "significat": "Organització que defensa els drets dels treballadors."
+    },
+    {
+     "paraula": "demanda",
+     "significat": "Quantitat de gent que vol comprar un producte."
+    }
+   ],
+   "pregunta": "Quantes hores setmanals faran els empleats?",
+   "resposta": "37,5 hores.",
+   "quiz": [
+    {
+     "pregunta": "Què evita l'acord?",
+     "opcions": [
+      "El tancament de fàbriques",
+      "Una vaga de transports",
+      "La venda de l'empresa"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quantes hores a la setmana es treballarà ara?",
+     "opcions": [
+      "35",
+      "40",
+      "37,5"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Què farà Mercedes a canvi?",
+     "opcions": [
+      "Pujar el sou un 10%",
+      "Invertir més de 7.000 milions",
+      "Obrir fàbriques a la Xina"
+     ],
+     "correcta": 1
+    }
+   ]
+  },
+  {
+   "id": "20261207-04",
+   "categoria": "economia",
+   "categoria_nom": "Economia",
+   "ambit": "Espanya",
+   "titol": "Un gasoducte envia més gas d'Algèria a Europa",
+   "text": "El gasoducte Medgaz podrà transportar fins a un 17% més de gas natural d'Algèria cap a Europa. És un tub submarí que uneix Beni Saf, a Algèria, amb Almeria. Fa 210 quilòmetres i arriba a 2.160 metres de fondària.\n\nEl motiu és l'hivern. Segons La Vanguardia, la guerra de l'Iran i els problemes a l'estret d'Ormuz compliquen el subministrament. A 30 de novembre, les reserves de gas d'Europa eren al 64,6%, uns deu punts menys que l'any passat. A Alemanya eren només del 51%.\n\nA Espanya les reserves són d'un 78% i no es preveu cap risc. Medgaz diu que ara més compradors podran accedir a aquest gas.",
+   "paraules": 108,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/economia/20261207/11702272/gasoducto-argelia-amplia-caudal-tenso-invierno-europeo.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "gasoducte",
+     "significat": "Gran canonada per on viatja el gas."
+    },
+    {
+     "paraula": "subministrament",
+     "significat": "Arribada de gas o energia a qui la necessita."
+    }
+   ],
+   "pregunta": "Quin gasoducte envia més gas?",
+   "resposta": "El Medgaz, entre Algèria i Almeria.",
+   "quiz": [
+    {
+     "pregunta": "Quant més gas pot transportar el Medgaz?",
+     "opcions": [
+      "Un 5%",
+      "Un 17%",
+      "Un 50%"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quins dos llocs uneix el gasoducte?",
+     "opcions": [
+      "Algèria i Almeria",
+      "Marroc i Cadis",
+      "Líbia i Barcelona"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Per què es fa aquest canvi?",
+     "opcions": [
+      "Perquè el gas és més barat",
+      "Per preparar-se per a un hivern difícil",
+      "Perquè s'ha tancat una altra canonada"
+     ],
+     "correcta": 1
+    }
+   ]
+  },
+  {
+   "id": "20261207-05",
    "categoria": "medi_ambient",
    "categoria_nom": "Medi ambient",
    "ambit": "Món",
-   "titol": "Dos satèl·lits europeus vigilaran el clima des de l'espai",
-   "text": "Aquest desembre dos satèl·lits meteorològics europeus volaran junts al voltant de la Terra. S'anomenen Metop-SG A1 i B1. Eumetsat i l'Agència Espacial Europea dirigeixen el projecte.\n\nEl primer va sortir a l'agost del 2025. El segon es llançarà el dia 17. Els instruments eren massa grans per a un sol satèl·lit i es van repartir en dos.\n\nVolen a uns 800 quilòmetres d'altura i passen d'un pol a l'altre. Així veuen tot el planeta cada dia. Les dades serveixen per fer millors previsions del temps. Cada satèl·lit pot funcionar uns vuit anys. Hi ha previstes dues parelles més de satèl·lits com aquests.",
-   "paraules": 102,
+   "titol": "Dos satèl·lits europeus vigilaran millor el temps",
+   "text": "Aquest mes de desembre, Europa tindrà dos satèl·lits meteorològics nous volant junts. Es diuen Metop-SG A1 i B1. El primer es va enviar a l'espai l'agost del 2025. El segon està previst que s'enlairi el dia 17.\n\nEls dos satèl·lits giren al voltant de la Terra d'un pol a l'altre, a uns 800 quilòmetres d'altura. Així poden veure tot el planeta cada dia. Porten instruments molt precisos per mesurar l'atmosfera.\n\nLes seves dades serviran per millorar les prediccions del temps, també les de catàstrofes. El programa costa 5.200 milions d'euros. El dirigeix Eumetsat, l'organisme europeu de satèl·lits meteorològics, amb l'Agència Espacial Europea. Cada satèl·lit funciona uns vuit anys.",
+   "paraules": 108,
    "minuts": 1,
    "fonts": [
     {
@@ -202,275 +251,503 @@
    ],
    "glossari": [
     {
-     "paraula": "òrbita polar",
-     "significat": "Camí que fa un satèl·lit passant per sobre dels dos pols."
+     "paraula": "meteorològic",
+     "significat": "Que té a veure amb el temps: pluja, vent, temperatura."
     },
     {
-     "paraula": "previsió",
-     "significat": "Anunci de com serà el temps els propers dies."
+     "paraula": "atmosfera",
+     "significat": "Capa d'aire que envolta la Terra."
     }
    ],
-   "pregunta": "A quina altura volen els satèl·lits?",
-   "resposta": "A uns 800 quilòmetres.",
+   "pregunta": "Quan s'enlairarà el segon satèl·lit?",
+   "resposta": "El dia 17 de desembre.",
    "quiz": [
     {
-     "pregunta": "Quin dia es llançarà el segon satèl·lit?",
+     "pregunta": "Quants satèl·lits formen la parella nova?",
      "opcions": [
-      "El 7",
-      "El 17",
-      "El 27"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Per què es van fer dos satèl·lits?",
-     "opcions": [
-      "Els instruments no cabien en un",
-      "Era més barat",
-      "Volien fer una prova"
+      "Dos",
+      "Tres",
+      "Quatre"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Per a què serveixen les dades?",
+     "pregunta": "A quina altura giren, més o menys?",
      "opcions": [
-      "Per fer previsions del temps",
-      "Per fer telefonades",
-      "Per vigilar el trànsit"
+      "800 quilòmetres",
+      "36.000 quilòmetres",
+      "80 quilòmetres"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Per a què serviran les seves dades?",
+     "opcions": [
+      "Per fer fotos de ciutats",
+      "Per millorar les prediccions del temps",
+      "Per enviar internet a casa"
+     ],
+     "correcta": 1
+    }
+   ]
+  },
+  {
+   "id": "20261207-06",
+   "categoria": "esports",
+   "categoria_nom": "Esports",
+   "ambit": "Espanya",
+   "titol": "El Betis guanya 5 a 6 a l'Atlètic",
+   "text": "El Betis va guanyar 5 a 6 a l'Atlètic de Madrid en un partit de Lliga amb onze gols. Feia més de 70 anys que no hi havia un marcador tan alt a la Lliga, segons l'Ara.\n\nL'Atlètic va començar guanyant 2 a 0, amb gols de Pubill i Giuliano Simeone. Isco va retallar distàncies abans del descans. A la segona part, el Betis es va posar 2 a 4 amb gols d'Abde, Cucho i Deossa.\n\nL'Atlètic va remuntar fins al 5 a 4 amb gols de Baena, David i Grimaldo. Però el Betis va empatar a cinc i Abde va marcar el sisè gol. Amb aquesta victòria, el Betis aspira a la tercera plaça. L'Atlètic queda a 11 punts del Barça.",
+   "paraules": 122,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/esports/futbol/partit-mes-boig-70-anys-lliga-l-atletic-madrid-cau-5-6-casa_1_5935467.html"
+    },
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/deportes/futbol/2026-12-06/el-betis-le-gana-al-atletico-una-oda-al-futbol-de-11-goles.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "remuntar",
+     "significat": "Passar de perdre a guanyar o a igualar un partit."
+    }
+   ],
+   "pregunta": "Com va acabar el partit?",
+   "resposta": "El Betis va guanyar 5 a 6.",
+   "quiz": [
+    {
+     "pregunta": "Quants gols hi va haver en total?",
+     "opcions": [
+      "Set",
+      "Onze",
+      "Quinze"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quin jugador va marcar el gol del 5 a 6?",
+     "opcions": [
+      "Isco",
+      "Grimaldo",
+      "Abde"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Què diu el text que fa el Betis amb aquesta victòria?",
+     "opcions": [
+      "Aspira a la tercera plaça",
+      "Passa a ser líder",
+      "Baixa de categoria"
      ],
      "correcta": 0
     }
    ]
   },
   {
-   "id": "20261206-05",
+   "id": "20261207-07",
    "categoria": "esports",
    "categoria_nom": "Esports",
    "ambit": "Catalunya",
-   "titol": "El Barça goleja el Celta per 4 a 1",
-   "text": "El Barça va guanyar dissabte el Celta per 4 a 1 al Camp Nou. Amb aquesta victòria continua al capdamunt de la Lliga. Té nou punts més que el Reial Madrid.\n\nL'entrenador, Hansi Flick, va fer molts canvis perquè hi havia jugadors lesionats. Lamine Yamal no va jugar. Al minut 5, l'àrbitre va anul·lar un penal contra el Barça després de revisar-lo al monitor. Gavi va marcar abans del descans. A la represa va marcar Gordon.\n\nRaphinha va sortir de la banqueta i va fer dos gols més. Ja en porta 21 en 15 partits. Dimarts, el Barça rebrà el Manchester City a la Champions.",
+   "titol": "El Barça ja porta vuit punts al Madrid",
+   "text": "El Barça té vuit punts d'avantatge sobre el Madrid després de 16 jornades de Lliga. El Madrid només va empatar diumenge a San Mamés, contra l'Athletic. Així ho expliquen La Vanguardia i l'Ara. Els dos equips porten 16 partits jugats.\n\nDes del clàssic, que el Madrid va guanyar al Camp Nou, el Barça ha guanyat els seus sis partits de Lliga. En aquests partits ha marcat 22 gols.\n\nEl Madrid, en canvi, també va perdre contra l'Alavés al Bernabéu. Segons Opta, citada per La Vanguardia, cap equip no ha guanyat mai la Lliga així. Cap havia estat a vuit punts o més del líder després de 16 jornades.",
+   "paraules": 108,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/deportes/fc-barcelona/20261206/11702304/asi-abierto-barcelona-crater-8-puntos-sobre-madrid-liga.html"
+    },
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/esports/futbol/madrid-torna-deixar-punts-barca-s-allunya_1_5935166.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "jornada",
+     "significat": "Cada ronda de partits d'un campionat."
+    }
+   ],
+   "pregunta": "Quants punts d'avantatge té el Barça?",
+   "resposta": "Vuit punts.",
+   "quiz": [
+    {
+     "pregunta": "Quants punts d'avantatge té el Barça?",
+     "opcions": [
+      "Tres",
+      "Vuit",
+      "Onze"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Contra quin equip va empatar el Madrid?",
+     "opcions": [
+      "L'Athletic",
+      "L'Alavés",
+      "El Celta"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quants partits seguits ha guanyat el Barça?",
+     "opcions": [
+      "Quatre",
+      "Sis",
+      "Deu"
+     ],
+     "correcta": 1
+    }
+   ]
+  },
+  {
+   "id": "20261207-08",
+   "categoria": "successos",
+   "categoria_nom": "Successos",
+   "ambit": "Espanya",
+   "titol": "Detenen Sito Miñanco en una operació contra la droga",
+   "text": "La policia ha detingut José Ramón Prado Bugallo, conegut com a Sito Miñanco, en un gran operatiu a Galícia. Té 72 anys i és un dels narcotraficants més coneguts d'Europa. Els agents han confiscat cinc tones de cocaïna.\n\nL'operatiu l'han coordinat la Policia Nacional i el Servei de Vigilància Duanera. També hi ha una dotzena de persones detingudes. Segons l'Ara, els agents van escorcollar casa seva a Cambados, a Pontevedra, i altres domicilis.\n\nEl País explica que esperava una llanxa carregada de droga en una drassana d'A Guarda. Al setembre, l'Audiència Nacional ja el va condemnar a 17 anys de presó per narcotràfic, segons l'Ara.",
    "paraules": 105,
    "minuts": 1,
    "fonts": [
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/esports/barca/guia-partit-barca-celta-lliga-horari-veure-l-alineacions_1_5933264.html"
+     "enllac": "https://www.ara.cat/societat/successos/detingut-narcotraficant-sito-minanco-introduir-tones-cocaina-galicia_1_5935162.html"
     },
     {
      "nom": "El País",
-     "enllac": "https://elpais.com/deportes/futbol/2026-12-05/los-meritorios-del-barca-se-reivindican-goleando-al-celta.html"
+     "enllac": "https://elpais.com/espana/2026-12-07/sito-minanco-lo-dejo-cuando-quiera.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "represa",
-     "significat": "Segona part d'un partit."
+     "paraula": "narcotraficant",
+     "significat": "Persona que comercia amb drogues il·legals."
     },
     {
-     "paraula": "lesionat",
-     "significat": "Jugador que s'ha fet mal i no pot jugar."
+     "paraula": "escorcoll",
+     "significat": "Registre que fa la policia en una casa."
     }
    ],
-   "pregunta": "Quants gols porta Raphinha aquesta temporada?",
-   "resposta": "21 gols en 15 partits.",
+   "pregunta": "Quanta cocaïna han confiscat?",
+   "resposta": "Cinc tones.",
    "quiz": [
     {
-     "pregunta": "Quin va ser el resultat del partit?",
+     "pregunta": "Quant de cocaïna han confiscat?",
      "opcions": [
-      "2 a 0",
-      "4 a 1",
-      "3 a 3"
+      "Cinc tones",
+      "Cinc quilos",
+      "Cinquanta tones"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "A quina zona d'Espanya va ser l'operatiu?",
+     "opcions": [
+      "Andalusia",
+      "Galícia",
+      "Catalunya"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Qui rebrà el Barça dimarts?",
+     "pregunta": "Quin organisme va condemnar-lo al setembre?",
      "opcions": [
-      "El Manchester City",
-      "El Celta",
-      "L'Atlètic"
+      "Les Corts",
+      "El Parlament",
+      "L'Audiència Nacional"
      ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Per què Flick va fer tants canvis?",
-     "opcions": [
-      "Hi havia jugadors lesionats",
-      "Volia castigar l'equip",
-      "Plovia molt"
-     ],
-     "correcta": 0
+     "correcta": 2
     }
    ]
   },
   {
-   "id": "20261206-06",
+   "id": "20261207-09",
    "categoria": "successos",
    "categoria_nom": "Successos",
-   "ambit": "Espanya",
-   "titol": "Salvament Marítim rescata 523 persones a Canàries",
-   "text": "Salvament Marítim va rescatar dissabte 523 persones a les Illes Canàries. Viatjaven en nou embarcacions. Sis eren cayucos que van arribar a El Hierro. Les altres eren neumàtiques que van arribar a Lanzarote i a Gran Canària.\n\nA El Hierro hi havia onze menors. Venien del Senegal i de Gàmbia. Els viatges havien durat entre cinc i vuit dies.\n\nUna de les embarcacions havia sortit de Gàmbia amb persones de l'Afganistan i del Pakistan. Això és poc habitual des d'aquest punt de sortida. Els equips de rescat continuen buscant set homes que es van llançar a l'aigua per nedar fins a Gran Canària.",
-   "paraules": 103,
+   "ambit": "Catalunya",
+   "titol": "Descobreixen una xarxa que movia droga pel port de Barcelona",
+   "text": "La policia ha descobert una xarxa que movia droga pel port de Barcelona. La dirigia un jove de 23 anys, que feia més d'un any que era a la presó d'Estremera, en presó preventiva.\n\nSegons l'Ara, el jove es va colar a la intranet del port, un sistema informàtic intern. Allà canviava el nom dels conductors que havien de recollir els contenidors amb cocaïna.\n\nLa investigació va començar amb un cas de reclusos intoxicats a la presó d'Estremera. A principis de setmana, un altre gran dispositiu antidroga al port ja havia acabat amb una quarantena de detinguts, molts d'ells estibadors. La investigació apunta que el jove havia convertit la seva cel·la en una base d'activitats il·legals.",
+   "paraules": 116,
    "minuts": 1,
    "fonts": [
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/emergencia-social/salvament-maritim-rescata-523-migrants-canaries-busca-set-desapareguts_25_5934825.html"
+     "enllac": "https://www.ara.cat/societat/successos/alcasec-hacker-colar-intranet-port-barcelona-moure-droga-des-preso-d-estremera_1_5935043.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "cayuco",
-     "significat": "Barca de fusta llarga i estreta que fan servir els migrants."
+     "paraula": "intranet",
+     "significat": "Xarxa informàtica interna d'una empresa o institució."
     },
     {
-     "paraula": "menor",
-     "significat": "Persona que encara no ha fet 18 anys."
+     "paraula": "estibador",
+     "significat": "Treballador que carrega i descarrega vaixells al port."
     }
    ],
-   "pregunta": "Quantes persones va rescatar Salvament Marítim?",
-   "resposta": "523 persones.",
+   "pregunta": "Què canviava el jove a la intranet?",
+   "resposta": "El nom dels conductors que recollien els contenidors.",
    "quiz": [
     {
-     "pregunta": "Quantes embarcacions es van rescatar?",
+     "pregunta": "Quina edat té el jove?",
      "opcions": [
-      "Tres",
-      "Nou",
-      "Vint"
+      "19 anys",
+      "23 anys",
+      "40 anys"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quants menors hi havia a El Hierro?",
+     "pregunta": "On era el jove mentre dirigia la xarxa?",
      "opcions": [
-      "Onze",
-      "Cinc",
-      "Trenta"
+      "Al port",
+      "A casa seva",
+      "A la presó d'Estremera"
      ],
-     "correcta": 0
+     "correcta": 2
     },
     {
-     "pregunta": "Què continuen fent els equips de rescat?",
+     "pregunta": "Què canviava a la intranet del port?",
      "opcions": [
-      "Buscar set homes",
-      "Netejar la platja",
-      "Reparar cayucos"
+      "El nom dels conductors",
+      "L'horari dels vaixells",
+      "El preu dels contenidors"
      ],
      "correcta": 0
     }
    ]
   },
   {
-   "id": "20261206-07",
+   "id": "20261207-10",
    "categoria": "ciencia",
    "categoria_nom": "Ciència i tecnologia",
    "ambit": "Món",
-   "titol": "La sonda xinesa Tianwen-2 recull mostres d'un asteroide",
-   "text": "La sonda xinesa Tianwen-2 ha arribat a l'asteroide Kamo'oalewa, a uns 20 milions de quilòmetres de la Terra. El braç robòtic de la nau ha agafat material de la superfície i ha tornat a enlairar-se.\n\nKamo'oalewa és un quasisatèl·lit. Gira al voltant del Sol, però des de la Terra sembla una petita lluna que ens acompanya. Mesura uns 20 metres i dona una volta sobre si mateix cada 28 minuts.\n\nÉs el cos més petit del qual s'han agafat mostres. La càpsula hauria d'aterrar a la Terra a finals del 2027. La Xina seria el tercer país que porta mostres d'un asteroide, després del Japó i dels Estats Units.",
-   "paraules": 109,
+   "titol": "Investiguen com protegir el cervell després d'un ictus",
+   "text": "Un equip de la Universitat de Porto, a Portugal, investiga com protegir el cervell després d'un ictus. La investigadora Ana Paula Pêgo lidera el projecte, que es diu MIND.\n\nLes neurones es comuniquen amb una substància anomenada glutamat. Si n'hi ha massa, les neurones poden morir. Unes cèl·lules, els astròcits, retiren l'excés de glutamat. L'equip vol ajudar-los amb ARN missatger, una molècula que dona instruccions a les cèl·lules per fabricar proteïnes.\n\nL'ARN viatjaria dins de petites partícules biodegradables, injectades a la sang. El projecte va començar el gener del 2026 i és en una fase inicial. Ara comproven que les partícules no facin mal a les cèl·lules.",
+   "paraules": 107,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "El País",
-     "enllac": "https://elpais.com/ciencia/2026-12-05/china-consigue-muestras-de-un-asteroide-a-20-millones-de-kilometros-de-la-tierra.html"
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/ciencia/20261207/11701093/arn-mensajero-reducir-dano-cerebral-ictus.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "asteroide",
-     "significat": "Roca petita que viatja per l'espai."
+     "paraula": "neurona",
+     "significat": "Cèl·lula del cervell que envia missatges."
     },
     {
-     "paraula": "mostra",
-     "significat": "Troç petit d'una cosa que s'estudia."
+     "paraula": "biodegradable",
+     "significat": "Que es descompon sol sense contaminar."
     }
    ],
-   "pregunta": "Quan hauria d'arribar la càpsula a la Terra?",
-   "resposta": "A finals del 2027.",
+   "pregunta": "Quines cèl·lules vol ajudar l'equip?",
+   "resposta": "Els astròcits.",
    "quiz": [
     {
-     "pregunta": "Com es diu l'asteroide?",
+     "pregunta": "Com es diu el projecte?",
      "opcions": [
-      "Kamo'oalewa",
-      "Bennu",
-      "Itokawa"
+      "MIND",
+      "ICTUS",
+      "PORTO"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quant mesura aproximadament?",
+     "pregunta": "Quines cèl·lules retiren l'excés de glutamat?",
      "opcions": [
-      "20 metres",
-      "900 metres",
-      "20 quilòmetres"
+      "Els astròcits",
+      "Els glòbuls vermells",
+      "Els músculs"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quins països han portat mostres d'asteroides abans?",
+     "pregunta": "En quina fase és el projecte?",
      "opcions": [
-      "El Japó i els Estats Units",
-      "Rússia i França",
-      "Canadà i Índia"
+      "En una fase inicial",
+      "Ja es fa servir en hospitals",
+      "Ha acabat"
      ],
      "correcta": 0
     }
    ]
   },
   {
-   "id": "20261206-08",
-   "categoria": "cultura",
-   "categoria_nom": "Cultura",
-   "ambit": "Catalunya",
-   "titol": "Recuperen a Castellbisbal les restes de dotze soldats republicans",
-   "text": "Uns arqueòlegs han recuperat al cementiri de Castellbisbal les restes de dotze soldats republicans. Van morir el 1939, durant la Guerra Civil. Les excavacions van durar del 14 de setembre al 20 de novembre.\n\nLa Direcció General de Memòria Democràtica i l'Ajuntament van dirigir la feina. Segons els testimonis, els soldats van morir en combats els dies 24 i 25 de gener de 1939.\n\nL'impuls va venir d'alumnes de l'Institut Escola Les Vinyes. El 2024 van conèixer l'existència de les fosses al projecte \"La memòria oblidada\" i en van demanar l'obertura. Entre les troballes hi ha botes, botons i llapis. Falta localitzar una altra fossa amb tres soldats.",
+   "id": "20261207-11",
+   "categoria": "ciencia",
+   "categoria_nom": "Ciència i tecnologia",
+   "ambit": "Món",
+   "titol": "Usar molt la IA pot fer perdre habilitats",
+   "text": "Alguns experts alerten que usar molt la intel·ligència artificial (IA) pot fer-nos perdre habilitats. Ho explica El País, amb diversos estudis i especialistes.\n\nUn estudi va seguir 19 metges polonesos, tots amb més de 2.000 proves mèdiques fetes. Van treballar tres mesos amb una IA que els marcava lesions al moment. Quan van tornar a treballar sense ella, en detectaven un 20% menys que abans. L'estudi es va publicar a la revista The Lancet Gastroenterology & Hepatology. Els autors admeten que té limitacions.\n\nEls especialistes distingeixen dos riscos: perdre habilitats que ja tenim i no arribar a aprendre-les mai. L'experta Sara Degli-Esposti recorda que moltes coses s'aprenen fent-les.",
    "paraules": 108,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/cultura/memoria-historica/recuperen-castellbisbal-restes-dotze-soldats-republicans-guerra-civil_1_5934384.html"
+     "nom": "El País",
+     "enllac": "https://elpais.com/ciencia/2026-12-06/el-precio-oculto-de-delegar-en-la-maquina-esta-la-ia-arruinando-lo-que-sabemos-hacer.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "arqueòleg",
-     "significat": "Persona que estudia el passat a partir de restes antigues."
+     "paraula": "habilitat",
+     "significat": "Capacitat de fer bé una cosa."
     },
     {
-     "paraula": "fossa",
-     "significat": "Forat a terra on s'enterren cossos."
+     "paraula": "lesió",
+     "significat": "Dany en una part del cos."
     }
    ],
-   "pregunta": "Qui va demanar obrir les fosses?",
-   "resposta": "Alumnes de l'Institut Escola Les Vinyes.",
+   "pregunta": "Quant va baixar la detecció dels metges?",
+   "resposta": "Un 20%.",
    "quiz": [
     {
-     "pregunta": "Quantes restes de soldats s'han recuperat?",
+     "pregunta": "Quants metges va seguir l'estudi?",
      "opcions": [
-      "Tres",
-      "Dotze",
-      "Vint"
+      "9",
+      "19",
+      "90"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quin alumnat va impulsar la feina?",
+     "pregunta": "Quant temps van treballar amb la IA?",
      "opcions": [
-      "Els de l'Institut Escola Les Vinyes",
-      "Els d'una universitat",
-      "Els d'una escola de Girona"
+      "Tres mesos",
+      "Tres dies",
+      "Tres anys"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quins objectes han aparegut?",
+     "pregunta": "Què passa si deixem de practicar una cosa?",
      "opcions": [
-      "Botes, botons i llapis",
-      "Ordinadors i mòbils",
-      "Joies d'or"
+      "La fem millor",
+      "Pot ser que la desaprenguem",
+      "No canvia res"
+     ],
+     "correcta": 1
+    }
+   ]
+  },
+  {
+   "id": "20261207-12",
+   "categoria": "cultura",
+   "categoria_nom": "Cultura",
+   "ambit": "Catalunya",
+   "titol": "Rosalía rep un premi de Variety pel disc Lux",
+   "text": "Rosalía ha guanyat el premi Masterpiece of the Decade, que vol dir «obra mestra de la dècada», de la revista Variety. El premi és pel seu disc Lux. Se li va lliurar a la gala Hitmakers, a Los Angeles.\n\nL'actriu Dakota Johnson li va entregar el guardó. Aquesta categoria dels premis s'ha creat aquest any. Johnson va dir que el seu art és un regal per a tothom i que ningú ho mereix més.\n\nRosalía va dir que mai s'acostumarà a rebre premis com aquest. També va agrair a Los Angeles el suport. Va explicar que sempre l'ha ajudada i que la ciutat li ha obert portes i oportunitats.",
+   "paraules": 109,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/cultura/musica/rosalia-rep-premi-masterpiece-of-the-decade-variety_25_5934964.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "guardó",
+     "significat": "Premi que es dona a algú."
+    },
+    {
+     "paraula": "gala",
+     "significat": "Festa o cerimònia important."
+    }
+   ],
+   "pregunta": "Per quin disc ha rebut el premi Rosalía?",
+   "resposta": "Per Lux.",
+   "quiz": [
+    {
+     "pregunta": "Quin premi ha guanyat Rosalía?",
+     "opcions": [
+      "Masterpiece of the Decade",
+      "Un Grammy",
+      "Un Oscar"
      ],
      "correcta": 0
+    },
+    {
+     "pregunta": "Qui li va entregar el premi?",
+     "opcions": [
+      "Dakota Johnson",
+      "Bad Bunny",
+      "Taylor Swift"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "On es va fer la gala?",
+     "opcions": [
+      "A Londres",
+      "A Madrid",
+      "A Los Angeles"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261207-13",
+   "categoria": "cultura",
+   "categoria_nom": "Cultura",
+   "ambit": "Catalunya",
+   "titol": "Un centenar de caganers es reuneixen a Ripoll",
+   "text": "Ripoll va acollir diumenge la primera trobada de caganers humans de Catalunya. Un centenar de persones van anar vestides de caganer. Segons l'organització, hi havia un miler de curiosos més a la plaça del Monestir.\n\nEl caganer és la figureta típica dels pessebres catalans. L'acte era festiu i reivindicatiu. Va néixer perquè Instagram va censurar el cartell de la fira de Nadal de Ripoll, on sortia un caganer dibuixat amb el cul a l'aire.\n\nL'acte el va animar l'humorista Uri Herrera. Hi van participar veïns de Ripoll i persones d'altres llocs de Catalunya. Així van defensar aquesta figura tradicional de les festes de Nadal a Catalunya.",
+   "paraules": 106,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/societat/centenar-caganers-protesten-ripoll_1_5935374.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "reivindicatiu",
+     "significat": "Que serveix per defensar una cosa i demanar-ne respecte."
+    },
+    {
+     "paraula": "pessebre",
+     "significat": "Escena de Nadal amb figuretes del naixement de Jesús."
+    }
+   ],
+   "pregunta": "Per què va néixer la trobada?",
+   "resposta": "Perquè Instagram va censurar el cartell de la fira amb un caganer.",
+   "quiz": [
+    {
+     "pregunta": "On va ser la trobada?",
+     "opcions": [
+      "A Ripoll",
+      "A Girona",
+      "A Vic"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quantes persones anaven vestides de caganer?",
+     "opcions": [
+      "Un centenar",
+      "Un miler",
+      "Deu"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Qui va censurar el cartell de la fira?",
+     "opcions": [
+      "L'Ajuntament",
+      "Instagram",
+      "Una escola"
+     ],
+     "correcta": 1
     }
    ]
   }
