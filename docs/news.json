@@ -1,753 +1,838 @@
 {
- "data": "2026-12-07",
- "actualitzat": "2026-12-07T09:00:00+01:00",
+ "data": "2026-12-08",
+ "actualitzat": "2026-12-08T07:00:00+01:00",
  "histories": [
   {
-   "id": "20261207-01",
-   "categoria": "politica",
-   "categoria_nom": "Política",
-   "ambit": "Espanya",
-   "titol": "Feijóo prefereix un govern de coalició amb Vox",
-   "text": "Alberto Núñez Feijóo, líder del PP, vol formar un govern de coalició amb Vox. Ho va dir diumenge, Dia de la Constitució, al Congrés dels Diputats. Segons ell, una coalició ben pactada dona estabilitat al país.\n\nVox encara no ha respost si vol entrar al govern. El partit de Santiago Abascal diu que primer vol arribar a un acord sobre el programa. Vox ja forma part de quatre governs autonòmics: Andalusia, Aragó, Castella i Lleó i Extremadura. A les Illes Balears i a la Comunitat Valenciana dona suport al PP des de fora.\n\nLes eleccions generals van ser el 29 de novembre. Segons l'Ara, el PP espera pactar el programa abans de Nadal. La investidura de Feijóo seria després de Reis.",
-   "paraules": 121,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/espana/2026-12-07/feijoo-presiona-a-abascal-para-formar-una-coalicion-mientras-vox-guarda-sus-cartas.html"
-    },
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/politica/madrid-celebra-constitucio-despres-triomf-pp-vox_1_5934872.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "coalició",
-     "significat": "Govern format per més d'un partit."
-    },
-    {
-     "paraula": "investidura",
-     "significat": "Votació perquè un candidat esdevingui president del govern."
-    }
-   ],
-   "pregunta": "Quin govern vol formar Feijóo?",
-   "resposta": "Un govern de coalició amb Vox.",
-   "quiz": [
-    {
-     "pregunta": "Què vol formar Feijóo?",
-     "opcions": [
-      "Un govern de coalició amb Vox",
-      "Un govern només del PP",
-      "Un govern amb el PSOE"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quan van ser les eleccions generals?",
-     "opcions": [
-      "El 6 de desembre",
-      "El 29 de novembre",
-      "El 17 de desembre"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Què diu Vox abans de decidir si entra al govern?",
-     "opcions": [
-      "Que vol un acord sobre el programa",
-      "Que vol noves eleccions",
-      "Que vol esperar fins a Reis"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261207-02",
+   "id": "20261208-01",
    "categoria": "politica",
    "categoria_nom": "Política",
    "ambit": "Catalunya",
-   "titol": "Illa viatja a Nova York per homenatjar Pau Casals",
-   "text": "El president de la Generalitat, Salvador Illa, fa un viatge de cinc dies als Estats Units. Visitarà Nova York i Boston. Hi va després d'assistir diumenge a Madrid als actes del Dia de la Constitució.\n\nAquest dilluns anirà a un concert a la seu de les Nacions Unides. És un homenatge a Pau Casals pels 150 anys del seu naixement. Casals era violoncel·lista i director d'orquestra. L'octubre del 1971 va fer allà un discurs de tres minuts, quan va rebre la medalla de la pau de l'ONU.\n\nIlla també es reunirà amb alts càrrecs de l'ONU. Fonts del Govern diuen que vol reforçar el compromís de Catalunya amb els organismes internacionals.",
-   "paraules": 111,
+   "titol": "Illa viatja a Nova York i Boston",
+   "text": "El president de la Generalitat, Salvador Illa, ha començat aquest dilluns un viatge als Estats Units. Visitarà Nova York i Boston durant tota la setmana. És el segon viatge als Estats Units d'aquest mandat. Al maig va anar a Califòrnia.\n\nA l'ONU participarà en un homenatge al músic Pau Casals. També hi haurà un acte amb els cuiners Ferran Adrià i José Andrés. A més, farà una conferència a la Universitat Harvard.\n\nL'objectiu del viatge és reforçar les relacions polítiques, econòmiques i culturals de Catalunya amb la costa est dels Estats Units.\n\nEl viatge arriba un mes després de les eleccions de mig mandat als Estats Units i després de les eleccions espanyoles del 29 de novembre.",
+   "paraules": 117,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/politica/20261207/11702208/illa-abraza-espiritu-pau-casals-viaje-institucional-nueva-york-boston.html"
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/politica/homenatge-pau-casals-actes-ferran-adria-harvard-salvador-illa-inicia-nou-viatge-als-eua_1_5935533.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "violoncel·lista",
-     "significat": "Músic que toca el violoncel, un instrument de corda gran."
+     "paraula": "Generalitat",
+     "significat": "El govern de Catalunya."
     },
     {
      "paraula": "ONU",
-     "significat": "Organització on col·laboren països de tot el món."
+     "significat": "Organització que reuneix països de tot el món per parlar de pau i cooperació."
     }
    ],
-   "pregunta": "Quin homenatge farà Illa a l'ONU?",
-   "resposta": "Un concert pels 150 anys del naixement de Pau Casals.",
+   "pregunta": "Quines ciutats visitarà Illa?",
+   "resposta": "Nova York i Boston.",
    "quiz": [
     {
-     "pregunta": "Quantes dies dura el viatge d'Illa?",
+     "pregunta": "Què ha començat a fer Salvador Illa aquest dilluns?",
      "opcions": [
-      "Tres dies",
-      "Cinc dies",
-      "Deu dies"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "A qui es fa l'homenatge a l'ONU?",
-     "opcions": [
-      "A Pablo Picasso",
-      "A Salvador Dalí",
-      "A Pau Casals"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Quin discurs va fer Casals a l'ONU el 1971?",
-     "opcions": [
-      "Un d'una hora",
-      "Un de tres minuts",
-      "Un de deu minuts"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261207-03",
-   "categoria": "economia",
-   "categoria_nom": "Economia",
-   "ambit": "Món",
-   "titol": "Mercedes evita tancar fàbriques si es treballa més",
-   "text": "Mercedes-Benz i els sindicats han signat un acord a Alemanya. L'empresa de cotxes no tancarà cap fàbrica al país. A canvi, els treballadors faran més hores.\n\nLa jornada passarà de 35 a 37,5 hores a la setmana, sense cobrar més. Els empleats també renuncien a alguns pagaments extra. Mercedes es compromet a invertir més de 7.000 milions d'euros en les seves plantes alemanyes. Té una desena de centres al país.\n\nL'empresa passa per una crisi, com altres fabricants alemanys. Els costos de producció són alts, la demanda està estancada i la competència xinesa és forta. Britta Seeger, directora de recursos humans, va dir que l'acord ajuda a assegurar llocs de feina.",
-   "paraules": 111,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/economia/20261206/11702288/mercedes-alargara-jornada-plantilla-evitar-cierres.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "sindicat",
-     "significat": "Organització que defensa els drets dels treballadors."
-    },
-    {
-     "paraula": "demanda",
-     "significat": "Quantitat de gent que vol comprar un producte."
-    }
-   ],
-   "pregunta": "Quantes hores setmanals faran els empleats?",
-   "resposta": "37,5 hores.",
-   "quiz": [
-    {
-     "pregunta": "Què evita l'acord?",
-     "opcions": [
-      "El tancament de fàbriques",
-      "Una vaga de transports",
-      "La venda de l'empresa"
+      "Un viatge als Estats Units",
+      "Una conferència a Barcelona",
+      "Unes vacances a Califòrnia"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quantes hores a la setmana es treballarà ara?",
+     "pregunta": "A quina universitat farà una conferència?",
      "opcions": [
-      "35",
-      "40",
-      "37,5"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Què farà Mercedes a canvi?",
-     "opcions": [
-      "Pujar el sou un 10%",
-      "Invertir més de 7.000 milions",
-      "Obrir fàbriques a la Xina"
+      "Yale",
+      "Harvard",
+      "Stanford"
      ],
      "correcta": 1
+    },
+    {
+     "pregunta": "Per què fa aquest viatge?",
+     "opcions": [
+      "Per visitar una fàbrica",
+      "Per veure un partit",
+      "Per reforçar relacions amb la costa est"
+     ],
+     "correcta": 2
     }
    ]
   },
   {
-   "id": "20261207-04",
-   "categoria": "economia",
-   "categoria_nom": "Economia",
+   "id": "20261208-02",
+   "categoria": "politica",
+   "categoria_nom": "Política",
    "ambit": "Espanya",
-   "titol": "Un gasoducte envia més gas d'Algèria a Europa",
-   "text": "El gasoducte Medgaz podrà transportar fins a un 17% més de gas natural d'Algèria cap a Europa. És un tub submarí que uneix Beni Saf, a Algèria, amb Almeria. Fa 210 quilòmetres i arriba a 2.160 metres de fondària.\n\nEl motiu és l'hivern. Segons La Vanguardia, la guerra de l'Iran i els problemes a l'estret d'Ormuz compliquen el subministrament. A 30 de novembre, les reserves de gas d'Europa eren al 64,6%, uns deu punts menys que l'any passat. A Alemanya eren només del 51%.\n\nA Espanya les reserves són d'un 78% i no es preveu cap risc. Medgaz diu que ara més compradors podran accedir a aquest gas.",
-   "paraules": 108,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/economia/20261207/11702272/gasoducto-argelia-amplia-caudal-tenso-invierno-europeo.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "gasoducte",
-     "significat": "Gran canonada per on viatja el gas."
-    },
-    {
-     "paraula": "subministrament",
-     "significat": "Arribada de gas o energia a qui la necessita."
-    }
-   ],
-   "pregunta": "Quin gasoducte envia més gas?",
-   "resposta": "El Medgaz, entre Algèria i Almeria.",
-   "quiz": [
-    {
-     "pregunta": "Quant més gas pot transportar el Medgaz?",
-     "opcions": [
-      "Un 5%",
-      "Un 17%",
-      "Un 50%"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quins dos llocs uneix el gasoducte?",
-     "opcions": [
-      "Algèria i Almeria",
-      "Marroc i Cadis",
-      "Líbia i Barcelona"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Per què es fa aquest canvi?",
-     "opcions": [
-      "Perquè el gas és més barat",
-      "Per preparar-se per a un hivern difícil",
-      "Perquè s'ha tancat una altra canonada"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261207-05",
-   "categoria": "medi_ambient",
-   "categoria_nom": "Medi ambient",
-   "ambit": "Món",
-   "titol": "Dos satèl·lits europeus vigilaran millor el temps",
-   "text": "Aquest mes de desembre, Europa tindrà dos satèl·lits meteorològics nous volant junts. Es diuen Metop-SG A1 i B1. El primer es va enviar a l'espai l'agost del 2025. El segon està previst que s'enlairi el dia 17.\n\nEls dos satèl·lits giren al voltant de la Terra d'un pol a l'altre, a uns 800 quilòmetres d'altura. Així poden veure tot el planeta cada dia. Porten instruments molt precisos per mesurar l'atmosfera.\n\nLes seves dades serviran per millorar les prediccions del temps, també les de catàstrofes. El programa costa 5.200 milions d'euros. El dirigeix Eumetsat, l'organisme europeu de satèl·lits meteorològics, amb l'Agència Espacial Europea. Cada satèl·lit funciona uns vuit anys.",
-   "paraules": 108,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/clima-y-medio-ambiente/2026-12-06/una-nueva-revolucion-en-los-satelites-europeos-frente-al-clima-extremo.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "meteorològic",
-     "significat": "Que té a veure amb el temps: pluja, vent, temperatura."
-    },
-    {
-     "paraula": "atmosfera",
-     "significat": "Capa d'aire que envolta la Terra."
-    }
-   ],
-   "pregunta": "Quan s'enlairarà el segon satèl·lit?",
-   "resposta": "El dia 17 de desembre.",
-   "quiz": [
-    {
-     "pregunta": "Quants satèl·lits formen la parella nova?",
-     "opcions": [
-      "Dos",
-      "Tres",
-      "Quatre"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "A quina altura giren, més o menys?",
-     "opcions": [
-      "800 quilòmetres",
-      "36.000 quilòmetres",
-      "80 quilòmetres"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Per a què serviran les seves dades?",
-     "opcions": [
-      "Per fer fotos de ciutats",
-      "Per millorar les prediccions del temps",
-      "Per enviar internet a casa"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261207-06",
-   "categoria": "esports",
-   "categoria_nom": "Esports",
-   "ambit": "Espanya",
-   "titol": "El Betis guanya 5 a 6 a l'Atlètic",
-   "text": "El Betis va guanyar 5 a 6 a l'Atlètic de Madrid en un partit de Lliga amb onze gols. Feia més de 70 anys que no hi havia un marcador tan alt a la Lliga, segons l'Ara.\n\nL'Atlètic va començar guanyant 2 a 0, amb gols de Pubill i Giuliano Simeone. Isco va retallar distàncies abans del descans. A la segona part, el Betis es va posar 2 a 4 amb gols d'Abde, Cucho i Deossa.\n\nL'Atlètic va remuntar fins al 5 a 4 amb gols de Baena, David i Grimaldo. Però el Betis va empatar a cinc i Abde va marcar el sisè gol. Amb aquesta victòria, el Betis aspira a la tercera plaça. L'Atlètic queda a 11 punts del Barça.",
-   "paraules": 122,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/esports/futbol/partit-mes-boig-70-anys-lliga-l-atletic-madrid-cau-5-6-casa_1_5935467.html"
-    },
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/deportes/futbol/2026-12-06/el-betis-le-gana-al-atletico-una-oda-al-futbol-de-11-goles.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "remuntar",
-     "significat": "Passar de perdre a guanyar o a igualar un partit."
-    }
-   ],
-   "pregunta": "Com va acabar el partit?",
-   "resposta": "El Betis va guanyar 5 a 6.",
-   "quiz": [
-    {
-     "pregunta": "Quants gols hi va haver en total?",
-     "opcions": [
-      "Set",
-      "Onze",
-      "Quinze"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quin jugador va marcar el gol del 5 a 6?",
-     "opcions": [
-      "Isco",
-      "Grimaldo",
-      "Abde"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Què diu el text que fa el Betis amb aquesta victòria?",
-     "opcions": [
-      "Aspira a la tercera plaça",
-      "Passa a ser líder",
-      "Baixa de categoria"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261207-07",
-   "categoria": "esports",
-   "categoria_nom": "Esports",
-   "ambit": "Catalunya",
-   "titol": "El Barça ja porta vuit punts al Madrid",
-   "text": "El Barça té vuit punts d'avantatge sobre el Madrid després de 16 jornades de Lliga. El Madrid només va empatar diumenge a San Mamés, contra l'Athletic. Així ho expliquen La Vanguardia i l'Ara. Els dos equips porten 16 partits jugats.\n\nDes del clàssic, que el Madrid va guanyar al Camp Nou, el Barça ha guanyat els seus sis partits de Lliga. En aquests partits ha marcat 22 gols.\n\nEl Madrid, en canvi, també va perdre contra l'Alavés al Bernabéu. Segons Opta, citada per La Vanguardia, cap equip no ha guanyat mai la Lliga així. Cap havia estat a vuit punts o més del líder després de 16 jornades.",
-   "paraules": 108,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/deportes/fc-barcelona/20261206/11702304/asi-abierto-barcelona-crater-8-puntos-sobre-madrid-liga.html"
-    },
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/esports/futbol/madrid-torna-deixar-punts-barca-s-allunya_1_5935166.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "jornada",
-     "significat": "Cada ronda de partits d'un campionat."
-    }
-   ],
-   "pregunta": "Quants punts d'avantatge té el Barça?",
-   "resposta": "Vuit punts.",
-   "quiz": [
-    {
-     "pregunta": "Quants punts d'avantatge té el Barça?",
-     "opcions": [
-      "Tres",
-      "Vuit",
-      "Onze"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Contra quin equip va empatar el Madrid?",
-     "opcions": [
-      "L'Athletic",
-      "L'Alavés",
-      "El Celta"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quants partits seguits ha guanyat el Barça?",
-     "opcions": [
-      "Quatre",
-      "Sis",
-      "Deu"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261207-08",
-   "categoria": "successos",
-   "categoria_nom": "Successos",
-   "ambit": "Espanya",
-   "titol": "Detenen Sito Miñanco en una operació contra la droga",
-   "text": "La policia ha detingut José Ramón Prado Bugallo, conegut com a Sito Miñanco, en un gran operatiu a Galícia. Té 72 anys i és un dels narcotraficants més coneguts d'Europa. Els agents han confiscat cinc tones de cocaïna.\n\nL'operatiu l'han coordinat la Policia Nacional i el Servei de Vigilància Duanera. També hi ha una dotzena de persones detingudes. Segons l'Ara, els agents van escorcollar casa seva a Cambados, a Pontevedra, i altres domicilis.\n\nEl País explica que esperava una llanxa carregada de droga en una drassana d'A Guarda. Al setembre, l'Audiència Nacional ja el va condemnar a 17 anys de presó per narcotràfic, segons l'Ara.",
-   "paraules": 105,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/successos/detingut-narcotraficant-sito-minanco-introduir-tones-cocaina-galicia_1_5935162.html"
-    },
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/espana/2026-12-07/sito-minanco-lo-dejo-cuando-quiera.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "narcotraficant",
-     "significat": "Persona que comercia amb drogues il·legals."
-    },
-    {
-     "paraula": "escorcoll",
-     "significat": "Registre que fa la policia en una casa."
-    }
-   ],
-   "pregunta": "Quanta cocaïna han confiscat?",
-   "resposta": "Cinc tones.",
-   "quiz": [
-    {
-     "pregunta": "Quant de cocaïna han confiscat?",
-     "opcions": [
-      "Cinc tones",
-      "Cinc quilos",
-      "Cinquanta tones"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "A quina zona d'Espanya va ser l'operatiu?",
-     "opcions": [
-      "Andalusia",
-      "Galícia",
-      "Catalunya"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quin organisme va condemnar-lo al setembre?",
-     "opcions": [
-      "Les Corts",
-      "El Parlament",
-      "L'Audiència Nacional"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261207-09",
-   "categoria": "successos",
-   "categoria_nom": "Successos",
-   "ambit": "Catalunya",
-   "titol": "Descobreixen una xarxa que movia droga pel port de Barcelona",
-   "text": "La policia ha descobert una xarxa que movia droga pel port de Barcelona. La dirigia un jove de 23 anys, que feia més d'un any que era a la presó d'Estremera, en presó preventiva.\n\nSegons l'Ara, el jove es va colar a la intranet del port, un sistema informàtic intern. Allà canviava el nom dels conductors que havien de recollir els contenidors amb cocaïna.\n\nLa investigació va començar amb un cas de reclusos intoxicats a la presó d'Estremera. A principis de setmana, un altre gran dispositiu antidroga al port ja havia acabat amb una quarantena de detinguts, molts d'ells estibadors. La investigació apunta que el jove havia convertit la seva cel·la en una base d'activitats il·legals.",
-   "paraules": 116,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/successos/alcasec-hacker-colar-intranet-port-barcelona-moure-droga-des-preso-d-estremera_1_5935043.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "intranet",
-     "significat": "Xarxa informàtica interna d'una empresa o institució."
-    },
-    {
-     "paraula": "estibador",
-     "significat": "Treballador que carrega i descarrega vaixells al port."
-    }
-   ],
-   "pregunta": "Què canviava el jove a la intranet?",
-   "resposta": "El nom dels conductors que recollien els contenidors.",
-   "quiz": [
-    {
-     "pregunta": "Quina edat té el jove?",
-     "opcions": [
-      "19 anys",
-      "23 anys",
-      "40 anys"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "On era el jove mentre dirigia la xarxa?",
-     "opcions": [
-      "Al port",
-      "A casa seva",
-      "A la presó d'Estremera"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Què canviava a la intranet del port?",
-     "opcions": [
-      "El nom dels conductors",
-      "L'horari dels vaixells",
-      "El preu dels contenidors"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261207-10",
-   "categoria": "ciencia",
-   "categoria_nom": "Ciència i tecnologia",
-   "ambit": "Món",
-   "titol": "Investiguen com protegir el cervell després d'un ictus",
-   "text": "Un equip de la Universitat de Porto, a Portugal, investiga com protegir el cervell després d'un ictus. La investigadora Ana Paula Pêgo lidera el projecte, que es diu MIND.\n\nLes neurones es comuniquen amb una substància anomenada glutamat. Si n'hi ha massa, les neurones poden morir. Unes cèl·lules, els astròcits, retiren l'excés de glutamat. L'equip vol ajudar-los amb ARN missatger, una molècula que dona instruccions a les cèl·lules per fabricar proteïnes.\n\nL'ARN viatjaria dins de petites partícules biodegradables, injectades a la sang. El projecte va començar el gener del 2026 i és en una fase inicial. Ara comproven que les partícules no facin mal a les cèl·lules.",
-   "paraules": 107,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/ciencia/20261207/11701093/arn-mensajero-reducir-dano-cerebral-ictus.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "neurona",
-     "significat": "Cèl·lula del cervell que envia missatges."
-    },
-    {
-     "paraula": "biodegradable",
-     "significat": "Que es descompon sol sense contaminar."
-    }
-   ],
-   "pregunta": "Quines cèl·lules vol ajudar l'equip?",
-   "resposta": "Els astròcits.",
-   "quiz": [
-    {
-     "pregunta": "Com es diu el projecte?",
-     "opcions": [
-      "MIND",
-      "ICTUS",
-      "PORTO"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quines cèl·lules retiren l'excés de glutamat?",
-     "opcions": [
-      "Els astròcits",
-      "Els glòbuls vermells",
-      "Els músculs"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "En quina fase és el projecte?",
-     "opcions": [
-      "En una fase inicial",
-      "Ja es fa servir en hospitals",
-      "Ha acabat"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261207-11",
-   "categoria": "ciencia",
-   "categoria_nom": "Ciència i tecnologia",
-   "ambit": "Món",
-   "titol": "Usar molt la IA pot fer perdre habilitats",
-   "text": "Alguns experts alerten que usar molt la intel·ligència artificial (IA) pot fer-nos perdre habilitats. Ho explica El País, amb diversos estudis i especialistes.\n\nUn estudi va seguir 19 metges polonesos, tots amb més de 2.000 proves mèdiques fetes. Van treballar tres mesos amb una IA que els marcava lesions al moment. Quan van tornar a treballar sense ella, en detectaven un 20% menys que abans. L'estudi es va publicar a la revista The Lancet Gastroenterology & Hepatology. Els autors admeten que té limitacions.\n\nEls especialistes distingeixen dos riscos: perdre habilitats que ja tenim i no arribar a aprendre-les mai. L'experta Sara Degli-Esposti recorda que moltes coses s'aprenen fent-les.",
-   "paraules": 108,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/ciencia/2026-12-06/el-precio-oculto-de-delegar-en-la-maquina-esta-la-ia-arruinando-lo-que-sabemos-hacer.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "habilitat",
-     "significat": "Capacitat de fer bé una cosa."
-    },
-    {
-     "paraula": "lesió",
-     "significat": "Dany en una part del cos."
-    }
-   ],
-   "pregunta": "Quant va baixar la detecció dels metges?",
-   "resposta": "Un 20%.",
-   "quiz": [
-    {
-     "pregunta": "Quants metges va seguir l'estudi?",
-     "opcions": [
-      "9",
-      "19",
-      "90"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quant temps van treballar amb la IA?",
-     "opcions": [
-      "Tres mesos",
-      "Tres dies",
-      "Tres anys"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Què passa si deixem de practicar una cosa?",
-     "opcions": [
-      "La fem millor",
-      "Pot ser que la desaprenguem",
-      "No canvia res"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261207-12",
-   "categoria": "cultura",
-   "categoria_nom": "Cultura",
-   "ambit": "Catalunya",
-   "titol": "Rosalía rep un premi de Variety pel disc Lux",
-   "text": "Rosalía ha guanyat el premi Masterpiece of the Decade, que vol dir «obra mestra de la dècada», de la revista Variety. El premi és pel seu disc Lux. Se li va lliurar a la gala Hitmakers, a Los Angeles.\n\nL'actriu Dakota Johnson li va entregar el guardó. Aquesta categoria dels premis s'ha creat aquest any. Johnson va dir que el seu art és un regal per a tothom i que ningú ho mereix més.\n\nRosalía va dir que mai s'acostumarà a rebre premis com aquest. També va agrair a Los Angeles el suport. Va explicar que sempre l'ha ajudada i que la ciutat li ha obert portes i oportunitats.",
-   "paraules": 109,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/cultura/musica/rosalia-rep-premi-masterpiece-of-the-decade-variety_25_5934964.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "guardó",
-     "significat": "Premi que es dona a algú."
-    },
-    {
-     "paraula": "gala",
-     "significat": "Festa o cerimònia important."
-    }
-   ],
-   "pregunta": "Per quin disc ha rebut el premi Rosalía?",
-   "resposta": "Per Lux.",
-   "quiz": [
-    {
-     "pregunta": "Quin premi ha guanyat Rosalía?",
-     "opcions": [
-      "Masterpiece of the Decade",
-      "Un Grammy",
-      "Un Oscar"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Qui li va entregar el premi?",
-     "opcions": [
-      "Dakota Johnson",
-      "Bad Bunny",
-      "Taylor Swift"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "On es va fer la gala?",
-     "opcions": [
-      "A Londres",
-      "A Madrid",
-      "A Los Angeles"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261207-13",
-   "categoria": "cultura",
-   "categoria_nom": "Cultura",
-   "ambit": "Catalunya",
-   "titol": "Un centenar de caganers es reuneixen a Ripoll",
-   "text": "Ripoll va acollir diumenge la primera trobada de caganers humans de Catalunya. Un centenar de persones van anar vestides de caganer. Segons l'organització, hi havia un miler de curiosos més a la plaça del Monestir.\n\nEl caganer és la figureta típica dels pessebres catalans. L'acte era festiu i reivindicatiu. Va néixer perquè Instagram va censurar el cartell de la fira de Nadal de Ripoll, on sortia un caganer dibuixat amb el cul a l'aire.\n\nL'acte el va animar l'humorista Uri Herrera. Hi van participar veïns de Ripoll i persones d'altres llocs de Catalunya. Així van defensar aquesta figura tradicional de les festes de Nadal a Catalunya.",
+   "titol": "Marlaska deixa la política i va al Tribunal Suprem",
+   "text": "Fernando Grande-Marlaska, ministre de l'Interior en funcions, no serà diputat. Deixa la política després de les eleccions generals del 29 de novembre.\n\nSegons l'Ara, s'incorporarà al Tribunal Suprem. Hi estarà dos anys. Després tornarà a la seva plaça a la sala penal de l'Audiència Nacional, on ja treballava abans.\n\nMarlaska ha estat el ministre que més temps ha portat una cartera amb Pedro Sánchez de president. La Vanguardia explica que el ministre Carlos Cuerpo també deixa la política. La ministra Margarita Robles sí que recollirà l'acta de diputada. Les eleccions generals van ser el 29 de novembre. Segons l'Ara, hi han guanyat el PP i Vox.",
    "paraules": 106,
    "minuts": 1,
    "fonts": [
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/centenar-caganers-protesten-ripoll_1_5935374.html"
+     "enllac": "https://www.ara.cat/politica/marlaska-no-sera-diputat-s-incorporara-tribunal-suprem_1_5935880.html"
+    },
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/politica/20261208/11702891/marlaska-cuerpo-abandonan-politica-robles-recogera-acta-diputada.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "reivindicatiu",
-     "significat": "Que serveix per defensar una cosa i demanar-ne respecte."
+     "paraula": "en funcions",
+     "significat": "Que continua al càrrec fins que hi ha un nou govern."
     },
     {
-     "paraula": "pessebre",
-     "significat": "Escena de Nadal amb figuretes del naixement de Jesús."
+     "paraula": "acta de diputat",
+     "significat": "El document que permet ocupar un escó al Congrés."
     }
    ],
-   "pregunta": "Per què va néixer la trobada?",
-   "resposta": "Perquè Instagram va censurar el cartell de la fira amb un caganer.",
+   "pregunta": "Quant de temps estarà Marlaska al Tribunal Suprem?",
+   "resposta": "Dos anys.",
    "quiz": [
     {
-     "pregunta": "On va ser la trobada?",
+     "pregunta": "Què ha decidit Marlaska?",
      "opcions": [
-      "A Ripoll",
-      "A Girona",
-      "A Vic"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quantes persones anaven vestides de caganer?",
-     "opcions": [
-      "Un centenar",
-      "Un miler",
-      "Deu"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Qui va censurar el cartell de la fira?",
-     "opcions": [
-      "L'Ajuntament",
-      "Instagram",
-      "Una escola"
+      "Ser diputat",
+      "Deixar la política",
+      "Ser president"
      ],
      "correcta": 1
+    },
+    {
+     "pregunta": "Quants anys estarà al Tribunal Suprem?",
+     "opcions": [
+      "Cinc",
+      "Deu",
+      "Dos"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Quina ministra recollirà l'acta de diputada?",
+     "opcions": [
+      "Margarita Robles",
+      "Carlos Cuerpo",
+      "Cap"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261208-03",
+   "categoria": "economia",
+   "categoria_nom": "Economia",
+   "ambit": "Món",
+   "titol": "Wall Street obre 23 hores al dia",
+   "text": "Les borses dels Estats Units han estrenat un horari nou. Ara es pot comprar i vendre accions durant 23 hores al dia, cinc dies per setmana. Abans l'horari principal era de sis hores i mitja.\n\nLa mesura vol ajudar els inversors d'Àsia. Així poden operar durant el seu dia de feina i reaccionar abans a les notícies.\n\nHi ha opinions diferents. Els defensors diuen que entrarà més diners al mercat i que hi haurà menys canvis bruscs de preus. L'inversor Dan Ives, en canvi, diu que hi haurà més inestabilitat a les hores amb pocs compradors. La sessió principal, de 9.30 a 16.00 hora de Nova York, es manté. Cada vespre hi ha una pausa d'una hora per fer manteniment.",
+   "paraules": 120,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/economia/mercats/wall-street-ja-obre-23-hores-dia_1_5935820.html"
+    },
+    {
+     "nom": "BBC",
+     "enllac": "https://www.bbc.com/news/articles/cm7025epy6n3o"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "acció",
+     "significat": "Una part petita d'una empresa que es pot comprar."
+    },
+    {
+     "paraula": "inversor",
+     "significat": "Persona que posa diners en empreses esperant guanyar-ne."
+    }
+   ],
+   "pregunta": "Per què s'ha ampliat l'horari?",
+   "resposta": "Perquè els inversors d'Àsia puguin operar durant el seu dia.",
+   "quiz": [
+    {
+     "pregunta": "Quantes hores al dia obren ara les borses?",
+     "opcions": [
+      "12",
+      "24",
+      "23"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Quants dies per setmana funciona?",
+     "opcions": [
+      "Cinc",
+      "Set",
+      "Tres"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Què vol facilitar la mesura?",
+     "opcions": [
+      "Tancar les borses",
+      "Que Àsia pugui operar de dia",
+      "Baixar els preus"
+     ],
+     "correcta": 1
+    }
+   ]
+  },
+  {
+   "id": "20261208-04",
+   "categoria": "economia",
+   "categoria_nom": "Economia",
+   "ambit": "Món",
+   "titol": "Tesla i SpaceX deixen de parlar de fusionar-se",
+   "text": "Tesla i SpaceX, dues empreses d'Elon Musk, no es fusionaran. Ho han comunicat aquest dilluns al regulador de la borsa dels Estats Units.\n\nLes dues empreses diuen que han parlat de les condicions, però no s'han posat d'acord, entre altres coses, en el valor de cada empresa. Han acabat les converses.\n\nSi s'hagués fet, hauria estat una de les fusions més grans de la història. Cada empresa val més d'un bilió de dòlars. Després de l'anunci, les accions de Tesla van baixar un 11,8 %. Tesla fabrica cotxes elèctrics. SpaceX construeix coets i satèl·lits. Elon Musk és el director general de SpaceX i el principal accionista de les dues empreses.",
+   "paraules": 110,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "BBC",
+     "enllac": "https://www.bbc.com/news/articles/cmq5v9qpz638o"
+    },
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/economia/tecnologia/tesla-spacex-abandonen-fusio-empresarial-mes-gran-historia_1_5935887.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "fusió",
+     "significat": "Quan dues empreses s'ajunten per formar-ne una de sola."
+    },
+    {
+     "paraula": "valoració",
+     "significat": "El preu que es calcula que val una empresa."
+    }
+   ],
+   "pregunta": "Per què no s'han fusionat Tesla i SpaceX?",
+   "resposta": "No es van posar d'acord, entre altres coses, en la valoració.",
+   "quiz": [
+    {
+     "pregunta": "Què han decidit Tesla i SpaceX?",
+     "opcions": [
+      "No fusionar-se",
+      "Fusionar-se",
+      "Vendre's"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quant van baixar les accions de Tesla?",
+     "opcions": [
+      "5 %",
+      "11,8 %",
+      "20 %"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Què construeix SpaceX?",
+     "opcions": [
+      "Cotxes",
+      "Mòbils",
+      "Coets i satèl·lits"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261208-05",
+   "categoria": "medi_ambient",
+   "categoria_nom": "Medi ambient",
+   "ambit": "Món",
+   "titol": "Més de 900 milions de persones tenen problemes amb l'aigua",
+   "text": "Unes 909 milions de persones tenen problemes amb l'aigua en la seva vida diària. Són un 14,7 % dels joves i adults del món. Ho diu un informe de la Universitat de les Nacions Unides.\n\nSegons l'informe, un terç de la població ha patit talls en el subministrament d'aigua. Una de cada sis persones ha hagut de canviar el que menja perquè no tenia aigua potable suficient.\n\nEl problema és més gran entre les persones amb menys diners: és vuit vegades més freqüent que entre les més riques. L'informe es publica abans de la Conferència de l'ONU sobre l'Aigua, que començarà dimarts a Abu Dhabi.",
+   "paraules": 105,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/clima-y-medio-ambiente/2026-12-07/la-onu-estima-que-mas-de-900-millones-de-personas-tienen-problemas-para-obtener-agua.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "informe",
+     "significat": "Document que explica els resultats d'un estudi."
+    },
+    {
+     "paraula": "subministrament",
+     "significat": "L'arribada d'aigua, llum o gas a les cases."
+    }
+   ],
+   "pregunta": "On se celebrarà la Conferència de l'ONU sobre l'Aigua?",
+   "resposta": "A Abu Dhabi.",
+   "quiz": [
+    {
+     "pregunta": "Quantes persones tenen problemes amb l'aigua?",
+     "opcions": [
+      "Uns 9 milions",
+      "Uns 909 milions",
+      "Uns 90 milions"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quanta més és la inseguretat hídrica entre els més pobres?",
+     "opcions": [
+      "Dues vegades",
+      "Cap diferència",
+      "Vuit vegades"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "On serà la Conferència de l'ONU sobre l'Aigua?",
+     "opcions": [
+      "A Abu Dhabi",
+      "A Nova York",
+      "A Madrid"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261208-06",
+   "categoria": "medi_ambient",
+   "categoria_nom": "Medi ambient",
+   "ambit": "Món",
+   "titol": "Les llúdrigues tornen als rius de Gal·les",
+   "text": "Les llúdrigues han tornat als rius de Gal·les després de 50 anys. Ho explica Natural Resources Wales, l'organisme públic que cuida el medi ambient al país.\n\nA la primera enquesta, fa cinc dècades, es van trobar senyals d'aquest animal en un 20 % dels llocs revisats. Ara s'han trobat al 93 %. Al riu Taff, a Cardiff, hi ha senyals en un 91 % dels llocs. El 1977 no n'hi havia cap.\n\nLa recuperació s'explica per la protecció legal, la reducció de la contaminació i la conservació de la natura. Els experts avisen que l'enquesta mesura els llocs amb senyals, no el nombre total d'animals.",
+   "paraules": 105,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "BBC",
+     "enllac": "https://www.bbc.com/news/articles/cm5y1vzgd3gdo"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "llúdriga",
+     "significat": "Mamífer que viu prop dels rius i menja peix."
+    },
+    {
+     "paraula": "conservació",
+     "significat": "Cuidar la natura perquè no es perdi."
+    }
+   ],
+   "pregunta": "En quin percentatge de llocs hi ha senyals de llúdrigues ara?",
+   "resposta": "En un 93 %.",
+   "quiz": [
+    {
+     "pregunta": "Quin animal ha tornat als rius de Gal·les?",
+     "opcions": [
+      "El castor",
+      "El llop",
+      "La llúdriga"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "En quin percentatge de llocs s'han trobat senyals ara?",
+     "opcions": [
+      "93 %",
+      "20 %",
+      "50 %"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Què ha ajudat l'animal a recuperar-se?",
+     "opcions": [
+      "Més carreteres",
+      "Menys contaminació",
+      "Més pesca"
+     ],
+     "correcta": 1
+    }
+   ]
+  },
+  {
+   "id": "20261208-07",
+   "categoria": "esports",
+   "categoria_nom": "Esports",
+   "ambit": "Espanya",
+   "titol": "El Betis guanya 5-6 a l'Atlètic en un partit boig",
+   "text": "El Betis ha guanyat 5-6 a l'Atlètic de Madrid al Metropolitano, en un partit de la Lliga. Feia més de 70 anys que no hi havia un resultat així.\n\nL'Atlètic va guanyar 2-0 i el Betis va remuntar fins al 2-4. Després l'Atlètic va posar-se 5-4. Al final, el Betis va tornar a remuntar. Abde va marcar el sisè gol al minut 100.\n\nPer primera vegada a la història de la Lliga hi va haver deu golejadors diferents en un partit. El Betis és quart, amb 30 punts. L'Atlètic va encaixar sis gols a casa per tercera vegada a la història de la Lliga. El Betis mai havia marcat sis gols fora de casa.",
+   "paraules": 114,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/deportes/futbol/2026-12-07/la-tormenta-perfecta-de-11-goles-entre-el-atletico-y-el-betis-que-dejo-registros-historicos.html"
+    },
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/esports/futbol/partit-mes-boig-70-anys-lliga-l-atletic-madrid-cau-5-6-casa_1_5935467.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "remuntar",
+     "significat": "Passar de perdre a guanyar o empatar."
+    },
+    {
+     "paraula": "golejador",
+     "significat": "Jugador que marca un gol."
+    }
+   ],
+   "pregunta": "Qui va marcar el sisè gol del Betis?",
+   "resposta": "Abde.",
+   "quiz": [
+    {
+     "pregunta": "Quin va ser el resultat?",
+     "opcions": [
+      "Atlètic 5, Betis 6",
+      "Atlètic 6, Betis 5",
+      "Atlètic 2, Betis 4"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quants golejadors diferents hi va haver?",
+     "opcions": [
+      "Cinc",
+      "Deu",
+      "Set"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "En quina posició és ara el Betis?",
+     "opcions": [
+      "Primer",
+      "Desè",
+      "Quart"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261208-08",
+   "categoria": "esports",
+   "categoria_nom": "Esports",
+   "ambit": "Catalunya",
+   "titol": "El Barça rep el Manchester City a la Champions",
+   "text": "El Barça juga aquest dimarts a les nou del vespre contra el Manchester City al Camp Nou. És la sisena jornada de la fase de lliga de la Champions League.\n\nEl Barça, entrenat per Hansi Flick, és quart amb 12 punts. Ha guanyat quatre partits i n'ha perdut un. Arriba després de golejar el Celta per 4-1 a la Lliga. Raphinha hi va marcar dos gols.\n\nEl City, entrenat per Enzo Maresca, és vuitè amb 10 punts. Si guanya, pot passar per davant del Barça. L'equip anglès té el davanter Haaland. La Vanguardia explica que el Barça marca quatre gols de mitjana per partit.",
+   "paraules": 104,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/esports/barca/barca-manchester-city-champions-2026-2027_1_5935689.html"
+    },
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/deportes/fc-barcelona/20261208/11702860/barca-city-dos-purasangres-frente-frente.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "fase de lliga",
+     "significat": "La primera part de la Champions, on tots els equips juguen diversos partits."
+    },
+    {
+     "paraula": "davanter",
+     "significat": "Jugador que sobretot ataca i marca gols."
+    }
+   ],
+   "pregunta": "Quants punts té el Barça?",
+   "resposta": "12 punts.",
+   "quiz": [
+    {
+     "pregunta": "Contra quin equip juga el Barça?",
+     "opcions": [
+      "Celta",
+      "Manchester City",
+      "Betis"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "A quina hora és el partit?",
+     "opcions": [
+      "A les sis de la tarda",
+      "A migdia",
+      "A les nou del vespre"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Què passaria si el City guanyés?",
+     "opcions": [
+      "Passaria per davant del Barça",
+      "Seria campió",
+      "Seria eliminat"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261208-09",
+   "categoria": "successos",
+   "categoria_nom": "Successos",
+   "ambit": "Catalunya",
+   "titol": "Els Bombers rescaten un jove d'un pou al Baix Camp",
+   "text": "Els Bombers de la Generalitat han rescatat un jove que havia caigut en un pou a l'Hospitalet de l'Infant, al Baix Camp. Va passar aquest dilluns.\n\nEl jove era amb uns amics prop de l'antiga estació de tren. Va caure dins d'una cisterna i va baixar uns deu metres. Es va quedar encallat en uns tubs metàl·lics i no va arribar a l'aigua.\n\nL'avís es va rebre a les 11.09 hores. Els Bombers el van rescatar. El Servei d'Emergències Mèdiques el va portar a l'Hospital Joan XXIII de Tarragona. Té fractures i el seu estat és greu. El jove va caure per una obertura d'un metre i mig de diàmetre. El pou tenia més de disset metres de profunditat.",
+   "paraules": 119,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/societat/successos/bombers-rescaten-jove-caigut-pou-l-hospitalet-l-infant_25_5936300.html"
+    },
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/sucesos/20261207/11702791/herido-grave-adolescente-caer-pozo-diez-metros-hospitalet-infant.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "cisterna",
+     "significat": "Dipòsit gran on es guarda aigua."
+    },
+    {
+     "paraula": "encallat",
+     "significat": "Que s'ha quedat atrapat i no es pot moure."
+    }
+   ],
+   "pregunta": "A quin hospital el van portar?",
+   "resposta": "A l'Hospital Joan XXIII de Tarragona.",
+   "quiz": [
+    {
+     "pregunta": "Qui va rescatar el jove?",
+     "opcions": [
+      "Els Mossos",
+      "La Guàrdia Civil",
+      "Els Bombers"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Quants metres va caure aproximadament?",
+     "opcions": [
+      "Deu",
+      "Dos",
+      "Cinquanta"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Per què no va arribar a l'aigua?",
+     "opcions": [
+      "El pou era buit",
+      "Es va quedar encallat en uns tubs",
+      "Va saltar"
+     ],
+     "correcta": 1
+    }
+   ]
+  },
+  {
+   "id": "20261208-10",
+   "categoria": "successos",
+   "categoria_nom": "Successos",
+   "ambit": "Catalunya",
+   "titol": "Denunciats dos conductors per anar a 180 i 190 km/h",
+   "text": "Els Mossos d'Esquadra han denunciat dos conductors per anar molt ràpid a la carretera L-313, a Lleida. Tenen 43 i 46 anys. Els van denunciar dimecres i dijous, i ho han explicat aquest dilluns.\n\nEl primer cas va ser en un control de velocitat a Oliola. L'home anava a 180 quilòmetres per hora. És el doble de la velocitat màxima permesa en aquesta carretera.\n\nEl segon conductor anava a 190 quilòmetres per hora a Torrefeta i Florejacs. Els Mossos els acusen d'un delicte contra la seguretat viària. Els Mossos han explicat els fets en un comunicat. Els dos casos van passar en punts diferents de la mateixa carretera.",
+   "paraules": 108,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/sucesos/20261207/11702726/denunciados-dos-conductores-43-46-anos-190-180-km-h-carreteras-lleida.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "denunciar",
+     "significat": "Avisar la justícia que algú ha fet una cosa il·legal."
+    },
+    {
+     "paraula": "seguretat viària",
+     "significat": "Les normes per evitar accidents a la carretera."
+    }
+   ],
+   "pregunta": "A quina velocitat anava el segon conductor?",
+   "resposta": "A 190 quilòmetres per hora.",
+   "quiz": [
+    {
+     "pregunta": "Qui ha denunciat els conductors?",
+     "opcions": [
+      "Els Mossos d'Esquadra",
+      "Els Bombers",
+      "Els jutges"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "A quina velocitat anava el primer conductor?",
+     "opcions": [
+      "120 km/h",
+      "180 km/h",
+      "90 km/h"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "En quina carretera va passar?",
+     "opcions": [
+      "AP-7",
+      "C-32",
+      "L-313"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261208-11",
+   "categoria": "ciencia",
+   "categoria_nom": "Ciència i tecnologia",
+   "ambit": "Món",
+   "titol": "El telescopi Roman mostra les seves primeres imatges",
+   "text": "La NASA ha presentat aquest dilluns les primeres imatges del telescopi espacial Nancy Grace Roman. Va ser llançat fa només tres mesos.\n\nLa seva càmera veu entre 100 i 200 vegades més cel que el telescopi Hubble en una sola foto. A més, pot fer mapes del cel més de mil vegades més de pressa. Una imatge de la nebulosa de Carina mostra 2,5 milions d'estrelles.\n\nEl telescopi ha de cartografiar més de mil milions de galàxies. Així els científics volen entendre millor la matèria fosca i l'energia fosca, dos grans misteris de l'univers. El telescopi també va fotografiar durant un dia el centre de la Gran Núvol de Magalhães, una galàxia veïna a uns 163.000 anys llum.",
+   "paraules": 118,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/ciencia/2026-12-07/la-nasa-abre-una-ventana-a-los-grandes-enigmas-del-universo-primeras-imagenes-del-telescopio-nancy-grace-roman.html"
+    },
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/ciencia/20261207/11702948/telescopio-espacial-nancy-grace-roman-muestra-primeras-imagenes-universo.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "nebulosa",
+     "significat": "Gran núvol de gas i pols de l'espai."
+    },
+    {
+     "paraula": "galàxia",
+     "significat": "Grup enorme d'estrelles, gas i pols."
+    }
+   ],
+   "pregunta": "Quantes estrelles mostra la imatge de la nebulosa de Carina?",
+   "resposta": "2,5 milions.",
+   "quiz": [
+    {
+     "pregunta": "Qui ha presentat les imatges?",
+     "opcions": [
+      "L'ONU",
+      "La NASA",
+      "Hubble"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quant cel veu més que Hubble en una foto?",
+     "opcions": [
+      "El mateix",
+      "Dues vegades",
+      "100 a 200 vegades"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Per què volen mapar galàxies?",
+     "opcions": [
+      "Per entendre la matèria i energia fosques",
+      "Per trobar aigua",
+      "Per anar a Mart"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261208-12",
+   "categoria": "ciencia",
+   "categoria_nom": "Ciència i tecnologia",
+   "ambit": "Món",
+   "titol": "El Regne Unit prohibirà xarxes socials als menors de 16",
+   "text": "El Regne Unit prohibirà les xarxes socials als menors de 16 anys a partir del maig. Ho ha anunciat el govern britànic.\n\nEl ministeri de Cultura espera que la prohibició inclogui YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Discord, Twitch, Pinterest i Threads. El govern calcula que uns 200 serveis poden quedar afectats.\n\nNo hi entren els videojocs, les plataformes de música, els diaris ni les aplicacions de missatges com WhatsApp. Les empreses han de comprovar abans de final d'abril si els afecta. El primer ministre, Andy Burnham, diu que les empreses han de ser responsables de la seguretat dels nens.",
+   "paraules": 101,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "BBC",
+     "enllac": "https://www.bbc.com/news/articles/c6ly59eq830po"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "prohibició",
+     "significat": "Una norma que no deixa fer una cosa."
+    },
+    {
+     "paraula": "plataforma",
+     "significat": "Web o aplicació on els usuaris veuen o comparteixen contingut."
+    }
+   ],
+   "pregunta": "A partir de quan serà la prohibició?",
+   "resposta": "A partir del maig.",
+   "quiz": [
+    {
+     "pregunta": "A qui afecta la prohibició?",
+     "opcions": [
+      "Als majors de 30",
+      "A tothom",
+      "Als menors de 16 anys"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Quina aplicació NO hi entra?",
+     "opcions": [
+      "WhatsApp",
+      "TikTok",
+      "Instagram"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Fins quan han de comprovar les empreses si els afecta?",
+     "opcions": [
+      "Final de juny",
+      "Final d'abril",
+      "Demà"
+     ],
+     "correcta": 1
+    }
+   ]
+  },
+  {
+   "id": "20261208-13",
+   "categoria": "cultura",
+   "categoria_nom": "Cultura",
+   "ambit": "Espanya",
+   "titol": "'La bola negra' aconsegueix set nominacions als Globus d'Or",
+   "text": "La pel·lícula espanyola 'La bola negra' ha aconseguit set nominacions als Globus d'Or de 2027. És la segona més nominada, igual que 'La invitación'. Només la supera 'La odisea', amb nou.\n\nLa pel·lícula, dels directors Javier Calvo i Javier Ambrossi, aspira a millor pel·lícula dramàtica, pel·lícula de parla no anglesa, direcció, guió i banda sonora. També té nominacions el músic Guitarricadelafuente, com a actor de repartiment i per una cançó.\n\nDe les sis candidates a millor pel·lícula dramàtica, cinc no són de Hollywood. Guitarricadelafuente té 29 anys. La música de la pel·lícula és de Raül Refree. La història es basa en l'obra de teatre 'La piedra oscura', d'Alberto Conejero.",
+   "paraules": 109,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/us/entretenimiento/2026-12-07/nominaciones-a-los-globos-de-oro-2027.html"
+    },
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/cultura/20261207/11702754/nominaciones-la-bola-negra-javis-globos-de-oro-2027.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "nominació",
+     "significat": "Quan una obra o una persona entra entre les candidates a un premi."
+    },
+    {
+     "paraula": "banda sonora",
+     "significat": "La música d'una pel·lícula."
+    }
+   ],
+   "pregunta": "Quantes nominacions té 'La bola negra'?",
+   "resposta": "Set.",
+   "quiz": [
+    {
+     "pregunta": "Quantes nominacions té 'La bola negra'?",
+     "opcions": [
+      "Set",
+      "Nou",
+      "Dues"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quina pel·lícula té més nominacions, amb nou?",
+     "opcions": [
+      "La invitación",
+      "La odisea",
+      "La bola negra"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quants directors tenen 'La bola negra'?",
+     "opcions": [
+      "Un",
+      "Tres",
+      "Dos: Calvo i Ambrossi"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261208-14",
+   "categoria": "cultura",
+   "categoria_nom": "Cultura",
+   "ambit": "Món",
+   "titol": "Notre-Dame estrena sis vitralls nous i polèmics",
+   "text": "La catedral de Notre-Dame, a París, ha estrenat sis vitralls nous. El president francès, Emmanuel Macron, i l'arquebisbe de París els han presentat aquest dilluns.\n\nMiden set metres d'alçada per quatre d'amplada. Els ha dissenyat l'artista Claire Tabouret. Representen versets de la Bíblia sobre la Pentecosta. Substitueixen vitralls de 1864 que no es van malmetre amb l'incendi del 2019.\n\nHi ha debat. Uns volien conservar els antics, i han recollit 350.000 signatures i han fet dues denúncies. Altres volien afegir un element de l'època actual. Els antics aniran provisionalment a altres edificis fins que decideixin els tribunals. En total, Notre-Dame té 120 vitralls. El canvi costa més del previst: es van pressupostar quatre milions d'euros i podrien ser set o més.",
+   "paraules": 121,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/cultura/20261207/11702799/macron-desvela-seis-polemicos-vitrales-contemporaneos-notre-dame.html"
+    },
+    {
+     "nom": "BBC",
+     "enllac": "https://www.bbc.com/news/articles/cmd71jr7p5qzo"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "vitrall",
+     "significat": "Finestra feta amb vidres de colors."
+    },
+    {
+     "paraula": "signatura",
+     "significat": "El nom escrit d'una persona per donar suport a una petició."
+    }
+   ],
+   "pregunta": "Qui ha dissenyat els vitralls nous?",
+   "resposta": "L'artista Claire Tabouret.",
+   "quiz": [
+    {
+     "pregunta": "Quants vitralls nous s'han estrenat?",
+     "opcions": [
+      "Cent vint",
+      "Sis",
+      "Dos"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quantes signatures han recollit els que s'hi oposen?",
+     "opcions": [
+      "10.000",
+      "1.000",
+      "350.000"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "On aniran els vitralls antics?",
+     "opcions": [
+      "A altres edificis, de moment",
+      "Es destruiran",
+      "Al Louvre"
+     ],
+     "correcta": 0
     }
    ]
   }
