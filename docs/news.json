@@ -1,78 +1,72 @@
 {
- "data": "2026-12-08",
- "actualitzat": "2026-12-08T07:00:00+01:00",
+ "data": "2026-12-09",
+ "actualitzat": "2026-12-09T08:00:00+01:00",
  "histories": [
   {
-   "id": "20261208-01",
+   "id": "20261209-01",
    "categoria": "politica",
    "categoria_nom": "Política",
-   "ambit": "Catalunya",
-   "titol": "Illa viatja a Nova York i Boston",
-   "text": "El president de la Generalitat, Salvador Illa, ha començat aquest dilluns un viatge als Estats Units. Visitarà Nova York i Boston durant tota la setmana. És el segon viatge als Estats Units d'aquest mandat. Al maig va anar a Califòrnia.\n\nA l'ONU participarà en un homenatge al músic Pau Casals. També hi haurà un acte amb els cuiners Ferran Adrià i José Andrés. A més, farà una conferència a la Universitat Harvard.\n\nL'objectiu del viatge és reforçar les relacions polítiques, econòmiques i culturals de Catalunya amb la costa est dels Estats Units.\n\nEl viatge arriba un mes després de les eleccions de mig mandat als Estats Units i després de les eleccions espanyoles del 29 de novembre.",
-   "paraules": 117,
-   "minuts": 1,
+   "ambit": "Espanya",
+   "titol": "Què pot fer un Govern en funcions?",
+   "text": "Després de les eleccions del 29 de novembre, el Govern de Pedro Sánchez continua en funcions. Això vol dir que governa fins que el nou president, Alberto Núñez Feijóo, prengui possessió.\n\nEl PP ha publicat un document amb 93 peticions per al traspàs de poders. Demana, per exemple, que no es facin nomenaments ni indults mentre duri aquesta etapa.\n\nLa llei de 1997 diu que un Govern en funcions només pot tramitar els afers ordinaris. No pot aprovar pressupostos ni enviar projectes de llei a les Corts. La Constitució, però, no posa límits concrets.\n\nSánchez i Feijóo han acordat reunir-se aviat per parlar del traspàs.",
    "fonts": [
     {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/politica/homenatge-pau-casals-actes-ferran-adria-harvard-salvador-illa-inicia-nou-viatge-als-eua_1_5935533.html"
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/politica/20261208/11703219/que-gobierno-funciones.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Generalitat",
-     "significat": "El govern de Catalunya."
+     "paraula": "en funcions",
+     "significat": "Que governa només temporalment, fins que n'hi ha un de nou."
     },
     {
-     "paraula": "ONU",
-     "significat": "Organització que reuneix països de tot el món per parlar de pau i cooperació."
+     "paraula": "indult",
+     "significat": "Perdó que el Govern dona a algú condemnat per una pena."
     }
    ],
-   "pregunta": "Quines ciutats visitarà Illa?",
-   "resposta": "Nova York i Boston.",
+   "pregunta": "Quantes peticions conté el document del PP?",
+   "resposta": "93.",
    "quiz": [
     {
-     "pregunta": "Què ha començat a fer Salvador Illa aquest dilluns?",
+     "pregunta": "Què fa un Govern en funcions?",
      "opcions": [
-      "Un viatge als Estats Units",
-      "Una conferència a Barcelona",
-      "Unes vacances a Califòrnia"
+      "Tramita els afers ordinaris",
+      "Aprova els pressupostos",
+      "Convoca un referèndum"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "A quina universitat farà una conferència?",
+     "pregunta": "Quin dia van ser les eleccions?",
      "opcions": [
-      "Yale",
-      "Harvard",
-      "Stanford"
+      "El 29 de novembre",
+      "El 6 de desembre",
+      "El 8 de gener"
      ],
-     "correcta": 1
+     "correcta": 0
     },
     {
-     "pregunta": "Per què fa aquest viatge?",
+     "pregunta": "Què han acordat Sánchez i Feijóo?",
      "opcions": [
-      "Per visitar una fàbrica",
-      "Per veure un partit",
-      "Per reforçar relacions amb la costa est"
+      "Convocar eleccions noves",
+      "Reunir-se per al traspàs",
+      "Aprovar un indult"
      ],
-     "correcta": 2
+     "correcta": 1
     }
-   ]
+   ],
+   "paraules": 105,
+   "minuts": 1
   },
   {
-   "id": "20261208-02",
+   "id": "20261209-02",
    "categoria": "politica",
    "categoria_nom": "Política",
    "ambit": "Espanya",
-   "titol": "Marlaska deixa la política i va al Tribunal Suprem",
-   "text": "Fernando Grande-Marlaska, ministre de l'Interior en funcions, no serà diputat. Deixa la política després de les eleccions generals del 29 de novembre.\n\nSegons l'Ara, s'incorporarà al Tribunal Suprem. Hi estarà dos anys. Després tornarà a la seva plaça a la sala penal de l'Audiència Nacional, on ja treballava abans.\n\nMarlaska ha estat el ministre que més temps ha portat una cartera amb Pedro Sánchez de president. La Vanguardia explica que el ministre Carlos Cuerpo també deixa la política. La ministra Margarita Robles sí que recollirà l'acta de diputada. Les eleccions generals van ser el 29 de novembre. Segons l'Ara, hi han guanyat el PP i Vox.",
-   "paraules": 106,
-   "minuts": 1,
+   "titol": "Dos ministres deixen la política activa",
+   "text": "El ministre de l'Interior en funcions, Fernando Grande-Marlaska, no recollirà l'acta de diputat. Tenia el número cinc de la llista socialista per Madrid.\n\nMarlaska, de 64 anys, demanarà tornar a la carrera judicial. De moment no podrà recuperar la seva plaça a l'Audiència Nacional, perquè una reforma de la llei de 2024 limita aquests canvis entre política i judicatura.\n\nEl vicepresident primer en funcions, Carlos Cuerpo, es prendrà un descans quan acabi el traspàs de poders. Vol dedicar-se a la seva família.\n\nLa ministra de Defensa, Margarita Robles, sí que prendrà possessió com a diputada. Era la primera de la llista socialista per Madrid després de la renúncia de Sánchez.",
    "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/politica/marlaska-no-sera-diputat-s-incorporara-tribunal-suprem_1_5935880.html"
-    },
     {
      "nom": "La Vanguardia",
      "enllac": "https://www.lavanguardia.com/politica/20261208/11702891/marlaska-cuerpo-abandonan-politica-robles-recogera-acta-diputada.html"
@@ -80,121 +74,113 @@
    ],
    "glossari": [
     {
-     "paraula": "en funcions",
-     "significat": "Que continua al càrrec fins que hi ha un nou govern."
-    },
-    {
      "paraula": "acta de diputat",
-     "significat": "El document que permet ocupar un escó al Congrés."
+     "significat": "El document que dona dret a seure al Congrés."
     }
    ],
-   "pregunta": "Quant de temps estarà Marlaska al Tribunal Suprem?",
-   "resposta": "Dos anys.",
+   "pregunta": "Què farà Carlos Cuerpo quan acabi el traspàs?",
+   "resposta": "Es prendrà un descans per dedicar-se a la família.",
    "quiz": [
     {
-     "pregunta": "Què ha decidit Marlaska?",
+     "pregunta": "Quin càrrec té Marlaska?",
      "opcions": [
-      "Ser diputat",
-      "Deixar la política",
-      "Ser president"
+      "President del Suprem",
+      "Ministre de l'Interior",
+      "Ministre de Defensa"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quants anys estarà al Tribunal Suprem?",
+     "pregunta": "Quants anys té Marlaska?",
      "opcions": [
-      "Cinc",
-      "Deu",
-      "Dos"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Quina ministra recollirà l'acta de diputada?",
-     "opcions": [
-      "Margarita Robles",
-      "Carlos Cuerpo",
-      "Cap"
+      "64",
+      "59",
+      "70"
      ],
      "correcta": 0
+    },
+    {
+     "pregunta": "Per què no tornarà a l'Audiència Nacional?",
+     "opcions": [
+      "No ho vol",
+      "La plaça ja no existeix",
+      "Una reforma de la llei ho limita"
+     ],
+     "correcta": 2
     }
-   ]
+   ],
+   "paraules": 110,
+   "minuts": 1
   },
   {
-   "id": "20261208-03",
+   "id": "20261209-03",
    "categoria": "economia",
    "categoria_nom": "Economia",
    "ambit": "Món",
-   "titol": "Wall Street obre 23 hores al dia",
-   "text": "Les borses dels Estats Units han estrenat un horari nou. Ara es pot comprar i vendre accions durant 23 hores al dia, cinc dies per setmana. Abans l'horari principal era de sis hores i mitja.\n\nLa mesura vol ajudar els inversors d'Àsia. Així poden operar durant el seu dia de feina i reaccionar abans a les notícies.\n\nHi ha opinions diferents. Els defensors diuen que entrarà més diners al mercat i que hi haurà menys canvis bruscs de preus. L'inversor Dan Ives, en canvi, diu que hi haurà més inestabilitat a les hores amb pocs compradors. La sessió principal, de 9.30 a 16.00 hora de Nova York, es manté. Cada vespre hi ha una pausa d'una hora per fer manteniment.",
-   "paraules": 120,
-   "minuts": 1,
+   "titol": "Europa vigila més Amazon i Microsoft al núvol",
+   "text": "La Comissió Europea ha decidit aplicar les normes més estrictes als serveis al núvol d'Amazon i Microsoft. Són Amazon Web Services i Azure.\n\nEl núvol són ordinadors potents que guarden dades i programes a través d'internet. Segons Brussel·les, aquestes dues empreses controlen aproximadament el 60% del mercat europeu.\n\nTindran sis mesos per complir la llei de mercats digitals. No podran, per exemple, posar sancions als clients que vulguin canviar de proveïdor.\n\nLa vicepresidenta Teresa Ribera diu que vol que els clients puguin triar lliurement. Microsoft respon que la decisió ignora el poder de Google Cloud. Amazon també havia avisat al juny que prendria mesures per defensar-se.",
    "fonts": [
     {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/economia/mercats/wall-street-ja-obre-23-hores-dia_1_5935820.html"
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/economia/20261208/11703277/nubes-amazon-microsoft-someteran-reglas-antimonopolio-mas-estrictas-ue.html"
     },
     {
-     "nom": "BBC",
-     "enllac": "https://www.bbc.com/news/articles/cm7025epy6n3o"
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/economia/tecnologia/brussel-aplica-controls-mercat-mes-estrictes-als-serveis-nuvol-d-amazon-microsoft_1_5936564.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "acció",
-     "significat": "Una part petita d'una empresa que es pot comprar."
+     "paraula": "núvol",
+     "significat": "Servei d'internet per guardar dades i programes fora del teu ordinador."
     },
     {
-     "paraula": "inversor",
-     "significat": "Persona que posa diners en empreses esperant guanyar-ne."
+     "paraula": "proveïdor",
+     "significat": "Empresa que ofereix un servei."
     }
    ],
-   "pregunta": "Per què s'ha ampliat l'horari?",
-   "resposta": "Perquè els inversors d'Àsia puguin operar durant el seu dia.",
+   "pregunta": "Quant de temps tenen Amazon i Microsoft per complir les normes?",
+   "resposta": "Sis mesos.",
    "quiz": [
     {
-     "pregunta": "Quantes hores al dia obren ara les borses?",
+     "pregunta": "Quines empreses afecta la decisió?",
      "opcions": [
-      "12",
-      "24",
-      "23"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Quants dies per setmana funciona?",
-     "opcions": [
-      "Cinc",
-      "Set",
-      "Tres"
+      "Amazon i Microsoft",
+      "Tesla i SpaceX",
+      "Apple i Google"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Què vol facilitar la mesura?",
+     "pregunta": "Quin percentatge del mercat europeu controlen?",
      "opcions": [
-      "Tancar les borses",
-      "Que Àsia pugui operar de dia",
-      "Baixar els preus"
+      "90%",
+      "60%",
+      "20%"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Què no podran fer amb els clients?",
+     "opcions": [
+      "Cobrar-los res",
+      "Sancionar-los si volen marxar",
+      "Guardar-los dades"
      ],
      "correcta": 1
     }
-   ]
+   ],
+   "paraules": 106,
+   "minuts": 1
   },
   {
-   "id": "20261208-04",
+   "id": "20261209-04",
    "categoria": "economia",
    "categoria_nom": "Economia",
    "ambit": "Món",
-   "titol": "Tesla i SpaceX deixen de parlar de fusionar-se",
-   "text": "Tesla i SpaceX, dues empreses d'Elon Musk, no es fusionaran. Ho han comunicat aquest dilluns al regulador de la borsa dels Estats Units.\n\nLes dues empreses diuen que han parlat de les condicions, però no s'han posat d'acord, entre altres coses, en el valor de cada empresa. Han acabat les converses.\n\nSi s'hagués fet, hauria estat una de les fusions més grans de la història. Cada empresa val més d'un bilió de dòlars. Després de l'anunci, les accions de Tesla van baixar un 11,8 %. Tesla fabrica cotxes elèctrics. SpaceX construeix coets i satèl·lits. Elon Musk és el director general de SpaceX i el principal accionista de les dues empreses.",
-   "paraules": 110,
-   "minuts": 1,
+   "titol": "Tesla i SpaceX abandonen la fusió",
+   "text": "Tesla i SpaceX, dues empreses d'Elon Musk, han deixat de parlar d'unir-se en una sola companyia. Ho va comunicar Tesla dilluns al regulador de la borsa dels Estats Units.\n\nSegons el document, no van poder posar-se d'acord en diversos punts, entre ells el valor de cada empresa. El comitè que Tesla havia creat per estudiar l'operació s'ha dissolt.\n\nMusk va quedar fora de les negociacions per evitar conflictes d'interessos. Aquesta fusió hauria estat la més gran de la història.\n\nSegons el Financial Times, l'empresa resultant hauria valgut més de 3,6 bilions de dòlars. Hauria estat la segona més valuosa del món, només per darrere d'Apple.",
    "fonts": [
-    {
-     "nom": "BBC",
-     "enllac": "https://www.bbc.com/news/articles/cmq5v9qpz638o"
-    },
     {
      "nom": "Ara",
      "enllac": "https://www.ara.cat/economia/tecnologia/tesla-spacex-abandonen-fusio-empresarial-mes-gran-historia_1_5935887.html"
@@ -203,413 +189,336 @@
    "glossari": [
     {
      "paraula": "fusió",
-     "significat": "Quan dues empreses s'ajunten per formar-ne una de sola."
+     "significat": "Quan dues empreses s'uneixen i en formen una de sola."
     },
     {
-     "paraula": "valoració",
-     "significat": "El preu que es calcula que val una empresa."
+     "paraula": "regulador",
+     "significat": "Organisme que vigila que es compleixin les normes."
     }
    ],
-   "pregunta": "Per què no s'han fusionat Tesla i SpaceX?",
+   "pregunta": "Per quin motiu van acabar les converses?",
    "resposta": "No es van posar d'acord, entre altres coses, en la valoració.",
    "quiz": [
     {
-     "pregunta": "Què han decidit Tesla i SpaceX?",
+     "pregunta": "Quines empreses parlaven de fusionar-se?",
      "opcions": [
-      "No fusionar-se",
-      "Fusionar-se",
-      "Vendre's"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quant van baixar les accions de Tesla?",
-     "opcions": [
-      "5 %",
-      "11,8 %",
-      "20 %"
+      "Apple i Nvidia",
+      "Tesla i SpaceX",
+      "Amazon i Tesla"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Què construeix SpaceX?",
+     "pregunta": "Quin dia es va fer pública la decisió?",
      "opcions": [
-      "Cotxes",
-      "Mòbils",
-      "Coets i satèl·lits"
+      "Divendres",
+      "Diumenge",
+      "Dilluns"
      ],
      "correcta": 2
+    },
+    {
+     "pregunta": "Per què Musk va quedar fora de les converses?",
+     "opcions": [
+      "Per evitar conflictes d'interessos",
+      "No li interessava",
+      "Estava de vacances"
+     ],
+     "correcta": 0
     }
-   ]
+   ],
+   "paraules": 105,
+   "minuts": 1
   },
   {
-   "id": "20261208-05",
+   "id": "20261209-05",
    "categoria": "medi_ambient",
    "categoria_nom": "Medi ambient",
    "ambit": "Món",
-   "titol": "Més de 900 milions de persones tenen problemes amb l'aigua",
-   "text": "Unes 909 milions de persones tenen problemes amb l'aigua en la seva vida diària. Són un 14,7 % dels joves i adults del món. Ho diu un informe de la Universitat de les Nacions Unides.\n\nSegons l'informe, un terç de la població ha patit talls en el subministrament d'aigua. Una de cada sis persones ha hagut de canviar el que menja perquè no tenia aigua potable suficient.\n\nEl problema és més gran entre les persones amb menys diners: és vuit vegades més freqüent que entre les més riques. L'informe es publica abans de la Conferència de l'ONU sobre l'Aigua, que començarà dimarts a Abu Dhabi.",
-   "paraules": 105,
-   "minuts": 1,
+   "titol": "506 tortugues gegants tornen a Galápagos",
+   "text": "El novembre, 506 tortugues gegants van tornar al seu hàbitat en dues illes de les Galápagos, a l'Equador. Abans havien viscut en centres de cria. Ho ha informat el Parc Nacional Galápagos.\n\nD'aquestes, 87 van tornar a l'illa Española. El parc ho considera un «èxit històric», perquè completa el programa de cria començat el 1965. Les altres 419 van anar a cinc zones de l'illa Isabela.\n\nCada tortuga triga uns cinc anys a estar preparada. Els guardaparcs vigilen la seva alimentació, el seu pes i la seva mida. Abans de ser alliberades, passen una quarantena i una revisió veterinària.\n\nAl centre d'Isabela també han nascut quatre cries.",
    "fonts": [
     {
      "nom": "El País",
-     "enllac": "https://elpais.com/clima-y-medio-ambiente/2026-12-07/la-onu-estima-que-mas-de-900-millones-de-personas-tienen-problemas-para-obtener-agua.html"
+     "enllac": "https://elpais.com/clima-y-medio-ambiente/2026-12-08/mas-de-500-tortugas-gigantes-regresan-a-su-habitat-en-dos-islas-de-las-galapagos.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "informe",
-     "significat": "Document que explica els resultats d'un estudi."
+     "paraula": "quarantena",
+     "significat": "Període d'aïllament per comprovar que un animal està sa."
     },
     {
-     "paraula": "subministrament",
-     "significat": "L'arribada d'aigua, llum o gas a les cases."
+     "paraula": "hàbitat",
+     "significat": "Lloc natural on viu un animal."
     }
    ],
-   "pregunta": "On se celebrarà la Conferència de l'ONU sobre l'Aigua?",
-   "resposta": "A Abu Dhabi.",
+   "pregunta": "Quantes tortugues han tornat a la natura?",
+   "resposta": "506.",
    "quiz": [
     {
-     "pregunta": "Quantes persones tenen problemes amb l'aigua?",
+     "pregunta": "Quantes tortugues van tornar a l'illa Española?",
      "opcions": [
-      "Uns 9 milions",
-      "Uns 909 milions",
-      "Uns 90 milions"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quanta més és la inseguretat hídrica entre els més pobres?",
-     "opcions": [
-      "Dues vegades",
-      "Cap diferència",
-      "Vuit vegades"
+      "506",
+      "419",
+      "87"
      ],
      "correcta": 2
     },
     {
-     "pregunta": "On serà la Conferència de l'ONU sobre l'Aigua?",
+     "pregunta": "Quant temps triga cada tortuga a estar preparada?",
      "opcions": [
-      "A Abu Dhabi",
-      "A Nova York",
-      "A Madrid"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261208-06",
-   "categoria": "medi_ambient",
-   "categoria_nom": "Medi ambient",
-   "ambit": "Món",
-   "titol": "Les llúdrigues tornen als rius de Gal·les",
-   "text": "Les llúdrigues han tornat als rius de Gal·les després de 50 anys. Ho explica Natural Resources Wales, l'organisme públic que cuida el medi ambient al país.\n\nA la primera enquesta, fa cinc dècades, es van trobar senyals d'aquest animal en un 20 % dels llocs revisats. Ara s'han trobat al 93 %. Al riu Taff, a Cardiff, hi ha senyals en un 91 % dels llocs. El 1977 no n'hi havia cap.\n\nLa recuperació s'explica per la protecció legal, la reducció de la contaminació i la conservació de la natura. Els experts avisen que l'enquesta mesura els llocs amb senyals, no el nombre total d'animals.",
-   "paraules": 105,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "BBC",
-     "enllac": "https://www.bbc.com/news/articles/cm5y1vzgd3gdo"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "llúdriga",
-     "significat": "Mamífer que viu prop dels rius i menja peix."
-    },
-    {
-     "paraula": "conservació",
-     "significat": "Cuidar la natura perquè no es perdi."
-    }
-   ],
-   "pregunta": "En quin percentatge de llocs hi ha senyals de llúdrigues ara?",
-   "resposta": "En un 93 %.",
-   "quiz": [
-    {
-     "pregunta": "Quin animal ha tornat als rius de Gal·les?",
-     "opcions": [
-      "El castor",
-      "El llop",
-      "La llúdriga"
+      "Un mes",
+      "Uns vint anys",
+      "Uns cinc anys"
      ],
      "correcta": 2
     },
     {
-     "pregunta": "En quin percentatge de llocs s'han trobat senyals ara?",
+     "pregunta": "Què passa abans d'alliberar-les?",
      "opcions": [
-      "93 %",
-      "20 %",
-      "50 %"
+      "Les canvien d'illa",
+      "Les pesen davant del públic",
+      "Fan una quarantena"
      ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Què ha ajudat l'animal a recuperar-se?",
-     "opcions": [
-      "Més carreteres",
-      "Menys contaminació",
-      "Més pesca"
-     ],
-     "correcta": 1
+     "correcta": 2
     }
-   ]
+   ],
+   "paraules": 107,
+   "minuts": 1
   },
   {
-   "id": "20261208-07",
+   "id": "20261209-06",
    "categoria": "esports",
    "categoria_nom": "Esports",
-   "ambit": "Espanya",
-   "titol": "El Betis guanya 5-6 a l'Atlètic en un partit boig",
-   "text": "El Betis ha guanyat 5-6 a l'Atlètic de Madrid al Metropolitano, en un partit de la Lliga. Feia més de 70 anys que no hi havia un resultat així.\n\nL'Atlètic va guanyar 2-0 i el Betis va remuntar fins al 2-4. Després l'Atlètic va posar-se 5-4. Al final, el Betis va tornar a remuntar. Abde va marcar el sisè gol al minut 100.\n\nPer primera vegada a la història de la Lliga hi va haver deu golejadors diferents en un partit. El Betis és quart, amb 30 punts. L'Atlètic va encaixar sis gols a casa per tercera vegada a la història de la Lliga. El Betis mai havia marcat sis gols fora de casa.",
-   "paraules": 114,
-   "minuts": 1,
+   "ambit": "Catalunya",
+   "titol": "El Barça venç el Manchester City 2-1",
+   "text": "El Barça ha guanyat el Manchester City per 2 a 1 en un partit de la Lliga de Campions. El partit es va jugar dimarts al Camp Nou.\n\nL'equip d'Hansi Flick no va poder comptar amb dos futbolistes importants, Lamine Yamal i Pedri. Tot i això, va trobar solucions per atacar i defensar. Fermín López va marcar un dels gols.\n\nEl City va arribar a empatar el partit, però el Barça va tornar a avançar-se al marcador. L'Ara descriu la victòria com una gran nit europea al Camp Nou contra un rival fort.\n\nSegons l'Ara, la victòria deixa el Barça molt a prop de ser entre els vuit primers de la classificació.",
    "fonts": [
     {
-     "nom": "El País",
-     "enllac": "https://elpais.com/deportes/futbol/2026-12-07/la-tormenta-perfecta-de-11-goles-entre-el-atletico-y-el-betis-que-dejo-registros-historicos.html"
-    },
-    {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/esports/futbol/partit-mes-boig-70-anys-lliga-l-atletic-madrid-cau-5-6-casa_1_5935467.html"
+     "enllac": "https://www.ara.cat/esports/barca/no-queda-espai-pit-mes-orgull-apunts-calent-barca-manchester-city_1_5937004.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "remuntar",
-     "significat": "Passar de perdre a guanyar o empatar."
-    },
-    {
-     "paraula": "golejador",
-     "significat": "Jugador que marca un gol."
+     "paraula": "fase de lligueta",
+     "significat": "Primera etapa d'una competició, on tots els equips juguen entre ells."
     }
    ],
-   "pregunta": "Qui va marcar el sisè gol del Betis?",
-   "resposta": "Abde.",
+   "pregunta": "Quin va ser el resultat del partit?",
+   "resposta": "El Barça va guanyar 2 a 1.",
+   "quiz": [
+    {
+     "pregunta": "Qui és l'entrenador del Barça?",
+     "opcions": [
+      "Pep Guardiola",
+      "Xavi",
+      "Hansi Flick"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "On es va jugar el partit?",
+     "opcions": [
+      "A Manchester",
+      "A Madrid",
+      "Al Camp Nou"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Quins jugadors no hi eren?",
+     "opcions": [
+      "Fermín i Raphinha",
+      "Cap",
+      "Yamal i Pedri"
+     ],
+     "correcta": 2
+    }
+   ],
+   "paraules": 112,
+   "minuts": 1
+  },
+  {
+   "id": "20261209-07",
+   "categoria": "esports",
+   "categoria_nom": "Esports",
+   "ambit": "Catalunya",
+   "titol": "El Barça femení guanya el derbi per 4-1",
+   "text": "El Barça femení ha guanyat el derbi contra l'Espanyol per 4 a 1. El partit es va jugar a l'estadi Johan Cruyff, a Sant Joan Despí.\n\nClaudia Pina va marcar tres gols, un d'ells de penal. El quart gol el va fer Renee van Asten. L'Espanyol va marcar un gol al final amb Ona Baradad.\n\nL'àrbitra va tenir l'ajuda del VAR, el sistema de vídeo que revisa les jugades. Va anul·lar dos gols del Barça per fora de joc. També va xiular un penal després de revisar-lo.\n\nL'entrenador, Pere Romeu, haurà d'esperar unes proves a Patri Guijarro i Aitana Bonmatí, que van acabar amb petites molèsties.",
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/esports/barca-femeni/var-romane-donen-ales-l-espanyol-derbi-resolt-pina_1_5936137.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "VAR",
+     "significat": "Sistema de vídeo que ajuda l'àrbitre a revisar jugades."
+    },
+    {
+     "paraula": "penal",
+     "significat": "Xut des de prop de la porteria després d'una falta a l'àrea."
+    }
+   ],
+   "pregunta": "Quants gols va marcar Claudia Pina?",
+   "resposta": "Tres.",
    "quiz": [
     {
      "pregunta": "Quin va ser el resultat?",
      "opcions": [
-      "Atlètic 5, Betis 6",
-      "Atlètic 6, Betis 5",
-      "Atlètic 2, Betis 4"
+      "2-1",
+      "3-0",
+      "4-1"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Quina ajuda tecnològica va tenir l'àrbitra?",
+     "opcions": [
+      "El VAR",
+      "Cap",
+      "Un drone"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quants golejadors diferents hi va haver?",
+     "pregunta": "Per què faran proves a dues jugadores?",
      "opcions": [
-      "Cinc",
-      "Deu",
-      "Set"
+      "Per un cop de cap",
+      "Per un error",
+      "Per petites molèsties"
+     ],
+     "correcta": 2
+    }
+   ],
+   "paraules": 106,
+   "minuts": 1
+  },
+  {
+   "id": "20261209-08",
+   "categoria": "successos",
+   "categoria_nom": "Successos",
+   "ambit": "Món",
+   "titol": "Rescat de nou bisons atrapats en un pantà",
+   "text": "Nou bisons europeus van quedar atrapats en un pantà d'un bosc de Miroslawiec, a l'oest de Polònia. Les imatges mostren els caps dels animals sobresortint del fang.\n\nBiòlegs, bombers i serveis forestals van treballar per alliberar-los. El pes dels animals ho va complicar: els mascles poden arribar a 900 quilos. Amb cordes i cabrestants, els equips van aconseguir treure'ls un a un en unes tres hores.\n\nEl bisó europeu és el mamífer salvatge terrestre més pesat d'Europa. A Polònia en viuen ara més de 3.000. A principis del segle XX, la població salvatge del país va desaparèixer, però es va recuperar amb tasques de conservació.",
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/sucesos/20261208/11703304/espectacular-rescate-nueve-bisontes-europeos-atrapados-pantano-polonia.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "cabrestant",
+     "significat": "Màquina amb un cable que serveix per estirar coses molt pesades."
+    },
+    {
+     "paraula": "conservació",
+     "significat": "Cura per protegir una espècie."
+    }
+   ],
+   "pregunta": "Quant van trigar a rescatar els bisons?",
+   "resposta": "Unes tres hores.",
+   "quiz": [
+    {
+     "pregunta": "Quants bisons van quedar atrapats?",
+     "opcions": [
+      "Tres",
+      "Vint",
+      "Nou"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "On va passar?",
+     "opcions": [
+      "A l'oest de Polònia",
+      "A Alemanya",
+      "Al sud de França"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Per què va ser difícil el rescat?",
+     "opcions": [
+      "Per la foscor",
+      "Per la nevada",
+      "Pel gran pes dels animals"
+     ],
+     "correcta": 2
+    }
+   ],
+   "paraules": 105,
+   "minuts": 1
+  },
+  {
+   "id": "20261209-09",
+   "categoria": "successos",
+   "categoria_nom": "Successos",
+   "ambit": "Catalunya",
+   "titol": "Barcelona té 4.677 pisos amb molta gent",
+   "text": "Barcelona té 4.677 habitatges on hi ha empadronades nou persones o més. Ho indica l'Anuari Estadístic de la ciutat, publicat dimarts. Les dades són de l'1 de gener de 2026.\n\nL'anuari explica que el districte amb més pisos així és Ciutat Vella, amb 726. Després hi ha l'Eixample, amb 684. Les xifres no inclouen les persones que viuen en un pis sense estar empadronades.\n\nL'anuari també mostra que 218.433 barcelonins viuen sols. L'estructura de pis més habitual té dues persones adultes o més.\n\nEl 2025 van néixer 11.021 nadons a la ciutat, la xifra més baixa des del 1900, deixant de banda el 1939.",
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/societat/barcelona/barcelona-4-600-habitatges-nou-mes-persones-empadronades_1_5936633.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "empadronat",
+     "significat": "Inscrit oficialment com a veí d'un lloc."
+    },
+    {
+     "paraula": "anuari",
+     "significat": "Llibre que recull dades d'un any."
+    }
+   ],
+   "pregunta": "Quants nadons van néixer a Barcelona el 2025?",
+   "resposta": "11.021.",
+   "quiz": [
+    {
+     "pregunta": "Quin districte té més pisos amb nou persones o més?",
+     "opcions": [
+      "Sarrià",
+      "Ciutat Vella",
+      "Les Corts"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "En quina posició és ara el Betis?",
+     "pregunta": "Quants barcelonins viuen sols?",
      "opcions": [
-      "Primer",
-      "Desè",
-      "Quart"
+      "11.021",
+      "4.677",
+      "218.433"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Què té de especial la xifra de naixements?",
+     "opcions": [
+      "És igual que l'any passat",
+      "És la més alta",
+      "És la més baixa des del 1900"
      ],
      "correcta": 2
     }
-   ]
-  },
-  {
-   "id": "20261208-08",
-   "categoria": "esports",
-   "categoria_nom": "Esports",
-   "ambit": "Catalunya",
-   "titol": "El Barça rep el Manchester City a la Champions",
-   "text": "El Barça juga aquest dimarts a les nou del vespre contra el Manchester City al Camp Nou. És la sisena jornada de la fase de lliga de la Champions League.\n\nEl Barça, entrenat per Hansi Flick, és quart amb 12 punts. Ha guanyat quatre partits i n'ha perdut un. Arriba després de golejar el Celta per 4-1 a la Lliga. Raphinha hi va marcar dos gols.\n\nEl City, entrenat per Enzo Maresca, és vuitè amb 10 punts. Si guanya, pot passar per davant del Barça. L'equip anglès té el davanter Haaland. La Vanguardia explica que el Barça marca quatre gols de mitjana per partit.",
+   ],
    "paraules": 104,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/esports/barca/barca-manchester-city-champions-2026-2027_1_5935689.html"
-    },
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/deportes/fc-barcelona/20261208/11702860/barca-city-dos-purasangres-frente-frente.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "fase de lliga",
-     "significat": "La primera part de la Champions, on tots els equips juguen diversos partits."
-    },
-    {
-     "paraula": "davanter",
-     "significat": "Jugador que sobretot ataca i marca gols."
-    }
-   ],
-   "pregunta": "Quants punts té el Barça?",
-   "resposta": "12 punts.",
-   "quiz": [
-    {
-     "pregunta": "Contra quin equip juga el Barça?",
-     "opcions": [
-      "Celta",
-      "Manchester City",
-      "Betis"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "A quina hora és el partit?",
-     "opcions": [
-      "A les sis de la tarda",
-      "A migdia",
-      "A les nou del vespre"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Què passaria si el City guanyés?",
-     "opcions": [
-      "Passaria per davant del Barça",
-      "Seria campió",
-      "Seria eliminat"
-     ],
-     "correcta": 0
-    }
-   ]
+   "minuts": 1
   },
   {
-   "id": "20261208-09",
-   "categoria": "successos",
-   "categoria_nom": "Successos",
-   "ambit": "Catalunya",
-   "titol": "Els Bombers rescaten un jove d'un pou al Baix Camp",
-   "text": "Els Bombers de la Generalitat han rescatat un jove que havia caigut en un pou a l'Hospitalet de l'Infant, al Baix Camp. Va passar aquest dilluns.\n\nEl jove era amb uns amics prop de l'antiga estació de tren. Va caure dins d'una cisterna i va baixar uns deu metres. Es va quedar encallat en uns tubs metàl·lics i no va arribar a l'aigua.\n\nL'avís es va rebre a les 11.09 hores. Els Bombers el van rescatar. El Servei d'Emergències Mèdiques el va portar a l'Hospital Joan XXIII de Tarragona. Té fractures i el seu estat és greu. El jove va caure per una obertura d'un metre i mig de diàmetre. El pou tenia més de disset metres de profunditat.",
-   "paraules": 119,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/successos/bombers-rescaten-jove-caigut-pou-l-hospitalet-l-infant_25_5936300.html"
-    },
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/sucesos/20261207/11702791/herido-grave-adolescente-caer-pozo-diez-metros-hospitalet-infant.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "cisterna",
-     "significat": "Dipòsit gran on es guarda aigua."
-    },
-    {
-     "paraula": "encallat",
-     "significat": "Que s'ha quedat atrapat i no es pot moure."
-    }
-   ],
-   "pregunta": "A quin hospital el van portar?",
-   "resposta": "A l'Hospital Joan XXIII de Tarragona.",
-   "quiz": [
-    {
-     "pregunta": "Qui va rescatar el jove?",
-     "opcions": [
-      "Els Mossos",
-      "La Guàrdia Civil",
-      "Els Bombers"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Quants metres va caure aproximadament?",
-     "opcions": [
-      "Deu",
-      "Dos",
-      "Cinquanta"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Per què no va arribar a l'aigua?",
-     "opcions": [
-      "El pou era buit",
-      "Es va quedar encallat en uns tubs",
-      "Va saltar"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261208-10",
-   "categoria": "successos",
-   "categoria_nom": "Successos",
-   "ambit": "Catalunya",
-   "titol": "Denunciats dos conductors per anar a 180 i 190 km/h",
-   "text": "Els Mossos d'Esquadra han denunciat dos conductors per anar molt ràpid a la carretera L-313, a Lleida. Tenen 43 i 46 anys. Els van denunciar dimecres i dijous, i ho han explicat aquest dilluns.\n\nEl primer cas va ser en un control de velocitat a Oliola. L'home anava a 180 quilòmetres per hora. És el doble de la velocitat màxima permesa en aquesta carretera.\n\nEl segon conductor anava a 190 quilòmetres per hora a Torrefeta i Florejacs. Els Mossos els acusen d'un delicte contra la seguretat viària. Els Mossos han explicat els fets en un comunicat. Els dos casos van passar en punts diferents de la mateixa carretera.",
-   "paraules": 108,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/sucesos/20261207/11702726/denunciados-dos-conductores-43-46-anos-190-180-km-h-carreteras-lleida.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "denunciar",
-     "significat": "Avisar la justícia que algú ha fet una cosa il·legal."
-    },
-    {
-     "paraula": "seguretat viària",
-     "significat": "Les normes per evitar accidents a la carretera."
-    }
-   ],
-   "pregunta": "A quina velocitat anava el segon conductor?",
-   "resposta": "A 190 quilòmetres per hora.",
-   "quiz": [
-    {
-     "pregunta": "Qui ha denunciat els conductors?",
-     "opcions": [
-      "Els Mossos d'Esquadra",
-      "Els Bombers",
-      "Els jutges"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "A quina velocitat anava el primer conductor?",
-     "opcions": [
-      "120 km/h",
-      "180 km/h",
-      "90 km/h"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "En quina carretera va passar?",
-     "opcions": [
-      "AP-7",
-      "C-32",
-      "L-313"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261208-11",
+   "id": "20261209-10",
    "categoria": "ciencia",
    "categoria_nom": "Ciència i tecnologia",
    "ambit": "Món",
    "titol": "El telescopi Roman mostra les seves primeres imatges",
-   "text": "La NASA ha presentat aquest dilluns les primeres imatges del telescopi espacial Nancy Grace Roman. Va ser llançat fa només tres mesos.\n\nLa seva càmera veu entre 100 i 200 vegades més cel que el telescopi Hubble en una sola foto. A més, pot fer mapes del cel més de mil vegades més de pressa. Una imatge de la nebulosa de Carina mostra 2,5 milions d'estrelles.\n\nEl telescopi ha de cartografiar més de mil milions de galàxies. Així els científics volen entendre millor la matèria fosca i l'energia fosca, dos grans misteris de l'univers. El telescopi també va fotografiar durant un dia el centre de la Gran Núvol de Magalhães, una galàxia veïna a uns 163.000 anys llum.",
-   "paraules": 118,
-   "minuts": 1,
+   "text": "La NASA ha publicat les primeres imatges del telescopi espacial Nancy Grace Roman. Una d'elles és un mosaic amb 300 milions d'estrelles de la Via Làctia.\n\nEl mirall de Roman fa 2,4 metres, igual que el del Hubble. La diferència és que la seva càmera infraroja abasta un camp de visió almenys cent vegades més gran. Pot cartografiar el cel més de mil vegades més ràpid.\n\nServirà per buscar planetes i estudiar la matèria fosca i l'energia fosca, que encara no es comprenen bé.\n\nEl telescopi tornarà moltes vegades a les mateixes zones. Així podrà detectar canvis de brillantor i explosions d'estrelles, com si fes «pel·lícules còsmiques».",
    "fonts": [
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/ciencia/2026-12-07/la-nasa-abre-una-ventana-a-los-grandes-enigmas-del-universo-primeras-imagenes-del-telescopio-nancy-grace-roman.html"
-    },
     {
      "nom": "La Vanguardia",
      "enllac": "https://www.lavanguardia.com/ciencia/20261207/11702948/telescopio-espacial-nancy-grace-roman-muestra-primeras-imagenes-universo.html"
@@ -617,224 +526,210 @@
    ],
    "glossari": [
     {
-     "paraula": "nebulosa",
-     "significat": "Gran núvol de gas i pols de l'espai."
+     "paraula": "matèria fosca",
+     "significat": "Matèria invisible, però amb gravetat, que ajuda a formar galàxies."
     },
     {
-     "paraula": "galàxia",
-     "significat": "Grup enorme d'estrelles, gas i pols."
+     "paraula": "infraroja",
+     "significat": "Llum que els ulls no veuen."
     }
    ],
-   "pregunta": "Quantes estrelles mostra la imatge de la nebulosa de Carina?",
-   "resposta": "2,5 milions.",
+   "pregunta": "Quantes estrelles té el mosaic de la Via Làctia?",
+   "resposta": "300 milions.",
    "quiz": [
     {
-     "pregunta": "Qui ha presentat les imatges?",
+     "pregunta": "Quina institució ha publicat les imatges?",
      "opcions": [
-      "L'ONU",
+      "El CERN",
       "La NASA",
-      "Hubble"
+      "L'ONU"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quant cel veu més que Hubble en una foto?",
+     "pregunta": "Quin mida té el mirall del Roman?",
      "opcions": [
-      "El mateix",
-      "Dues vegades",
-      "100 a 200 vegades"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Per què volen mapar galàxies?",
-     "opcions": [
-      "Per entendre la matèria i energia fosques",
-      "Per trobar aigua",
-      "Per anar a Mart"
+      "2,4 metres",
+      "10 metres",
+      "50 centímetres"
      ],
      "correcta": 0
+    },
+    {
+     "pregunta": "Per què tornarà a les mateixes zones?",
+     "opcions": [
+      "Per estalviar energia",
+      "Per fer-se selfies",
+      "Per detectar canvis de brillantor"
+     ],
+     "correcta": 2
     }
-   ]
+   ],
+   "paraules": 107,
+   "minuts": 1
   },
   {
-   "id": "20261208-12",
+   "id": "20261209-11",
    "categoria": "ciencia",
    "categoria_nom": "Ciència i tecnologia",
-   "ambit": "Món",
-   "titol": "El Regne Unit prohibirà xarxes socials als menors de 16",
-   "text": "El Regne Unit prohibirà les xarxes socials als menors de 16 anys a partir del maig. Ho ha anunciat el govern britànic.\n\nEl ministeri de Cultura espera que la prohibició inclogui YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Discord, Twitch, Pinterest i Threads. El govern calcula que uns 200 serveis poden quedar afectats.\n\nNo hi entren els videojocs, les plataformes de música, els diaris ni les aplicacions de missatges com WhatsApp. Les empreses han de comprovar abans de final d'abril si els afecta. El primer ministre, Andy Burnham, diu que les empreses han de ser responsables de la seguretat dels nens.",
-   "paraules": 101,
-   "minuts": 1,
+   "ambit": "Catalunya",
+   "titol": "Un estudi del Clínic podria evitar quimioteràpia",
+   "text": "Un assaig clínic internacional, liderat per l'hospital Clínic de Barcelona, ha obtingut resultats preliminars sobre el càncer de mama. Més de la meitat de les dones amb un tipus freqüent d'aquest càncer podrien evitar la quimioteràpia.\n\nPrimer reben sis mesos de tractament amb fàrmacs abans de la cirurgia. Aquest tractament redueix el tumor i en canvia les característiques. Després, un test genòmic permet decidir qui necessita quimioteràpia.\n\nSegons Aleix Prat, codirector de la recerca, a Espanya més de 3.000 dones l'any no la necessitarien.\n\nL'estudi encara no ha acabat. Els resultats es van presentar al Simposi de Càncer de Mama de San Antonio i a la revista Nature Medicine.",
    "fonts": [
-    {
-     "nom": "BBC",
-     "enllac": "https://www.bbc.com/news/articles/c6ly59eq830po"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "prohibició",
-     "significat": "Una norma que no deixa fer una cosa."
-    },
-    {
-     "paraula": "plataforma",
-     "significat": "Web o aplicació on els usuaris veuen o comparteixen contingut."
-    }
-   ],
-   "pregunta": "A partir de quan serà la prohibició?",
-   "resposta": "A partir del maig.",
-   "quiz": [
-    {
-     "pregunta": "A qui afecta la prohibició?",
-     "opcions": [
-      "Als majors de 30",
-      "A tothom",
-      "Als menors de 16 anys"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Quina aplicació NO hi entra?",
-     "opcions": [
-      "WhatsApp",
-      "TikTok",
-      "Instagram"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Fins quan han de comprovar les empreses si els afecta?",
-     "opcions": [
-      "Final de juny",
-      "Final d'abril",
-      "Demà"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261208-13",
-   "categoria": "cultura",
-   "categoria_nom": "Cultura",
-   "ambit": "Espanya",
-   "titol": "'La bola negra' aconsegueix set nominacions als Globus d'Or",
-   "text": "La pel·lícula espanyola 'La bola negra' ha aconseguit set nominacions als Globus d'Or de 2027. És la segona més nominada, igual que 'La invitación'. Només la supera 'La odisea', amb nou.\n\nLa pel·lícula, dels directors Javier Calvo i Javier Ambrossi, aspira a millor pel·lícula dramàtica, pel·lícula de parla no anglesa, direcció, guió i banda sonora. També té nominacions el músic Guitarricadelafuente, com a actor de repartiment i per una cançó.\n\nDe les sis candidates a millor pel·lícula dramàtica, cinc no són de Hollywood. Guitarricadelafuente té 29 anys. La música de la pel·lícula és de Raül Refree. La història es basa en l'obra de teatre 'La piedra oscura', d'Alberto Conejero.",
-   "paraules": 109,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/us/entretenimiento/2026-12-07/nominaciones-a-los-globos-de-oro-2027.html"
-    },
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/cultura/20261207/11702754/nominaciones-la-bola-negra-javis-globos-de-oro-2027.html"
+     "enllac": "https://www.lavanguardia.com/ciencia/20261209/11703201/analisis-genomico-evitar-quimioterapia-mujeres-cancer-mama.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "nominació",
-     "significat": "Quan una obra o una persona entra entre les candidates a un premi."
+     "paraula": "assaig clínic",
+     "significat": "Estudi científic amb pacients per provar un tractament."
     },
     {
-     "paraula": "banda sonora",
-     "significat": "La música d'una pel·lícula."
+     "paraula": "test genòmic",
+     "significat": "Anàlisi dels gens d'un tumor."
     }
    ],
-   "pregunta": "Quantes nominacions té 'La bola negra'?",
-   "resposta": "Set.",
+   "pregunta": "Quin hospital lidera l'estudi?",
+   "resposta": "L'hospital Clínic de Barcelona.",
    "quiz": [
     {
-     "pregunta": "Quantes nominacions té 'La bola negra'?",
+     "pregunta": "Quant dura el tractament previ?",
      "opcions": [
-      "Set",
-      "Nou",
-      "Dues"
+      "Sis mesos",
+      "Dos anys",
+      "Una setmana"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quina pel·lícula té més nominacions, amb nou?",
+     "pregunta": "Quantes dones podrien evitar la quimioteràpia a Espanya?",
      "opcions": [
-      "La invitación",
-      "La odisea",
-      "La bola negra"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quants directors tenen 'La bola negra'?",
-     "opcions": [
-      "Un",
+      "Més de 3.000 l'any",
       "Tres",
-      "Dos: Calvo i Ambrossi"
+      "Cap"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Què permet decidir el test genòmic?",
+     "opcions": [
+      "L'edat del pacient",
+      "Quin hospital triar",
+      "Qui necessita quimioteràpia"
      ],
      "correcta": 2
     }
-   ]
+   ],
+   "paraules": 109,
+   "minuts": 1
   },
   {
-   "id": "20261208-14",
+   "id": "20261209-12",
    "categoria": "cultura",
    "categoria_nom": "Cultura",
    "ambit": "Món",
-   "titol": "Notre-Dame estrena sis vitralls nous i polèmics",
-   "text": "La catedral de Notre-Dame, a París, ha estrenat sis vitralls nous. El president francès, Emmanuel Macron, i l'arquebisbe de París els han presentat aquest dilluns.\n\nMiden set metres d'alçada per quatre d'amplada. Els ha dissenyat l'artista Claire Tabouret. Representen versets de la Bíblia sobre la Pentecosta. Substitueixen vitralls de 1864 que no es van malmetre amb l'incendi del 2019.\n\nHi ha debat. Uns volien conservar els antics, i han recollit 350.000 signatures i han fet dues denúncies. Altres volien afegir un element de l'època actual. Els antics aniran provisionalment a altres edificis fins que decideixin els tribunals. En total, Notre-Dame té 120 vitralls. El canvi costa més del previst: es van pressupostar quatre milions d'euros i podrien ser set o més.",
-   "paraules": 121,
-   "minuts": 1,
+   "titol": "Mor Frank Miller, dibuixant de còmics",
+   "text": "L'autor de còmics Frank Miller ha mort als 69 anys. La notícia es va fer pública dimarts, però va morir diumenge, segons el comunicat del seu representant.\n\nMiller va néixer el 1957 a Maryland, als Estats Units. Va escriure i dibuixar històries de Batman i Daredevil. També va crear 300 i Sin City, que després es van adaptar al cinema.\n\nEl director Christopher Nolan va explicar que es va inspirar en dues obres de Miller per a la seva trilogia de Batman.\n\nEl juliol havia publicat la seva autobiografia i preparava un nou còmic de Sin City. La seva família demana donacions a la Hero Initiative i a Central Park Conservancy.",
    "fonts": [
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/cultura/20261207/11702799/macron-desvela-seis-polemicos-vitrales-contemporaneos-notre-dame.html"
-    },
-    {
-     "nom": "BBC",
-     "enllac": "https://www.bbc.com/news/articles/cmd71jr7p5qzo"
+     "enllac": "https://www.lavanguardia.com/cultura/20261208/11703319/muere-leyenda-comic-frank-miller-69-anos.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "vitrall",
-     "significat": "Finestra feta amb vidres de colors."
-    },
-    {
-     "paraula": "signatura",
-     "significat": "El nom escrit d'una persona per donar suport a una petició."
+     "paraula": "autobiografia",
+     "significat": "Llibre on algú explica la seva pròpia vida."
     }
    ],
-   "pregunta": "Qui ha dissenyat els vitralls nous?",
-   "resposta": "L'artista Claire Tabouret.",
+   "pregunta": "Quines obres va crear Miller?",
+   "resposta": "300 i Sin City.",
    "quiz": [
     {
-     "pregunta": "Quants vitralls nous s'han estrenat?",
+     "pregunta": "Quants anys tenia Frank Miller?",
      "opcions": [
-      "Cent vint",
-      "Sis",
-      "Dos"
+      "85",
+      "69",
+      "50"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quantes signatures han recollit els que s'hi oposen?",
+     "pregunta": "Quin director es va inspirar en la seva obra?",
      "opcions": [
-      "10.000",
-      "1.000",
-      "350.000"
+      "Tim Burton",
+      "Steven Spielberg",
+      "Christopher Nolan"
      ],
      "correcta": 2
     },
     {
-     "pregunta": "On aniran els vitralls antics?",
+     "pregunta": "Què demana la família en lloc de flors?",
      "opcions": [
-      "A altres edificis, de moment",
-      "Es destruiran",
-      "Al Louvre"
+      "Cap cosa",
+      "Cartes",
+      "Donacions a dues entitats"
+     ],
+     "correcta": 2
+    }
+   ],
+   "paraules": 111,
+   "minuts": 1
+  },
+  {
+   "id": "20261209-13",
+   "categoria": "cultura",
+   "categoria_nom": "Cultura",
+   "ambit": "Catalunya",
+   "titol": "El Manga Barcelona bat el rècord amb 170.000 visites",
+   "text": "El saló Manga Barcelona ha tancat la seva 32a edició amb 170.000 visites. És un nou rècord d'assistència. Es va fer a Fira Gran Via, a l'Hospitalet de Llobregat.\n\nEls quatre dies, des de dissabte fins a avui, van tenir totes les entrades venudes. Cada dia, cap a les dues, es posaven a la venda unes quantes entrades més, quan ja marxaven alguns visitants.\n\nSegons Meritxell Puig, directora de Ficomic, el públic més nombrós són les famílies. També hi van molts joves d'entre 12 i 27 anys.\n\nÉs el segon saló de còmic més gran fora del Japó, només per darrere del de París. Durant els pròxims dos o tres anys continuarà a la mateixa seu.",
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/cultura/20261208/11703309/salon-manga-barcelona-2026-nuevo-record-asistentes.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "rècord",
+     "significat": "La xifra més alta que s'ha aconseguit mai."
+    }
+   ],
+   "pregunta": "Quantes visites va tenir el saló?",
+   "resposta": "170.000.",
+   "quiz": [
+    {
+     "pregunta": "On es fa el Manga Barcelona?",
+     "opcions": [
+      "A Montjuïc",
+      "A Fira Gran Via",
+      "Al Camp Nou"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quin públic hi va més?",
+     "opcions": [
+      "Les famílies",
+      "Els turistes",
+      "Els professors"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quina posició ocupa entre els salons fora del Japó?",
+     "opcions": [
+      "La segona",
+      "La desena",
+      "La primera"
      ],
      "correcta": 0
     }
-   ]
+   ],
+   "paraules": 116,
+   "minuts": 1
   }
  ]
 }
