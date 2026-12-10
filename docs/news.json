@@ -1,735 +1,820 @@
 {
- "data": "2026-12-09",
- "actualitzat": "2026-12-09T08:00:00+01:00",
+ "data": "2026-12-10",
+ "actualitzat": "2026-12-10T07:00:00+01:00",
  "histories": [
   {
-   "id": "20261209-01",
+   "id": "20261210-01",
    "categoria": "politica",
    "categoria_nom": "Política",
    "ambit": "Espanya",
-   "titol": "Què pot fer un Govern en funcions?",
-   "text": "Després de les eleccions del 29 de novembre, el Govern de Pedro Sánchez continua en funcions. Això vol dir que governa fins que el nou president, Alberto Núñez Feijóo, prengui possessió.\n\nEl PP ha publicat un document amb 93 peticions per al traspàs de poders. Demana, per exemple, que no es facin nomenaments ni indults mentre duri aquesta etapa.\n\nLa llei de 1997 diu que un Govern en funcions només pot tramitar els afers ordinaris. No pot aprovar pressupostos ni enviar projectes de llei a les Corts. La Constitució, però, no posa límits concrets.\n\nSánchez i Feijóo han acordat reunir-se aviat per parlar del traspàs.",
+   "titol": "El Congrés reprèn el lliurament d'acreditacions als diputats",
+   "text": "El Congrés dels Diputats reprèn aquest dijous el lliurament de credencials als diputats electes. Dimecres es va haver de suspendre unes hores després d'obrir-se el tràmit.\n\nVox havia presentat recursos davant les juntes electorals provincials contra el vot dels espanyols que viuen a l'estranger. Aquests recursos impedien completar la proclamació oficial dels electes en algunes circumscripcions. Vox considera \"desproporcionat i injustificat\" l'augment del suport al PSOE en aquest vot.\n\nReobrir el tràmit permet mantenir el calendari: les noves Corts s'han de constituir el 23 de desembre. PP i Vox diuen que negocien un acord de govern i que impulsaran una comissió d'investigació sobre les garanties del sistema electoral.",
+   "paraules": 108,
+   "minuts": 1,
    "fonts": [
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/politica/20261208/11703219/que-gobierno-funciones.html"
+     "enllac": "https://www.lavanguardia.com/politica/20261210/11704424/recurso-vox-paraliza-proclamacion-diputados-senadores.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "en funcions",
-     "significat": "Que governa només temporalment, fins que n'hi ha un de nou."
+     "paraula": "Credencial",
+     "significat": "Document que acredita oficialment que algú ha estat elegit."
     },
     {
-     "paraula": "indult",
-     "significat": "Perdó que el Govern dona a algú condemnat per una pena."
+     "paraula": "Escrutini",
+     "significat": "Recompte dels vots d'unes eleccions."
     }
    ],
-   "pregunta": "Quantes peticions conté el document del PP?",
-   "resposta": "93.",
+   "pregunta": "Quan s'han de constituir les noves Corts?",
+   "resposta": "El 23 de desembre.",
    "quiz": [
     {
-     "pregunta": "Què fa un Govern en funcions?",
+     "pregunta": "Què reprèn el Congrés aquest dijous?",
      "opcions": [
-      "Tramita els afers ordinaris",
-      "Aprova els pressupostos",
-      "Convoca un referèndum"
+      "El lliurament de credencials",
+      "Les votacions de lleis",
+      "El recompte de vots"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quin dia van ser les eleccions?",
+     "pregunta": "Qui va presentar els recursos?",
      "opcions": [
-      "El 29 de novembre",
-      "El 6 de desembre",
-      "El 8 de gener"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Què han acordat Sánchez i Feijóo?",
-     "opcions": [
-      "Convocar eleccions noves",
-      "Reunir-se per al traspàs",
-      "Aprovar un indult"
+      "El PSOE",
+      "Vox",
+      "El PP"
      ],
      "correcta": 1
+    },
+    {
+     "pregunta": "Per què es van suspendre els tràmits dimecres?",
+     "opcions": [
+      "Per una vaga",
+      "Per la falta de diputats",
+      "Pels recursos sobre el vot a l'estranger"
+     ],
+     "correcta": 2
     }
-   ],
-   "paraules": 105,
-   "minuts": 1
+   ]
   },
   {
-   "id": "20261209-02",
+   "id": "20261210-02",
    "categoria": "politica",
    "categoria_nom": "Política",
-   "ambit": "Espanya",
-   "titol": "Dos ministres deixen la política activa",
-   "text": "El ministre de l'Interior en funcions, Fernando Grande-Marlaska, no recollirà l'acta de diputat. Tenia el número cinc de la llista socialista per Madrid.\n\nMarlaska, de 64 anys, demanarà tornar a la carrera judicial. De moment no podrà recuperar la seva plaça a l'Audiència Nacional, perquè una reforma de la llei de 2024 limita aquests canvis entre política i judicatura.\n\nEl vicepresident primer en funcions, Carlos Cuerpo, es prendrà un descans quan acabi el traspàs de poders. Vol dedicar-se a la seva família.\n\nLa ministra de Defensa, Margarita Robles, sí que prendrà possessió com a diputada. Era la primera de la llista socialista per Madrid després de la renúncia de Sánchez.",
+   "ambit": "Catalunya",
+   "titol": "El PP català proposa dos pactes al president Illa",
+   "text": "El PP de Catalunya ha reunit la seva junta directiva per analitzar els resultats del 29-N i plantejar la seva estratègia per a la nova etapa.\n\nEl president del partit, Alejandro Fernández, ha proposat a Salvador Illa dos acords. El primer és millorar Rodalies, sobretot la puntualitat. El segon és pactar un nou finançament autonòmic amb totes les comunitats.\n\nFernández ha afirmat que en els vuit anys de govern de Pedro Sánchez el servei de tren ha anat a pitjor i que en finançament \"no s'ha aconseguit res\". També ha enumerat qüestions que el PP vol canviar respecte de les polítiques de Sánchez, Illa i els seus socis.\n\nAquesta proposta continua la que va fer dimecres passat a la sessió de control del Parlament.",
+   "paraules": 124,
+   "minuts": 1,
    "fonts": [
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/politica/20261208/11702891/marlaska-cuerpo-abandonan-politica-robles-recogera-acta-diputada.html"
+     "enllac": "https://www.lavanguardia.com/politica/20261209/11704395/pp-catalan-ofrece-illa-llegar-pactos-sobre-rodalies-financiacion-autonomica.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "acta de diputat",
-     "significat": "El document que dona dret a seure al Congrés."
-    }
-   ],
-   "pregunta": "Què farà Carlos Cuerpo quan acabi el traspàs?",
-   "resposta": "Es prendrà un descans per dedicar-se a la família.",
-   "quiz": [
-    {
-     "pregunta": "Quin càrrec té Marlaska?",
-     "opcions": [
-      "President del Suprem",
-      "Ministre de l'Interior",
-      "Ministre de Defensa"
-     ],
-     "correcta": 1
+     "paraula": "Rodalies",
+     "significat": "Servei de trens de rodalia a Catalunya."
     },
     {
-     "pregunta": "Quants anys té Marlaska?",
+     "paraula": "Finançament autonòmic",
+     "significat": "Diners que l'Estat reparteix entre les comunitats autònomes."
+    }
+   ],
+   "pregunta": "Quins dos pactes proposa el PP a Illa?",
+   "resposta": "Sobre Rodalies i sobre el finançament autonòmic.",
+   "quiz": [
+    {
+     "pregunta": "Qui ha fet la proposta?",
      "opcions": [
-      "64",
-      "59",
-      "70"
+      "Alejandro Fernández",
+      "Pedro Sánchez",
+      "Salvador Illa"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Per què no tornarà a l'Audiència Nacional?",
+     "pregunta": "Quants acords proposa?",
      "opcions": [
-      "No ho vol",
-      "La plaça ja no existeix",
-      "Una reforma de la llei ho limita"
+      "Un",
+      "Dos",
+      "Cinc"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quin aspecte de Rodalies vol millorar?",
+     "opcions": [
+      "El preu",
+      "Els horaris de nit",
+      "La puntualitat"
      ],
      "correcta": 2
     }
-   ],
-   "paraules": 110,
-   "minuts": 1
+   ]
   },
   {
-   "id": "20261209-03",
+   "id": "20261210-03",
    "categoria": "economia",
    "categoria_nom": "Economia",
    "ambit": "Món",
-   "titol": "Europa vigila més Amazon i Microsoft al núvol",
-   "text": "La Comissió Europea ha decidit aplicar les normes més estrictes als serveis al núvol d'Amazon i Microsoft. Són Amazon Web Services i Azure.\n\nEl núvol són ordinadors potents que guarden dades i programes a través d'internet. Segons Brussel·les, aquestes dues empreses controlen aproximadament el 60% del mercat europeu.\n\nTindran sis mesos per complir la llei de mercats digitals. No podran, per exemple, posar sancions als clients que vulguin canviar de proveïdor.\n\nLa vicepresidenta Teresa Ribera diu que vol que els clients puguin triar lliurement. Microsoft respon que la decisió ignora el poder de Google Cloud. Amazon també havia avisat al juny que prendria mesures per defensar-se.",
+   "titol": "La Fed dels EUA torna a pujar els tipus d'interès",
+   "text": "La Reserva Federal (Fed), el banc central dels Estats Units, ha pujat els tipus d'interès fins a una forquilla del 4,00-4,25%. És el segon augment en tres mesos i es va decidir per unanimitat.\n\nEl president dels Estats Units, Donald Trump, havia demanat un \"retall gran\" dels tipus i havia dit que \"no hi ha inflació\". Les dades indiquen que la inflació als Estats Units és del 3,8% en un any, la més alta en tres anys. Fa 68 mesos seguits que supera el 2%.\n\nEl president de la Fed, Kevin Warsh, ha dit que la inflació continua sent elevada. Les previsions del comitè apunten a noves pujades el 2027, fins a una forquilla del 4,75-5%.",
+   "paraules": 116,
+   "minuts": 1,
    "fonts": [
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/economia/20261208/11703277/nubes-amazon-microsoft-someteran-reglas-antimonopolio-mas-estrictas-ue.html"
-    },
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/economia/tecnologia/brussel-aplica-controls-mercat-mes-estrictes-als-serveis-nuvol-d-amazon-microsoft_1_5936564.html"
+     "enllac": "https://www.lavanguardia.com/economia/20261209/11704415/reserva-federal-desoye-presiones-trump-sube-tipos-interes.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "núvol",
-     "significat": "Servei d'internet per guardar dades i programes fora del teu ordinador."
+     "paraula": "Tipus d'interès",
+     "significat": "Preu que es paga per demanar diners prestats."
     },
     {
-     "paraula": "proveïdor",
-     "significat": "Empresa que ofereix un servei."
+     "paraula": "Inflació",
+     "significat": "Pujada general dels preus."
     }
    ],
-   "pregunta": "Quant de temps tenen Amazon i Microsoft per complir les normes?",
-   "resposta": "Sis mesos.",
+   "pregunta": "Quina és la inflació als Estats Units en un any?",
+   "resposta": "El 3,8%.",
    "quiz": [
     {
-     "pregunta": "Quines empreses afecta la decisió?",
+     "pregunta": "Què ha fet la Fed?",
      "opcions": [
-      "Amazon i Microsoft",
-      "Tesla i SpaceX",
-      "Apple i Google"
+      "Ha baixat els tipus",
+      "Ha pujat els tipus",
+      "Ha deixat els tipus igual"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quina és la inflació anual als Estats Units?",
+     "opcions": [
+      "El 3,8%",
+      "El 2%",
+      "El 4,25%"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quin percentatge del mercat europeu controlen?",
+     "pregunta": "Què preveuen per al 2027?",
      "opcions": [
-      "90%",
-      "60%",
-      "20%"
+      "Que els preus baixin",
+      "Que no hi hagi canvis",
+      "Noves pujades dels tipus"
      ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Què no podran fer amb els clients?",
-     "opcions": [
-      "Cobrar-los res",
-      "Sancionar-los si volen marxar",
-      "Guardar-los dades"
-     ],
-     "correcta": 1
+     "correcta": 2
     }
-   ],
-   "paraules": 106,
-   "minuts": 1
+   ]
   },
   {
-   "id": "20261209-04",
+   "id": "20261210-04",
    "categoria": "economia",
    "categoria_nom": "Economia",
-   "ambit": "Món",
-   "titol": "Tesla i SpaceX abandonen la fusió",
-   "text": "Tesla i SpaceX, dues empreses d'Elon Musk, han deixat de parlar d'unir-se en una sola companyia. Ho va comunicar Tesla dilluns al regulador de la borsa dels Estats Units.\n\nSegons el document, no van poder posar-se d'acord en diversos punts, entre ells el valor de cada empresa. El comitè que Tesla havia creat per estudiar l'operació s'ha dissolt.\n\nMusk va quedar fora de les negociacions per evitar conflictes d'interessos. Aquesta fusió hauria estat la més gran de la història.\n\nSegons el Financial Times, l'empresa resultant hauria valgut més de 3,6 bilions de dòlars. Hauria estat la segona més valuosa del món, només per darrere d'Apple.",
+   "ambit": "Catalunya",
+   "titol": "Es prorroga la regulació dels lloguers a 118 municipis catalans",
+   "text": "El Butlletí Oficial de l'Estat (BOE) ha publicat la pròrroga de la regulació dels lloguers a Catalunya. Es mantindrà un any més a 118 dels 140 municipis de la primera declaració, entre ells Barcelona.\n\nLa declaració de zona de mercat residencial tensionat va començar el març del 2024 i durava tres anys. Havia d'acabar el març del 2027, però ara arribarà fins al 2028. A 22 localitats, com Reus, Mollet del Vallès o Lleida, s'aixequen les limitacions.\n\nPP i Vox negocien un govern de coalició i tenen al programa la possible derogació de la llei estatal d'habitatge del 2023, que permet els topalls. El Govern català estudia alternatives per mantenir la regulació, tot i que admet que el topall de preus està en perill.",
+   "paraules": 124,
+   "minuts": 1,
    "fonts": [
     {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/economia/20261209/11704377/boe-publica-prorroga-regulacion-alquileres-catalunya-pp-quiere-derogar.html"
+    },
+    {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/economia/tecnologia/tesla-spacex-abandonen-fusio-empresarial-mes-gran-historia_1_5935887.html"
+     "enllac": "https://www.ara.cat/economia/immobiliari/pedro-sanchez-prorroga-topall-dels-lloguers-118-municipis-tomba-22-pp-arribi-moncloa_1_5937786.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "fusió",
-     "significat": "Quan dues empreses s'uneixen i en formen una de sola."
+     "paraula": "Pròrroga",
+     "significat": "Allargament del temps de validesa d'una cosa."
     },
     {
-     "paraula": "regulador",
-     "significat": "Organisme que vigila que es compleixin les normes."
+     "paraula": "Derogar",
+     "significat": "Anul·lar una llei."
     }
    ],
-   "pregunta": "Per quin motiu van acabar les converses?",
-   "resposta": "No es van posar d'acord, entre altres coses, en la valoració.",
+   "pregunta": "Fins a quin any arriba la regulació dels lloguers?",
+   "resposta": "Fins al 2028.",
    "quiz": [
     {
-     "pregunta": "Quines empreses parlaven de fusionar-se?",
+     "pregunta": "En quants municipis es prorroga?",
      "opcions": [
-      "Apple i Nvidia",
-      "Tesla i SpaceX",
-      "Amazon i Tesla"
+      "22",
+      "118",
+      "140"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quin dia es va fer pública la decisió?",
+     "pregunta": "On s'aixequen les limitacions?",
      "opcions": [
-      "Divendres",
-      "Diumenge",
-      "Dilluns"
+      "A Barcelona",
+      "A tots els pobles",
+      "A Reus, Mollet i Lleida"
      ],
      "correcta": 2
     },
     {
-     "pregunta": "Per què Musk va quedar fora de les converses?",
+     "pregunta": "Per què perilla el topall dels preus?",
      "opcions": [
-      "Per evitar conflictes d'interessos",
-      "No li interessava",
-      "Estava de vacances"
+      "Pel programa de PP i Vox",
+      "Perquè falten pisos",
+      "Perquè acaba el 2027"
      ],
      "correcta": 0
     }
-   ],
-   "paraules": 105,
-   "minuts": 1
+   ]
   },
   {
-   "id": "20261209-05",
+   "id": "20261210-05",
    "categoria": "medi_ambient",
    "categoria_nom": "Medi ambient",
    "ambit": "Món",
-   "titol": "506 tortugues gegants tornen a Galápagos",
-   "text": "El novembre, 506 tortugues gegants van tornar al seu hàbitat en dues illes de les Galápagos, a l'Equador. Abans havien viscut en centres de cria. Ho ha informat el Parc Nacional Galápagos.\n\nD'aquestes, 87 van tornar a l'illa Española. El parc ho considera un «èxit històric», perquè completa el programa de cria començat el 1965. Les altres 419 van anar a cinc zones de l'illa Isabela.\n\nCada tortuga triga uns cinc anys a estar preparada. Els guardaparcs vigilen la seva alimentació, el seu pes i la seva mida. Abans de ser alliberades, passen una quarantena i una revisió veterinària.\n\nAl centre d'Isabela també han nascut quatre cries.",
+   "titol": "Un novembre supera els 2 °C d'escalfament per primer cop",
+   "text": "Segons el servei europeu Copernicus, aquest novembre la temperatura mitjana global ha estat 2,05 °C superior a la del període 1850-1900. És la primera vegada que un mes supera els 2 °C respecte als nivells d'abans de la industrialització.\n\nDurant quinze dies del mes, la temperatura diària del planeta va igualar o superar aquest límit. Entre el 19 i el 30 de novembre hi va haver dotze dies seguits per sobre dels 2 °C.\n\nA més, la tardor d'aquest any ha estat la més càlida registrada a l'hemisferi nord. El novembre ha superat clarament el rècord de calor del novembre del 2023. Copernicus confirma que el 2026 serà un dels anys més càlids de la història.",
+   "paraules": 116,
+   "minuts": 1,
    "fonts": [
     {
-     "nom": "El País",
-     "enllac": "https://elpais.com/clima-y-medio-ambiente/2026-12-08/mas-de-500-tortugas-gigantes-regresan-a-su-habitat-en-dos-islas-de-las-galapagos.html"
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/medi-i-crisi-climatica/novembre-record-terra-supera-cop-2-0c-d-escalfament_1_5937803.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "quarantena",
-     "significat": "Període d'aïllament per comprovar que un animal està sa."
+     "paraula": "Copernicus",
+     "significat": "Servei europeu que observa el clima amb dades de satèl·lits."
     },
     {
-     "paraula": "hàbitat",
-     "significat": "Lloc natural on viu un animal."
+     "paraula": "Preindustrial",
+     "significat": "Anterior a l'època en què van néixer les grans fàbriques."
     }
    ],
-   "pregunta": "Quantes tortugues han tornat a la natura?",
-   "resposta": "506.",
+   "pregunta": "Quant ha pujat la temperatura mitjana aquest novembre?",
+   "resposta": "2,05 °C respecte al període 1850-1900.",
    "quiz": [
     {
-     "pregunta": "Quantes tortugues van tornar a l'illa Española?",
+     "pregunta": "Quina organització ha publicat les dades?",
      "opcions": [
-      "506",
-      "419",
-      "87"
+      "Copernicus",
+      "La NASA",
+      "El Govern"
      ],
-     "correcta": 2
+     "correcta": 0
     },
     {
-     "pregunta": "Quant temps triga cada tortuga a estar preparada?",
+     "pregunta": "Quants dies seguits van superar els 2 °C?",
      "opcions": [
-      "Un mes",
-      "Uns vint anys",
-      "Uns cinc anys"
+      "Cinc",
+      "Dotze",
+      "Trenta"
      ],
-     "correcta": 2
+     "correcta": 1
     },
     {
-     "pregunta": "Què passa abans d'alliberar-les?",
+     "pregunta": "Quin rècord ha superat aquest novembre?",
      "opcions": [
-      "Les canvien d'illa",
-      "Les pesen davant del públic",
-      "Fan una quarantena"
+      "El del 1850",
+      "El del novembre del 2022",
+      "El del novembre del 2023"
      ],
      "correcta": 2
     }
-   ],
-   "paraules": 107,
-   "minuts": 1
+   ]
   },
   {
-   "id": "20261209-06",
+   "id": "20261210-06",
+   "categoria": "medi_ambient",
+   "categoria_nom": "Medi ambient",
+   "ambit": "Món",
+   "titol": "Brussel·les proposa acabar amb les gàbies per a gallines",
+   "text": "La Comissió Europea ha presentat una proposta per eliminar de manera gradual les gàbies a les granges de gallines ponedores i d'altres aus de corral. Les granges noves hauran de complir-ho un any després que la llei entri en vigor.\n\nLes granges que ja existeixen tindran un període de 12 anys per adaptar-se. Les de pollastres d'engreix tindran dos anys. La proposta també vol acabar en cinc anys amb el sacrifici sistemàtic dels pollets mascles de les gallines ponedores.\n\nLa iniciativa respon a una petició ciutadana que va recollir 1,4 milions de signatures. El comissari Olivér Várhelyi ha dit que \"tenim la tecnologia per avançar\". Segons la Comissió, el 84% dels europeus opina que cal millorar el benestar dels animals de granja.",
+   "paraules": 122,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/clima-y-medio-ambiente/2026-12-09/bruselas-propone-eliminar-las-jaulas-en-la-cria-de-gallinas-ponedoras-en-un-maximo-de-12-anos.html"
+    },
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/societat/medi-ambient/brussel-vol-prohibir-crianca-gallines-gabies-matances-pollets-mascles_1_5937697.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Ponedora",
+     "significat": "Gallina que es cria per posar ous."
+    },
+    {
+     "paraula": "Benestar animal",
+     "significat": "Que els animals visquin en bones condicions."
+    }
+   ],
+   "pregunta": "Quantes signatures va recollir la petició ciutadana?",
+   "resposta": "1,4 milions.",
+   "quiz": [
+    {
+     "pregunta": "Què es vol eliminar a les granges?",
+     "opcions": [
+      "Els galliners",
+      "Les gàbies",
+      "Els ous"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quant temps tenen les granges existents per adaptar-se?",
+     "opcions": [
+      "12 anys",
+      "1 any",
+      "5 anys"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Per què la Comissió fa aquesta proposta?",
+     "opcions": [
+      "Per falta de pinso",
+      "Per baixar el preu dels ous",
+      "Per respondre una petició ciutadana"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261210-07",
    "categoria": "esports",
    "categoria_nom": "Esports",
    "ambit": "Catalunya",
-   "titol": "El Barça venç el Manchester City 2-1",
-   "text": "El Barça ha guanyat el Manchester City per 2 a 1 en un partit de la Lliga de Campions. El partit es va jugar dimarts al Camp Nou.\n\nL'equip d'Hansi Flick no va poder comptar amb dos futbolistes importants, Lamine Yamal i Pedri. Tot i això, va trobar solucions per atacar i defensar. Fermín López va marcar un dels gols.\n\nEl City va arribar a empatar el partit, però el Barça va tornar a avançar-se al marcador. L'Ara descriu la victòria com una gran nit europea al Camp Nou contra un rival fort.\n\nSegons l'Ara, la victòria deixa el Barça molt a prop de ser entre els vuit primers de la classificació.",
+   "titol": "El Barça guanya el Manchester City a la Champions",
+   "text": "El Barça ha derrotat el Manchester City per 2 a 1 al Camp Nou, en un partit de la Lliga de Campions. Fermín va marcar un dels gols blaugranes.\n\nL'equip d'Hansi Flick va jugar sense Lamine Yamal ni Pedri, que no van poder disputar el partit. Segons l'Ara, el Barça va tenir menys idees per atacar, però va saber resistir quan el City va pressionar la porteria de Joan Garcia.\n\nAmb aquesta victòria, el Barça té pràcticament assegurat un lloc entre els vuit primers de la fase de lliga. La Vanguardia recorda que Flick ha guanyat 37 dels seus primers 50 partits a la Champions, el 74%. Cap altre entrenador campió d'Europa recent n'havia guanyat tants a aquest punt.",
+   "paraules": 119,
+   "minuts": 1,
    "fonts": [
     {
      "nom": "Ara",
      "enllac": "https://www.ara.cat/esports/barca/no-queda-espai-pit-mes-orgull-apunts-calent-barca-manchester-city_1_5937004.html"
+    },
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/deportes/fc-barcelona/20261210/11704382/hansi-flick-fc-barcelona-champions-league-victorias.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "fase de lligueta",
-     "significat": "Primera etapa d'una competició, on tots els equips juguen entre ells."
+     "paraula": "Fase de lliga",
+     "significat": "Primera part de la Champions, on tots els equips s'enfronten a diversos rivals."
     }
    ],
    "pregunta": "Quin va ser el resultat del partit?",
    "resposta": "El Barça va guanyar 2 a 1.",
    "quiz": [
     {
-     "pregunta": "Qui és l'entrenador del Barça?",
+     "pregunta": "Qui va guanyar el partit?",
      "opcions": [
-      "Pep Guardiola",
-      "Xavi",
-      "Hansi Flick"
+      "El Manchester City",
+      "Cap equip",
+      "El Barça"
      ],
      "correcta": 2
     },
     {
-     "pregunta": "On es va jugar el partit?",
+     "pregunta": "Quants partits ha guanyat Flick dels seus primers 50 a la Champions?",
      "opcions": [
-      "A Manchester",
-      "A Madrid",
-      "Al Camp Nou"
+      "37",
+      "50",
+      "25"
      ],
-     "correcta": 2
+     "correcta": 0
     },
     {
-     "pregunta": "Quins jugadors no hi eren?",
+     "pregunta": "Què té pràcticament assegurat el Barça?",
      "opcions": [
-      "Fermín i Raphinha",
-      "Cap",
-      "Yamal i Pedri"
+      "Ser campió",
+      "Un lloc entre els vuit primers",
+      "Jugar la final"
      ],
-     "correcta": 2
+     "correcta": 1
     }
-   ],
-   "paraules": 112,
-   "minuts": 1
+   ]
   },
   {
-   "id": "20261209-07",
+   "id": "20261210-08",
    "categoria": "esports",
    "categoria_nom": "Esports",
-   "ambit": "Catalunya",
-   "titol": "El Barça femení guanya el derbi per 4-1",
-   "text": "El Barça femení ha guanyat el derbi contra l'Espanyol per 4 a 1. El partit es va jugar a l'estadi Johan Cruyff, a Sant Joan Despí.\n\nClaudia Pina va marcar tres gols, un d'ells de penal. El quart gol el va fer Renee van Asten. L'Espanyol va marcar un gol al final amb Ona Baradad.\n\nL'àrbitra va tenir l'ajuda del VAR, el sistema de vídeo que revisa les jugades. Va anul·lar dos gols del Barça per fora de joc. També va xiular un penal després de revisar-lo.\n\nL'entrenador, Pere Romeu, haurà d'esperar unes proves a Patri Guijarro i Aitana Bonmatí, que van acabar amb petites molèsties.",
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/esports/barca-femeni/var-romane-donen-ales-l-espanyol-derbi-resolt-pina_1_5936137.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "VAR",
-     "significat": "Sistema de vídeo que ajuda l'àrbitre a revisar jugades."
-    },
-    {
-     "paraula": "penal",
-     "significat": "Xut des de prop de la porteria després d'una falta a l'àrea."
-    }
-   ],
-   "pregunta": "Quants gols va marcar Claudia Pina?",
-   "resposta": "Tres.",
-   "quiz": [
-    {
-     "pregunta": "Quin va ser el resultat?",
-     "opcions": [
-      "2-1",
-      "3-0",
-      "4-1"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Quina ajuda tecnològica va tenir l'àrbitra?",
-     "opcions": [
-      "El VAR",
-      "Cap",
-      "Un drone"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Per què faran proves a dues jugadores?",
-     "opcions": [
-      "Per un cop de cap",
-      "Per un error",
-      "Per petites molèsties"
-     ],
-     "correcta": 2
-    }
-   ],
-   "paraules": 106,
-   "minuts": 1
-  },
-  {
-   "id": "20261209-08",
-   "categoria": "successos",
-   "categoria_nom": "Successos",
-   "ambit": "Món",
-   "titol": "Rescat de nou bisons atrapats en un pantà",
-   "text": "Nou bisons europeus van quedar atrapats en un pantà d'un bosc de Miroslawiec, a l'oest de Polònia. Les imatges mostren els caps dels animals sobresortint del fang.\n\nBiòlegs, bombers i serveis forestals van treballar per alliberar-los. El pes dels animals ho va complicar: els mascles poden arribar a 900 quilos. Amb cordes i cabrestants, els equips van aconseguir treure'ls un a un en unes tres hores.\n\nEl bisó europeu és el mamífer salvatge terrestre més pesat d'Europa. A Polònia en viuen ara més de 3.000. A principis del segle XX, la població salvatge del país va desaparèixer, però es va recuperar amb tasques de conservació.",
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/sucesos/20261208/11703304/espectacular-rescate-nueve-bisontes-europeos-atrapados-pantano-polonia.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "cabrestant",
-     "significat": "Màquina amb un cable que serveix per estirar coses molt pesades."
-    },
-    {
-     "paraula": "conservació",
-     "significat": "Cura per protegir una espècie."
-    }
-   ],
-   "pregunta": "Quant van trigar a rescatar els bisons?",
-   "resposta": "Unes tres hores.",
-   "quiz": [
-    {
-     "pregunta": "Quants bisons van quedar atrapats?",
-     "opcions": [
-      "Tres",
-      "Vint",
-      "Nou"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "On va passar?",
-     "opcions": [
-      "A l'oest de Polònia",
-      "A Alemanya",
-      "Al sud de França"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Per què va ser difícil el rescat?",
-     "opcions": [
-      "Per la foscor",
-      "Per la nevada",
-      "Pel gran pes dels animals"
-     ],
-     "correcta": 2
-    }
-   ],
+   "ambit": "Espanya",
+   "titol": "El Madrid guanya 4 a 2 a casa de l'Arsenal",
+   "text": "El Reial Madrid ha guanyat per 4 a 2 l'Arsenal a Londres, en un partit de la Champions. El resultat es va posar de cara molt aviat.\n\nAbans que se'n complissin quatre minuts, el Madrid ja guanyava 0-2 amb gols de Mbappé i de Diomandé. Camavinga va donar l'assistència del segon. Vinícius va veure el partit des de la banqueta.\n\nL'Arsenal portava 20 partits seguits sense perdre a la Champions. El Madrid ja és entre els vuit primers de la classificació, perquè ha guanyat els sis partits que ha jugat. L'entrenador, Mourinho, va dir que hi ha \"senyals\" que l'equip fa les coses molt bé.",
    "paraules": 105,
-   "minuts": 1
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/deportes/real-madrid/20261209/11704461/madrid-apisonadora-londres.html"
+    },
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/deportes/futbol/2026-12-09/mourinho-tras-el-2-4-al-arsenal-hay-senales-de-que-estamos-haciendo-muy-bien-las-cosas.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Assistència",
+     "significat": "Passada que permet a un company marcar un gol."
+    }
+   ],
+   "pregunta": "Quin va ser el resultat del partit?",
+   "resposta": "El Madrid va guanyar 4 a 2.",
+   "quiz": [
+    {
+     "pregunta": "Contra quin equip va jugar el Madrid?",
+     "opcions": [
+      "L'Arsenal",
+      "El Liverpool",
+      "L'Atlètic"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quants partits seguits sense perdre portava l'Arsenal?",
+     "opcions": [
+      "Sis",
+      "Vint",
+      "Quatre"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Per què el Madrid ja és entre els vuit primers?",
+     "opcions": [
+      "Perquè juga a casa",
+      "Perquè ha empatat molt",
+      "Perquè ha guanyat els sis partits"
+     ],
+     "correcta": 2
+    }
+   ]
   },
   {
-   "id": "20261209-09",
+   "id": "20261210-09",
    "categoria": "successos",
    "categoria_nom": "Successos",
+   "ambit": "Espanya",
+   "titol": "Estafa de 3,3 milions a una empresa de Bilbao",
+   "text": "La Guàrdia Civil ha resolt una estafa de més de 3,3 milions d'euros a una empresa de Bilbao. Ha identificat nou persones que haurien participat a blanquejar els diners.\n\nEls ciberdelinqüents van accedir al correu electrònic del director financer mitjançant un \"phishing\", una tècnica per obtenir dades enganyant la víctima. Després es van fer passar pel directiu i van enviar al banc ordres per fer 12 transferències a comptes de l'estranger.\n\nPerquè l'empresa no ho descobrís, van canviar la configuració del correu. La investigació va començar quan el representant d'una empresa de consultoria va denunciar transferències no autoritzades. Es diu \"Gobelas\".",
+   "paraules": 101,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/sucesos/20261209/11703687/destapada-ciberestafa-3-3-millones-euros-empresa-bilbao.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Phishing",
+     "significat": "Engany per internet per aconseguir contrasenyes o dades."
+    },
+    {
+     "paraula": "Blanquejar diners",
+     "significat": "Fer semblar legals uns diners obtinguts amb un delicte."
+    }
+   ],
+   "pregunta": "Quantes transferències van fer els estafadors?",
+   "resposta": "Dotze.",
+   "quiz": [
+    {
+     "pregunta": "Quants diners es van estafar?",
+     "opcions": [
+      "Uns 300.000 euros",
+      "Més de 3,3 milions",
+      "Més de 33 milions"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quantes persones ha identificat la Guàrdia Civil?",
+     "opcions": [
+      "Nou",
+      "Dotze",
+      "Tres"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Com van entrar al correu del directiu?",
+     "opcions": [
+      "Trencant un ordinador",
+      "Amb una trucada",
+      "Amb un phishing"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261210-10",
+   "categoria": "successos",
+   "categoria_nom": "Successos",
+   "ambit": "Espanya",
+   "titol": "Retiren un cotxe a Palma per una targeta d'aparcament falsificada",
+   "text": "La Policia Local de Palma ha denunciat el propietari d'un cotxe que estava aparcat en una plaça reservada per a persones amb mobilitat reduïda. Feia servir una targeta caducada des de fa 22 anys.\n\nEls fets van passar el 5 de desembre, cap a les cinc de la tarda, en un centre comercial del Coll d'en Rabassa. Els agents vigilaven l'ús correcte d'aquestes places. Van veure que la targeta, aparentment emesa a Suïssa, tenia un format diferent del dels models europeus habituals.\n\nLa targeta havia caducat el 2004. Algú hi havia afegit un dos a la data per fer-la passar pel 2024. Però aquest any també ja havia passat. Els agents van fer les denúncies i van retirar el cotxe al dipòsit municipal.",
+   "paraules": 123,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/local/baleares/20261209/11703951/dos-decadas-aparcando-plazas-minusvalidos-serlo-policia-palma-retira-coche-tarjeta-caducada-2004.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Mobilitat reduïda",
+     "significat": "Dificultat per caminar o desplaçar-se amb facilitat."
+    },
+    {
+     "paraula": "Dipòsit municipal",
+     "significat": "Lloc on l'ajuntament guarda els vehicles retirats."
+    }
+   ],
+   "pregunta": "Quin any havia caducat la targeta?",
+   "resposta": "El 2004.",
+   "quiz": [
+    {
+     "pregunta": "Qui ha denunciat el propietari?",
+     "opcions": [
+      "La Guàrdia Civil",
+      "La Policia Local de Palma",
+      "Els bombers"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Què van afegir a la data de la targeta?",
+     "opcions": [
+      "Un dos",
+      "Un zero",
+      "Un nou"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "On van portar el cotxe?",
+     "opcions": [
+      "A casa seva",
+      "A un taller",
+      "Al dipòsit municipal"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261210-11",
+   "categoria": "ciencia",
+   "categoria_nom": "Ciència i tecnologia",
+   "ambit": "Món",
+   "titol": "Uns avantpassats humans ja menjaven elefant fa 2,6 milions d'anys",
+   "text": "Uns investigadors han trobat la prova més antiga que els avantpassats dels humans menjaven elefant. Va passar fa 2,6 milions d'anys a la vora d'un llac, en el que ara és Etiòpia. L'estudi s'ha publicat a la revista Nature.\n\nEl grup va portar pedres grans fins al lloc per tallar eines i treure la carn de l'animal. Va competir amb hienes i cocodrils, que també van deixar marques als ossos. El descobriment avança en 800.000 anys el rècord anterior, fet amb fòssils de Tanzània.\n\nL'elefant era d'una espècie extingida i pesava unes deu tones. Segons un autor, aquells humans no podien matar un animal tan gran. Per això el van carronyejar i van menjar la carn crua, perquè encara no dominaven el foc. Els autors creuen que menjar elefants va obligar a cooperar més.",
+   "paraules": 134,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/ciencia/20261209/11704207/ancestros-humanos-comian-elefantes-2-6-millones-anos-avance-cambio-organizacion-social.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Carronyejar",
+     "significat": "Menjar un animal que ja era mort."
+    },
+    {
+     "paraula": "Extingit",
+     "significat": "Que ja no existeix cap exemplar."
+    }
+   ],
+   "pregunta": "Quant pesava aproximadament l'elefant?",
+   "resposta": "Unes deu tones.",
+   "quiz": [
+    {
+     "pregunta": "Quina és la novetat del descobriment?",
+     "opcions": [
+      "Una espècie nova de lleó",
+      "La prova més antiga de menjar elefant",
+      "Un foc de fa un milió d'anys"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quants anys fa que va passar?",
+     "opcions": [
+      "2,6 milions",
+      "800.000",
+      "1,8 milions"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Per què van menjar la carn crua?",
+     "opcions": [
+      "Els agradava així",
+      "No tenien eines",
+      "No dominaven el foc"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261210-12",
+   "categoria": "ciencia",
+   "categoria_nom": "Ciència i tecnologia",
    "ambit": "Catalunya",
-   "titol": "Barcelona té 4.677 pisos amb molta gent",
-   "text": "Barcelona té 4.677 habitatges on hi ha empadronades nou persones o més. Ho indica l'Anuari Estadístic de la ciutat, publicat dimarts. Les dades són de l'1 de gener de 2026.\n\nL'anuari explica que el districte amb més pisos així és Ciutat Vella, amb 726. Després hi ha l'Eixample, amb 684. Les xifres no inclouen les persones que viuen en un pis sense estar empadronades.\n\nL'anuari també mostra que 218.433 barcelonins viuen sols. L'estructura de pis més habitual té dues persones adultes o més.\n\nEl 2025 van néixer 11.021 nadons a la ciutat, la xifra més baixa des del 1900, deixant de banda el 1939.",
+   "titol": "Dos gossos medievals revelen l'origen de les races",
+   "text": "Un estudi d'ADN antic situa a l'Edat Mitjana l'origen genètic de diverses races de gossos europeus. Això és uns 600 anys abans dels registres existents. S'ha publicat a la revista Nature.\n\nEntre els animals estudiats hi ha dos gossos que van viure a Barcelona entre els segles XII i XIII. Un té relació amb el llebrer espanyol i l'altre amb grups de caça com els spaniels. La investigadora Laura Botigué, del CRAG, ha codirigit el treball.\n\nEls científics han analitzat 51 genomes antics d'Espanya, Alemanya i Hongria. Els han comparat amb 30 genomes eurasiàtics antics i 331 races actuals. Fins ara es creia que les races s'havien definit al segle XIX, quan els criadors van creuar gossos amb les característiques que volien.",
+   "paraules": 122,
+   "minuts": 1,
    "fonts": [
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/barcelona/barcelona-4-600-habitatges-nou-mes-persones-empadronades_1_5936633.html"
+     "enllac": "https://www.ara.cat/societat/quin-l-origen-dels-gossos-estudi-determina-races-modernes-remunten-l-edat-mitjana_1_5937408.html"
+    },
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/ciencia/20261209/11703344/dos-perros-barcelona-medieval-revelan-herencia-razas-actuales.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "empadronat",
-     "significat": "Inscrit oficialment com a veí d'un lloc."
+     "paraula": "Genoma",
+     "significat": "Conjunt de tota la informació genètica d'un ésser viu."
     },
     {
-     "paraula": "anuari",
-     "significat": "Llibre que recull dades d'un any."
+     "paraula": "Llebrer",
+     "significat": "Gos prim i veloç, molt bo per córrer."
     }
    ],
-   "pregunta": "Quants nadons van néixer a Barcelona el 2025?",
-   "resposta": "11.021.",
+   "pregunta": "Qui lidera l'estudi des del CRAG?",
+   "resposta": "La investigadora Laura Botigué.",
    "quiz": [
     {
-     "pregunta": "Quin districte té més pisos amb nou persones o més?",
+     "pregunta": "Quan van viure els dos gossos de Barcelona?",
      "opcions": [
-      "Sarrià",
-      "Ciutat Vella",
-      "Les Corts"
+      "Als segles XII i XIII",
+      "Al segle XIX",
+      "Fa 2,6 milions d'anys"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quants genomes antics s'han analitzat?",
+     "opcions": [
+      "331",
+      "51",
+      "30"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quants barcelonins viuen sols?",
+     "pregunta": "Quan es creia que es van definir les races?",
      "opcions": [
-      "11.021",
-      "4.677",
-      "218.433"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Què té de especial la xifra de naixements?",
-     "opcions": [
-      "És igual que l'any passat",
-      "És la més alta",
-      "És la més baixa des del 1900"
+      "A l'Edat Mitjana",
+      "Fa mil anys",
+      "Al segle XIX"
      ],
      "correcta": 2
     }
+   ]
+  },
+  {
+   "id": "20261210-13",
+   "categoria": "cultura",
+   "categoria_nom": "Cultura",
+   "ambit": "Món",
+   "titol": "Una Verge robada el 1959 reapareix abans d'una subhasta",
+   "text": "La catedral de Lille, a França, ha recuperat una escultura de la Verge robada el juliol del 1959, fa 67 anys. Es va trobar gairebé per casualitat, uns dies abans d'una subhasta.\n\nLa imatge, de pedra, fa uns 70 centímetres i es va fer al segle XII. Es deia Nostra Senyora de la Treille. Havia de sortir a subhasta per 1.350 euros, entre els béns d'un antiquari parisenc ja mort. Els fidels de la ciutat la veneraven des de feia gairebé vuit segles.\n\nQuan va desaparèixer, els lladres van deixar el mantell i la corona. Mai no se sabrà el motiu del robat, perquè la família de l'antiquari no té documents que expliquin com hi va arribar. Un urbanista de 46 anys, apassionat per l'art, va tenir un paper clau en la recuperació.",
+   "paraules": 133,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/cultura/20261209/11704227/catedral-lille-rescata-virgen-siglo-xii-robada-1959-pocos-dias-subastada.html"
+    }
    ],
+   "glossari": [
+    {
+     "paraula": "Subhasta",
+     "significat": "Venda pública on s'adjudica l'objecte a qui ofereix més diners."
+    },
+    {
+     "paraula": "Antiquari",
+     "significat": "Persona que compra i ven objectes antics."
+    }
+   ],
+   "pregunta": "Quants anys feia que havien robat l'escultura?",
+   "resposta": "67 anys.",
+   "quiz": [
+    {
+     "pregunta": "Què ha recuperat la catedral de Lille?",
+     "opcions": [
+      "Una pintura",
+      "Una escultura de la Verge",
+      "Una campana"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "De quin segle és l'escultura?",
+     "opcions": [
+      "Del segle XII",
+      "Del segle XX",
+      "Del segle XVI"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quin preu tenia a la subhasta?",
+     "opcions": [
+      "13.500 euros",
+      "1.350.000 euros",
+      "1.350 euros"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261210-14",
+   "categoria": "cultura",
+   "categoria_nom": "Cultura",
+   "ambit": "Catalunya",
+   "titol": "'Eureka' s'estrena al Teatre Borràs amb un debat sobre vacunes",
+   "text": "L'obra de teatre 'Eureka' es representa al Teatre Borràs de Barcelona del 10 de desembre al 7 de febrer. És una comèdia de l'autor nord-americà Jonathan Spector, que la va escriure el 2018.\n\nL'obra passa en una escola progressista on les decisions es prenen sempre per unanimitat. Un brot de galteres posa a prova aquest equilibri, perquè s'obre el debat sobre la vacunació obligatòria.\n\nEl director, Pau Roca, la defineix com una comèdia amb humor intel·ligent i cinc personatges amb moltes contradiccions. Hi actuen Ramon Madaula, Rosa Boladeras, Vicenta Ndongo, Enric Cambray i Alba Sáez. L'espectacle és una coproducció de Sixto Paz i Focus.",
    "paraules": 104,
-   "minuts": 1
-  },
-  {
-   "id": "20261209-10",
-   "categoria": "ciencia",
-   "categoria_nom": "Ciència i tecnologia",
-   "ambit": "Món",
-   "titol": "El telescopi Roman mostra les seves primeres imatges",
-   "text": "La NASA ha publicat les primeres imatges del telescopi espacial Nancy Grace Roman. Una d'elles és un mosaic amb 300 milions d'estrelles de la Via Làctia.\n\nEl mirall de Roman fa 2,4 metres, igual que el del Hubble. La diferència és que la seva càmera infraroja abasta un camp de visió almenys cent vegades més gran. Pot cartografiar el cel més de mil vegades més ràpid.\n\nServirà per buscar planetes i estudiar la matèria fosca i l'energia fosca, que encara no es comprenen bé.\n\nEl telescopi tornarà moltes vegades a les mateixes zones. Així podrà detectar canvis de brillantor i explosions d'estrelles, com si fes «pel·lícules còsmiques».",
+   "minuts": 1,
    "fonts": [
     {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/cultura/teatre/eureka-comedia-portar-limit-bones-intencions-l-escola_1_5937522.html"
+    },
+    {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/ciencia/20261207/11702948/telescopio-espacial-nancy-grace-roman-muestra-primeras-imagenes-universo.html"
+     "enllac": "https://www.lavanguardia.com/cultura/20261209/11704307/vacunas-debate-escuela-eureka.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "matèria fosca",
-     "significat": "Matèria invisible, però amb gravetat, que ajuda a formar galàxies."
+     "paraula": "Unanimitat",
+     "significat": "Quan tothom està d'acord en una decisió."
     },
     {
-     "paraula": "infraroja",
-     "significat": "Llum que els ulls no veuen."
+     "paraula": "Brot",
+     "significat": "Aparició de molts casos d'una malaltia en poc temps."
     }
    ],
-   "pregunta": "Quantes estrelles té el mosaic de la Via Làctia?",
-   "resposta": "300 milions.",
+   "pregunta": "Qui dirigeix l'obra?",
+   "resposta": "Pau Roca.",
    "quiz": [
     {
-     "pregunta": "Quina institució ha publicat les imatges?",
+     "pregunta": "On es representa 'Eureka'?",
      "opcions": [
-      "El CERN",
-      "La NASA",
-      "L'ONU"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quin mida té el mirall del Roman?",
-     "opcions": [
-      "2,4 metres",
-      "10 metres",
-      "50 centímetres"
+      "Al Teatre Borràs",
+      "Al Liceu",
+      "Al Palau de la Música"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Per què tornarà a les mateixes zones?",
+     "pregunta": "Quants personatges té l'obra?",
      "opcions": [
-      "Per estalviar energia",
-      "Per fer-se selfies",
-      "Per detectar canvis de brillantor"
-     ],
-     "correcta": 2
-    }
-   ],
-   "paraules": 107,
-   "minuts": 1
-  },
-  {
-   "id": "20261209-11",
-   "categoria": "ciencia",
-   "categoria_nom": "Ciència i tecnologia",
-   "ambit": "Catalunya",
-   "titol": "Un estudi del Clínic podria evitar quimioteràpia",
-   "text": "Un assaig clínic internacional, liderat per l'hospital Clínic de Barcelona, ha obtingut resultats preliminars sobre el càncer de mama. Més de la meitat de les dones amb un tipus freqüent d'aquest càncer podrien evitar la quimioteràpia.\n\nPrimer reben sis mesos de tractament amb fàrmacs abans de la cirurgia. Aquest tractament redueix el tumor i en canvia les característiques. Després, un test genòmic permet decidir qui necessita quimioteràpia.\n\nSegons Aleix Prat, codirector de la recerca, a Espanya més de 3.000 dones l'any no la necessitarien.\n\nL'estudi encara no ha acabat. Els resultats es van presentar al Simposi de Càncer de Mama de San Antonio i a la revista Nature Medicine.",
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/ciencia/20261209/11703201/analisis-genomico-evitar-quimioterapia-mujeres-cancer-mama.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "assaig clínic",
-     "significat": "Estudi científic amb pacients per provar un tractament."
-    },
-    {
-     "paraula": "test genòmic",
-     "significat": "Anàlisi dels gens d'un tumor."
-    }
-   ],
-   "pregunta": "Quin hospital lidera l'estudi?",
-   "resposta": "L'hospital Clínic de Barcelona.",
-   "quiz": [
-    {
-     "pregunta": "Quant dura el tractament previ?",
-     "opcions": [
-      "Sis mesos",
-      "Dos anys",
-      "Una setmana"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quantes dones podrien evitar la quimioteràpia a Espanya?",
-     "opcions": [
-      "Més de 3.000 l'any",
       "Tres",
-      "Cap"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Què permet decidir el test genòmic?",
-     "opcions": [
-      "L'edat del pacient",
-      "Quin hospital triar",
-      "Qui necessita quimioteràpia"
-     ],
-     "correcta": 2
-    }
-   ],
-   "paraules": 109,
-   "minuts": 1
-  },
-  {
-   "id": "20261209-12",
-   "categoria": "cultura",
-   "categoria_nom": "Cultura",
-   "ambit": "Món",
-   "titol": "Mor Frank Miller, dibuixant de còmics",
-   "text": "L'autor de còmics Frank Miller ha mort als 69 anys. La notícia es va fer pública dimarts, però va morir diumenge, segons el comunicat del seu representant.\n\nMiller va néixer el 1957 a Maryland, als Estats Units. Va escriure i dibuixar històries de Batman i Daredevil. També va crear 300 i Sin City, que després es van adaptar al cinema.\n\nEl director Christopher Nolan va explicar que es va inspirar en dues obres de Miller per a la seva trilogia de Batman.\n\nEl juliol havia publicat la seva autobiografia i preparava un nou còmic de Sin City. La seva família demana donacions a la Hero Initiative i a Central Park Conservancy.",
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/cultura/20261208/11703319/muere-leyenda-comic-frank-miller-69-anos.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "autobiografia",
-     "significat": "Llibre on algú explica la seva pròpia vida."
-    }
-   ],
-   "pregunta": "Quines obres va crear Miller?",
-   "resposta": "300 i Sin City.",
-   "quiz": [
-    {
-     "pregunta": "Quants anys tenia Frank Miller?",
-     "opcions": [
-      "85",
-      "69",
-      "50"
+      "Cinc",
+      "Deu"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quin director es va inspirar en la seva obra?",
+     "pregunta": "Quin problema trasbalsa l'escola?",
      "opcions": [
-      "Tim Burton",
-      "Steven Spielberg",
-      "Christopher Nolan"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Què demana la família en lloc de flors?",
-     "opcions": [
-      "Cap cosa",
-      "Cartes",
-      "Donacions a dues entitats"
+      "Una vaga",
+      "Una inundació",
+      "Un brot de galteres"
      ],
      "correcta": 2
     }
-   ],
-   "paraules": 111,
-   "minuts": 1
-  },
-  {
-   "id": "20261209-13",
-   "categoria": "cultura",
-   "categoria_nom": "Cultura",
-   "ambit": "Catalunya",
-   "titol": "El Manga Barcelona bat el rècord amb 170.000 visites",
-   "text": "El saló Manga Barcelona ha tancat la seva 32a edició amb 170.000 visites. És un nou rècord d'assistència. Es va fer a Fira Gran Via, a l'Hospitalet de Llobregat.\n\nEls quatre dies, des de dissabte fins a avui, van tenir totes les entrades venudes. Cada dia, cap a les dues, es posaven a la venda unes quantes entrades més, quan ja marxaven alguns visitants.\n\nSegons Meritxell Puig, directora de Ficomic, el públic més nombrós són les famílies. També hi van molts joves d'entre 12 i 27 anys.\n\nÉs el segon saló de còmic més gran fora del Japó, només per darrere del de París. Durant els pròxims dos o tres anys continuarà a la mateixa seu.",
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/cultura/20261208/11703309/salon-manga-barcelona-2026-nuevo-record-asistentes.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "rècord",
-     "significat": "La xifra més alta que s'ha aconseguit mai."
-    }
-   ],
-   "pregunta": "Quantes visites va tenir el saló?",
-   "resposta": "170.000.",
-   "quiz": [
-    {
-     "pregunta": "On es fa el Manga Barcelona?",
-     "opcions": [
-      "A Montjuïc",
-      "A Fira Gran Via",
-      "Al Camp Nou"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quin públic hi va més?",
-     "opcions": [
-      "Les famílies",
-      "Els turistes",
-      "Els professors"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quina posició ocupa entre els salons fora del Japó?",
-     "opcions": [
-      "La segona",
-      "La desena",
-      "La primera"
-     ],
-     "correcta": 0
-    }
-   ],
-   "paraules": 116,
-   "minuts": 1
+   ]
   }
  ]
 }
