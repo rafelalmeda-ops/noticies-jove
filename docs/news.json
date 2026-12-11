@@ -1,593 +1,650 @@
 {
- "data": "2026-12-10",
- "actualitzat": "2026-12-10T07:00:00+01:00",
+ "data": "2026-12-11",
+ "actualitzat": "2026-12-11T07:00:00+01:00",
  "histories": [
   {
-   "id": "20261210-01",
+   "id": "20261211-01",
    "categoria": "politica",
    "categoria_nom": "Política",
-   "ambit": "Espanya",
-   "titol": "El Congrés reprèn el lliurament d'acreditacions als diputats",
-   "text": "El Congrés dels Diputats reprèn aquest dijous el lliurament de credencials als diputats electes. Dimecres es va haver de suspendre unes hores després d'obrir-se el tràmit.\n\nVox havia presentat recursos davant les juntes electorals provincials contra el vot dels espanyols que viuen a l'estranger. Aquests recursos impedien completar la proclamació oficial dels electes en algunes circumscripcions. Vox considera \"desproporcionat i injustificat\" l'augment del suport al PSOE en aquest vot.\n\nReobrir el tràmit permet mantenir el calendari: les noves Corts s'han de constituir el 23 de desembre. PP i Vox diuen que negocien un acord de govern i que impulsaran una comissió d'investigació sobre les garanties del sistema electoral.",
-   "paraules": 108,
+   "ambit": "Món",
+   "titol": "La cimera europea del pressupost s'ajorna al gener",
+   "text": "La cimera de la Unió Europea del 17 i 18 de desembre s'ha ajornat. La nova data serà la segona meitat de gener del 2027. Hi havia previst decidir el pressupost de la Unió per als pròxims vuit anys.\n\nPedro Sánchez, president del govern en funcions, va demanar l'ajornament per carta. Explica que el Tribunal Suprem no deixa a un govern en funcions prendre decisions que condicionin el futur govern. El president del Consell Europeu, António Costa, ho va acceptar després de parlar amb Alberto Núñez Feijóo, líder del Partit Popular, que va guanyar les eleccions.\n\nEl pressupost s'ha d'aprovar per unanimitat. Això vol dir que els vint-i-set països hi han d'estar d'acord. El PP va dir que la decisió li semblava encertada i va lamentar que no s'hagués consensuat amb ell.",
+   "paraules": 132,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/politica/20261210/11704424/recurso-vox-paraliza-proclamacion-diputados-senadores.html"
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/politica/sanchez-forca-l-ajornament-negociacio-pressupost-ue_1_5938623.html"
+    },
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Credencial",
-     "significat": "Document que acredita oficialment que algú ha estat elegit."
+     "paraula": "Govern en funcions",
+     "significat": "Govern que fa només la feina de cada dia mentre se'n forma un de nou."
     },
     {
-     "paraula": "Escrutini",
-     "significat": "Recompte dels vots d'unes eleccions."
+     "paraula": "Unanimitat",
+     "significat": "Quan tothom està d'acord, sense cap vot en contra."
     }
    ],
-   "pregunta": "Quan s'han de constituir les noves Corts?",
-   "resposta": "El 23 de desembre.",
+   "pregunta": "Quan es farà ara la cimera europea?",
+   "resposta": "La segona meitat de gener del 2027.",
    "quiz": [
     {
-     "pregunta": "Què reprèn el Congrés aquest dijous?",
+     "pregunta": "Què ha passat amb la cimera europea?",
      "opcions": [
-      "El lliurament de credencials",
-      "Les votacions de lleis",
-      "El recompte de vots"
+      "S'ha ajornat",
+      "S'ha cancel·lat per sempre",
+      "S'ha avançat"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Qui va presentar els recursos?",
+     "pregunta": "Qui va demanar l'ajornament per carta?",
      "opcions": [
-      "El PSOE",
-      "Vox",
-      "El PP"
+      "Emmanuel Macron",
+      "Pedro Sánchez",
+      "Alberto Núñez Feijóo"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Per què es van suspendre els tràmits dimecres?",
+     "pregunta": "Per què s'ha d'aprovar el pressupost per unanimitat?",
      "opcions": [
-      "Per una vaga",
-      "Per la falta de diputats",
-      "Pels recursos sobre el vot a l'estranger"
+      "Perquè els vint-i-set països hi han d'estar d'acord",
+      "Perquè només el vota Costa",
+      "Perquè dura només un any"
      ],
-     "correcta": 2
+     "correcta": 0
     }
    ]
   },
   {
-   "id": "20261210-02",
+   "id": "20261211-02",
    "categoria": "politica",
    "categoria_nom": "Política",
    "ambit": "Catalunya",
-   "titol": "El PP català proposa dos pactes al president Illa",
-   "text": "El PP de Catalunya ha reunit la seva junta directiva per analitzar els resultats del 29-N i plantejar la seva estratègia per a la nova etapa.\n\nEl president del partit, Alejandro Fernández, ha proposat a Salvador Illa dos acords. El primer és millorar Rodalies, sobretot la puntualitat. El segon és pactar un nou finançament autonòmic amb totes les comunitats.\n\nFernández ha afirmat que en els vuit anys de govern de Pedro Sánchez el servei de tren ha anat a pitjor i que en finançament \"no s'ha aconseguit res\". També ha enumerat qüestions que el PP vol canviar respecte de les polítiques de Sánchez, Illa i els seus socis.\n\nAquesta proposta continua la que va fer dimecres passat a la sessió de control del Parlament.",
-   "paraules": 124,
+   "titol": "Catalunya premia el voluntariat",
+   "text": "El Govern de la Generalitat va celebrar el 9 de desembre al Museu Marítim de Barcelona la gala del Premi Voluntariat. La gala va coincidir amb el Dia Internacional del Voluntariat, que és el 5 de desembre.\n\nEl conseller Raúl Moreno va dir que a Catalunya hi ha prop de 900.000 persones voluntàries. És més d'una de cada deu persones del país.\n\nEl premi és de 20.000 euros i es reparteix entre tres projectes: La Troca, el Festival Inspira de la Fundació MAP i Terral de Raval en Acció. Enguany el jurat va valorar 50 projectes. Són un 31,6 % més que l'edició anterior.\n\nEl Govern també treballa en un pla per a l'associacionisme i el voluntariat per als anys 2026-2029.",
+   "paraules": 121,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/politica/20261209/11704395/pp-catalan-ofrece-illa-llegar-pactos-sobre-rodalies-financiacion-autonomica.html"
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/especials/drets-socials-inclusio-reconeix-tasca-voluntariat-catalunya_1_5938437.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Rodalies",
-     "significat": "Servei de trens de rodalia a Catalunya."
+     "paraula": "Voluntari",
+     "significat": "Persona que ajuda els altres per decisió pròpia, sense cobrar."
     },
     {
-     "paraula": "Finançament autonòmic",
-     "significat": "Diners que l'Estat reparteix entre les comunitats autònomes."
+     "paraula": "Associacionisme",
+     "significat": "Activitat de les persones que s'uneixen en entitats."
     }
    ],
-   "pregunta": "Quins dos pactes proposa el PP a Illa?",
-   "resposta": "Sobre Rodalies i sobre el finançament autonòmic.",
+   "pregunta": "Quantes persones fan voluntariat a Catalunya?",
+   "resposta": "Prop de 900.000.",
    "quiz": [
     {
-     "pregunta": "Qui ha fet la proposta?",
+     "pregunta": "Què es va celebrar el 9 de desembre?",
      "opcions": [
-      "Alejandro Fernández",
-      "Pedro Sánchez",
-      "Salvador Illa"
+      "Una gala del Premi Voluntariat",
+      "Un partit de futbol",
+      "Una fira de Nadal"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quants acords proposa?",
+     "pregunta": "Quants projectes va valorar el jurat?",
      "opcions": [
-      "Un",
-      "Dos",
-      "Cinc"
+      "20",
+      "50",
+      "900"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quin aspecte de Rodalies vol millorar?",
+     "pregunta": "Quin dia és el Dia Internacional del Voluntariat?",
      "opcions": [
-      "El preu",
-      "Els horaris de nit",
-      "La puntualitat"
+      "El 9 de desembre",
+      "El 5 de desembre",
+      "El 30 de gener"
      ],
-     "correcta": 2
+     "correcta": 1
     }
    ]
   },
   {
-   "id": "20261210-03",
+   "id": "20261211-03",
    "categoria": "economia",
    "categoria_nom": "Economia",
-   "ambit": "Món",
-   "titol": "La Fed dels EUA torna a pujar els tipus d'interès",
-   "text": "La Reserva Federal (Fed), el banc central dels Estats Units, ha pujat els tipus d'interès fins a una forquilla del 4,00-4,25%. És el segon augment en tres mesos i es va decidir per unanimitat.\n\nEl president dels Estats Units, Donald Trump, havia demanat un \"retall gran\" dels tipus i havia dit que \"no hi ha inflació\". Les dades indiquen que la inflació als Estats Units és del 3,8% en un any, la més alta en tres anys. Fa 68 mesos seguits que supera el 2%.\n\nEl president de la Fed, Kevin Warsh, ha dit que la inflació continua sent elevada. Les previsions del comitè apunten a noves pujades el 2027, fins a una forquilla del 4,75-5%.",
-   "paraules": 116,
+   "ambit": "Catalunya",
+   "titol": "Mercabarna espera vendre més aliments aquest Nadal",
+   "text": "Els majoristes de Mercabarna esperen vendre 125.000 tones d'aliments frescos aquest Nadal. Són entre un 3 % i un 5 % més que l'any passat.\n\nPer al mercat, el Nadal és molt important. Aporta entre un 10 % i un 12 % dels ingressos de tot l'any. La campanya ja va començar a finals de novembre, perquè moltes famílies compren amb més temps.\n\nAquest any els preus de la fruita i les hortalisses han pujat. Segons els majoristes, la inflació mitjana ha baixat del 13 % al 9 % a l'inici de la campanya. Això ajuda que la venda no es ressenti.\n\nEls pescadors, en canvi, estan preocupats. Brussel·les proposa reduir els dies de pesca al Mediterrani occidental de 143 a 97.",
+   "paraules": 122,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/economia/20261209/11704415/reserva-federal-desoye-presiones-trump-sube-tipos-interes.html"
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/economia/alimentacio/mercabarna-esquiva-efectes-inflacio-preveu-mes-vendes-aquest-nadal_1_5938522.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Tipus d'interès",
-     "significat": "Preu que es paga per demanar diners prestats."
+     "paraula": "Majorista",
+     "significat": "Empresari que ven grans quantitats de productes a botigues i restaurants."
     },
     {
      "paraula": "Inflació",
      "significat": "Pujada general dels preus."
     }
    ],
-   "pregunta": "Quina és la inflació als Estats Units en un any?",
-   "resposta": "El 3,8%.",
+   "pregunta": "Quantes tones d'aliments espera vendre Mercabarna?",
+   "resposta": "125.000 tones.",
    "quiz": [
     {
-     "pregunta": "Què ha fet la Fed?",
+     "pregunta": "Què espera Mercabarna aquest Nadal?",
      "opcions": [
-      "Ha baixat els tipus",
-      "Ha pujat els tipus",
-      "Ha deixat els tipus igual"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quina és la inflació anual als Estats Units?",
-     "opcions": [
-      "El 3,8%",
-      "El 2%",
-      "El 4,25%"
+      "Vendre més aliments",
+      "Tancar el mercat",
+      "Vendre només peix"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Què preveuen per al 2027?",
+     "pregunta": "Quin percentatge dels ingressos anuals aporta el Nadal?",
      "opcions": [
-      "Que els preus baixin",
-      "Que no hi hagi canvis",
-      "Noves pujades dels tipus"
+      "Entre un 10 % i un 12 %",
+      "El 50 %",
+      "Menys d'un 1 %"
      ],
-     "correcta": 2
+     "correcta": 0
+    },
+    {
+     "pregunta": "Per què va començar la campanya a finals de novembre?",
+     "opcions": [
+      "Perquè les famílies compren amb més temps",
+      "Perquè hi havia vaga",
+      "Perquè els preus eren zero"
+     ],
+     "correcta": 0
     }
    ]
   },
   {
-   "id": "20261210-04",
+   "id": "20261211-04",
    "categoria": "economia",
    "categoria_nom": "Economia",
-   "ambit": "Catalunya",
-   "titol": "Es prorroga la regulació dels lloguers a 118 municipis catalans",
-   "text": "El Butlletí Oficial de l'Estat (BOE) ha publicat la pròrroga de la regulació dels lloguers a Catalunya. Es mantindrà un any més a 118 dels 140 municipis de la primera declaració, entre ells Barcelona.\n\nLa declaració de zona de mercat residencial tensionat va començar el març del 2024 i durava tres anys. Havia d'acabar el març del 2027, però ara arribarà fins al 2028. A 22 localitats, com Reus, Mollet del Vallès o Lleida, s'aixequen les limitacions.\n\nPP i Vox negocien un govern de coalició i tenen al programa la possible derogació de la llei estatal d'habitatge del 2023, que permet els topalls. El Govern català estudia alternatives per mantenir la regulació, tot i que admet que el topall de preus està en perill.",
-   "paraules": 124,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/economia/20261209/11704377/boe-publica-prorroga-regulacion-alquileres-catalunya-pp-quiere-derogar.html"
-    },
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/economia/immobiliari/pedro-sanchez-prorroga-topall-dels-lloguers-118-municipis-tomba-22-pp-arribi-moncloa_1_5937786.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Pròrroga",
-     "significat": "Allargament del temps de validesa d'una cosa."
-    },
-    {
-     "paraula": "Derogar",
-     "significat": "Anul·lar una llei."
-    }
-   ],
-   "pregunta": "Fins a quin any arriba la regulació dels lloguers?",
-   "resposta": "Fins al 2028.",
-   "quiz": [
-    {
-     "pregunta": "En quants municipis es prorroga?",
-     "opcions": [
-      "22",
-      "118",
-      "140"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "On s'aixequen les limitacions?",
-     "opcions": [
-      "A Barcelona",
-      "A tots els pobles",
-      "A Reus, Mollet i Lleida"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Per què perilla el topall dels preus?",
-     "opcions": [
-      "Pel programa de PP i Vox",
-      "Perquè falten pisos",
-      "Perquè acaba el 2027"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261210-05",
-   "categoria": "medi_ambient",
-   "categoria_nom": "Medi ambient",
-   "ambit": "Món",
-   "titol": "Un novembre supera els 2 °C d'escalfament per primer cop",
-   "text": "Segons el servei europeu Copernicus, aquest novembre la temperatura mitjana global ha estat 2,05 °C superior a la del període 1850-1900. És la primera vegada que un mes supera els 2 °C respecte als nivells d'abans de la industrialització.\n\nDurant quinze dies del mes, la temperatura diària del planeta va igualar o superar aquest límit. Entre el 19 i el 30 de novembre hi va haver dotze dies seguits per sobre dels 2 °C.\n\nA més, la tardor d'aquest any ha estat la més càlida registrada a l'hemisferi nord. El novembre ha superat clarament el rècord de calor del novembre del 2023. Copernicus confirma que el 2026 serà un dels anys més càlids de la història.",
-   "paraules": 116,
+   "ambit": "Espanya",
+   "titol": "Ryanair vol créixer a Espanya l'estiu del 2027",
+   "text": "Ryanair preveu créixer un 6 % a Espanya l'estiu del 2027. L'aerolínia oferirà més de 2,7 milions de seients addicionals.\n\nEl conseller delegat, Eddie Wilson, ho va explicar en una roda de premsa. El motiu és la rebaixa de les taxes aeroportuàries d'Aena, l'empresa que gestiona els aeroports espanyols.\n\nL'augment no serà igual a tots els aeroports. Wilson va dir que el Prat, a Barcelona, està «ple». Per això l'empresa posarà més atenció en aeroports com el de Girona.\n\nTambé va avisar que els bitllets poden encarir-se fins a un 20 % perquè els combustibles són més cars. Aquesta pujada afectaria els preus que paguen els viatgers, tant en vols nacionals com internacionals.",
+   "paraules": 113,
    "minuts": 1,
    "fonts": [
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/medi-i-crisi-climatica/novembre-record-terra-supera-cop-2-0c-d-escalfament_1_5937803.html"
+     "enllac": "https://www.ara.cat/economia/ryanair-preveu-creixer-6-l-estiu-l-any-ve-espanya-assegura-prat-ple_25_5938728.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Copernicus",
-     "significat": "Servei europeu que observa el clima amb dades de satèl·lits."
+     "paraula": "Aerolínia",
+     "significat": "Companyia que té avions i ven bitllets de vol."
     },
     {
-     "paraula": "Preindustrial",
-     "significat": "Anterior a l'època en què van néixer les grans fàbriques."
+     "paraula": "Taxa aeroportuària",
+     "significat": "Preu que paguen les companyies per utilitzar un aeroport."
     }
    ],
-   "pregunta": "Quant ha pujat la temperatura mitjana aquest novembre?",
-   "resposta": "2,05 °C respecte al període 1850-1900.",
+   "pregunta": "Quant creixerà Ryanair a Espanya?",
+   "resposta": "Un 6 % l'estiu del 2027.",
    "quiz": [
     {
-     "pregunta": "Quina organització ha publicat les dades?",
+     "pregunta": "Què ha anunciat Ryanair?",
      "opcions": [
-      "Copernicus",
-      "La NASA",
-      "El Govern"
+      "Que vol créixer a Espanya",
+      "Que tanca vols",
+      "Que deixa de volar a Girona"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quants dies seguits van superar els 2 °C?",
+     "pregunta": "Quants seients addicionals oferirà?",
      "opcions": [
-      "Cinc",
-      "Dotze",
-      "Trenta"
+      "Més de 2,7 milions",
+      "Uns 600",
+      "Més de 27 milions"
      ],
-     "correcta": 1
+     "correcta": 0
     },
     {
-     "pregunta": "Quin rècord ha superat aquest novembre?",
+     "pregunta": "Quin aeroport diu Wilson que està «ple»?",
      "opcions": [
-      "El del 1850",
-      "El del novembre del 2022",
-      "El del novembre del 2023"
+      "Girona",
+      "El Prat",
+      "Madrid"
      ],
-     "correcta": 2
+     "correcta": 1
     }
    ]
   },
   {
-   "id": "20261210-06",
+   "id": "20261211-05",
    "categoria": "medi_ambient",
    "categoria_nom": "Medi ambient",
    "ambit": "Món",
-   "titol": "Brussel·les proposa acabar amb les gàbies per a gallines",
-   "text": "La Comissió Europea ha presentat una proposta per eliminar de manera gradual les gàbies a les granges de gallines ponedores i d'altres aus de corral. Les granges noves hauran de complir-ho un any després que la llei entri en vigor.\n\nLes granges que ja existeixen tindran un període de 12 anys per adaptar-se. Les de pollastres d'engreix tindran dos anys. La proposta també vol acabar en cinc anys amb el sacrifici sistemàtic dels pollets mascles de les gallines ponedores.\n\nLa iniciativa respon a una petició ciutadana que va recollir 1,4 milions de signatures. El comissari Olivér Várhelyi ha dit que \"tenim la tecnologia per avançar\". Segons la Comissió, el 84% dels europeus opina que cal millorar el benestar dels animals de granja.",
-   "paraules": 122,
+   "titol": "Bruselas proposa acabar amb les gàbies de les gallines",
+   "text": "La Comissió Europea ha proposat una llei per eliminar progressivament les gàbies a les granges d'aus. Les granges existents amb gallines ponedores tindran 12 anys per adaptar-se.\n\nLes granges noves hauran de complir la norma un any després que entri en vigor. Les de pollastres per a carn tindran dos anys.\n\nLa proposta també vol acabar en cinc anys amb el sacrifici sistemàtic dels pollets mascles de les races ponedores. Ara hi ha tècniques que permeten saber el sexe de l'ou abans que neixi el pollet.\n\nLa iniciativa ciutadana que ho demanava va reunir 1,4 milions de signatures. Les organitzacions animalistes la consideren un primer pas, però diuen que 12 anys són massa temps.",
+   "paraules": 114,
    "minuts": 1,
    "fonts": [
     {
      "nom": "El País",
      "enllac": "https://elpais.com/clima-y-medio-ambiente/2026-12-09/bruselas-propone-eliminar-las-jaulas-en-la-cria-de-gallinas-ponedoras-en-un-maximo-de-12-anos.html"
-    },
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/medi-ambient/brussel-vol-prohibir-crianca-gallines-gabies-matances-pollets-mascles_1_5937697.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Ponedora",
-     "significat": "Gallina que es cria per posar ous."
+     "paraula": "Progressivament",
+     "significat": "Poc a poc, pas a pas."
     },
     {
-     "paraula": "Benestar animal",
-     "significat": "Que els animals visquin en bones condicions."
+     "paraula": "Iniciativa ciutadana",
+     "significat": "Proposta que impulsen els ciutadans recollint signatures."
     }
    ],
-   "pregunta": "Quantes signatures va recollir la petició ciutadana?",
-   "resposta": "1,4 milions.",
+   "pregunta": "Quant de temps tindran les granges amb gallines ponedores per adaptar-se?",
+   "resposta": "Dotze anys.",
    "quiz": [
     {
-     "pregunta": "Què es vol eliminar a les granges?",
+     "pregunta": "Què proposa la Comissió Europea?",
      "opcions": [
-      "Els galliners",
-      "Les gàbies",
-      "Els ous"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quant temps tenen les granges existents per adaptar-se?",
-     "opcions": [
-      "12 anys",
-      "1 any",
-      "5 anys"
+      "Eliminar les gàbies a les granges d'aus",
+      "Prohibir menjar ous",
+      "Tancar totes les granges"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Per què la Comissió fa aquesta proposta?",
+     "pregunta": "Quantes signatures va reunir la iniciativa ciutadana?",
      "opcions": [
-      "Per falta de pinso",
-      "Per baixar el preu dels ous",
-      "Per respondre una petició ciutadana"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261210-07",
-   "categoria": "esports",
-   "categoria_nom": "Esports",
-   "ambit": "Catalunya",
-   "titol": "El Barça guanya el Manchester City a la Champions",
-   "text": "El Barça ha derrotat el Manchester City per 2 a 1 al Camp Nou, en un partit de la Lliga de Campions. Fermín va marcar un dels gols blaugranes.\n\nL'equip d'Hansi Flick va jugar sense Lamine Yamal ni Pedri, que no van poder disputar el partit. Segons l'Ara, el Barça va tenir menys idees per atacar, però va saber resistir quan el City va pressionar la porteria de Joan Garcia.\n\nAmb aquesta victòria, el Barça té pràcticament assegurat un lloc entre els vuit primers de la fase de lliga. La Vanguardia recorda que Flick ha guanyat 37 dels seus primers 50 partits a la Champions, el 74%. Cap altre entrenador campió d'Europa recent n'havia guanyat tants a aquest punt.",
-   "paraules": 119,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/esports/barca/no-queda-espai-pit-mes-orgull-apunts-calent-barca-manchester-city_1_5937004.html"
-    },
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/deportes/fc-barcelona/20261210/11704382/hansi-flick-fc-barcelona-champions-league-victorias.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Fase de lliga",
-     "significat": "Primera part de la Champions, on tots els equips s'enfronten a diversos rivals."
-    }
-   ],
-   "pregunta": "Quin va ser el resultat del partit?",
-   "resposta": "El Barça va guanyar 2 a 1.",
-   "quiz": [
-    {
-     "pregunta": "Qui va guanyar el partit?",
-     "opcions": [
-      "El Manchester City",
-      "Cap equip",
-      "El Barça"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Quants partits ha guanyat Flick dels seus primers 50 a la Champions?",
-     "opcions": [
-      "37",
-      "50",
-      "25"
+      "1,4 milions",
+      "14.000",
+      "140"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Què té pràcticament assegurat el Barça?",
+     "pregunta": "Què diuen les organitzacions animalistes del termini?",
      "opcions": [
-      "Ser campió",
-      "Un lloc entre els vuit primers",
-      "Jugar la final"
+      "Que és massa llarg",
+      "Que és massa curt",
+      "Que és perfecte"
      ],
-     "correcta": 1
+     "correcta": 0
     }
    ]
   },
   {
-   "id": "20261210-08",
-   "categoria": "esports",
-   "categoria_nom": "Esports",
-   "ambit": "Espanya",
-   "titol": "El Madrid guanya 4 a 2 a casa de l'Arsenal",
-   "text": "El Reial Madrid ha guanyat per 4 a 2 l'Arsenal a Londres, en un partit de la Champions. El resultat es va posar de cara molt aviat.\n\nAbans que se'n complissin quatre minuts, el Madrid ja guanyava 0-2 amb gols de Mbappé i de Diomandé. Camavinga va donar l'assistència del segon. Vinícius va veure el partit des de la banqueta.\n\nL'Arsenal portava 20 partits seguits sense perdre a la Champions. El Madrid ja és entre els vuit primers de la classificació, perquè ha guanyat els sis partits que ha jugat. L'entrenador, Mourinho, va dir que hi ha \"senyals\" que l'equip fa les coses molt bé.",
-   "paraules": 105,
+   "id": "20261211-06",
+   "categoria": "medi_ambient",
+   "categoria_nom": "Medi ambient",
+   "ambit": "Món",
+   "titol": "Els insectes polinitzadors són clau per als cultius",
+   "text": "Un estudi publicat a la revista Nature calcula quant depenen els cultius dels animals polinitzadors. Són abelles, mosques, papallones i també escarabats.\n\nEls investigadors van revisar gairebé mil treballs científics. Van veure que el 89 % dels cultius produeixen més quan els visiten animals que porten el pol·len d'una flor a una altra.\n\nHi ha cultius que no els necessiten tant, com el blat, l'arròs, la dacsa i la patata. Així, si els polinitzadors desapareguessin, no es passaria gana, però hi hauria menys fruita i verdura.\n\nEls científics alerten que aquests insectes disminueixen. Una autora de l'estudi té por que baixi la quantitat i la qualitat de les fruites i verdures.",
+   "paraules": 111,
    "minuts": 1,
    "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/deportes/real-madrid/20261209/11704461/madrid-apisonadora-londres.html"
-    },
     {
      "nom": "El País",
-     "enllac": "https://elpais.com/deportes/futbol/2026-12-09/mourinho-tras-el-2-4-al-arsenal-hay-senales-de-que-estamos-haciendo-muy-bien-las-cosas.html"
+     "enllac": "https://elpais.com/clima-y-medio-ambiente/2026-12-09/el-90-de-los-cultivos-del-planeta-dependen-de-los-polinizadores-que-estan-desapareciendo.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Assistència",
-     "significat": "Passada que permet a un company marcar un gol."
+     "paraula": "Polinitzador",
+     "significat": "Animal que porta el pol·len d'una flor a una altra."
+    },
+    {
+     "paraula": "Pol·len",
+     "significat": "Pols fina de les flors necessària per fer fruits i llavors."
+    }
+   ],
+   "pregunta": "Quin percentatge dels cultius millora amb polinitzadors?",
+   "resposta": "El 89 %.",
+   "quiz": [
+    {
+     "pregunta": "On es va publicar l'estudi?",
+     "opcions": [
+      "A la revista Nature",
+      "A un diari esportiu",
+      "A un llibre de cuina"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quants treballs van revisar els investigadors?",
+     "opcions": [
+      "Gairebé mil",
+      "Cinc",
+      "Més de deu mil"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Què passaria si desapareguessin els polinitzadors?",
+     "opcions": [
+      "Hi hauria menys fruita i verdura",
+      "Hi hauria més blat",
+      "No canviaria res"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261211-07",
+   "categoria": "esports",
+   "categoria_nom": "Esports",
+   "ambit": "Espanya",
+   "titol": "Marc Márquez és rebut pel Rei a la Zarzuela",
+   "text": "El rei Felip VI va rebre Marc Márquez al Palau de la Zarzuela, a Madrid. El pilot de Cervera va arribar en una Ducati Scrambler.\n\nMárquez ha guanyat el seu desè títol mundial, el vuitè a la categoria reina. Va ser fa tres setmanes al GP de Portugal. Té 33 anys i ha anunciat que es retira de les curses.\n\nEl rei li va agrair una carrera que ha deixat «una empremta destacada» en la història del motociclisme. Márquez acaba amb 106 victòries en 304 grans premis.\n\nLa festa del campió al Circuit de Barcelona-Catalunya s'ha cancel·lat. Hi havia 50.000 peticions d'entrades per a 5.000 llocs. L'homenatge serà al GP de Catalunya del 2027.",
+   "paraules": 114,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/deportes/motociclismo/2026-12-10/el-rey-recibe-a-marc-marquez-que-llega-en-una-ducati-scrambler-a-la-zarzuela.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Categoria reina",
+     "significat": "La categoria més important d'un campionat, en aquest cas MotoGP."
+    },
+    {
+     "paraula": "Retirar-se",
+     "significat": "Deixar de competir."
+    }
+   ],
+   "pregunta": "Per què s'ha cancel·lat la festa al circuit?",
+   "resposta": "Perquè hi havia 50.000 peticions per a 5.000 entrades.",
+   "quiz": [
+    {
+     "pregunta": "Qui va rebre Marc Márquez?",
+     "opcions": [
+      "El rei Felip VI",
+      "El president de la Generalitat",
+      "El seu germà"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quantes victòries té Márquez en grans premis?",
+     "opcions": [
+      "106",
+      "8",
+      "304"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quan serà l'homenatge de la festa cancel·lada?",
+     "opcions": [
+      "Al GP de Catalunya del 2027",
+      "Aquest cap de setmana",
+      "Mai"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261211-08",
+   "categoria": "esports",
+   "categoria_nom": "Esports",
+   "ambit": "Espanya",
+   "titol": "El Celta empata a Marsella a l'Europa League",
+   "text": "El Celta de Vigo va empatar 1 a 1 a Marsella en un partit de l'Europa League. Era el partit número 100 de la història del club gallec en competicions europees.\n\nEl camp, el Velodrome, estava sense públic. La UEFA va castigar el Marsella després que alguns aficionats agredissin seguidors d'un altre equip a la jornada anterior.\n\nBorja Iglesias va jugar de titular per primera vegada aquesta temporada. Havia estat molt de temps lesionat. El capità, Iago Aspas, no va jugar perquè té una lesió muscular.\n\nAmb aquest punt, el Celta en té quatre. Li queden dos partits, contra el Beer Sheva i el Lilleström. Encara pot passar de ronda, però no pot fallar.",
+   "paraules": 114,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/deportes/futbol/2026-12-10/el-celta-se-marcha-de-marsella-aun-con-vida-en-la-europa-league.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Titular",
+     "significat": "Jugador que comença el partit des del primer minut."
+    },
+    {
+     "paraula": "UEFA",
+     "significat": "Organització que dirigeix el futbol a Europa."
     }
    ],
    "pregunta": "Quin va ser el resultat del partit?",
-   "resposta": "El Madrid va guanyar 4 a 2.",
+   "resposta": "Un empat, 1 a 1.",
    "quiz": [
     {
-     "pregunta": "Contra quin equip va jugar el Madrid?",
+     "pregunta": "Contra quin equip va jugar el Celta?",
      "opcions": [
-      "L'Arsenal",
-      "El Liverpool",
-      "L'Atlètic"
+      "El Marsella",
+      "El Lilleström",
+      "El Barça"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quants partits seguits sense perdre portava l'Arsenal?",
+     "pregunta": "Quants punts té ara el Celta?",
      "opcions": [
-      "Sis",
-      "Vint",
-      "Quatre"
+      "Quatre",
+      "Cent",
+      "Un"
      ],
-     "correcta": 1
+     "correcta": 0
     },
     {
-     "pregunta": "Per què el Madrid ja és entre els vuit primers?",
+     "pregunta": "Per què el Velodrome estava sense públic?",
      "opcions": [
-      "Perquè juga a casa",
-      "Perquè ha empatat molt",
-      "Perquè ha guanyat els sis partits"
+      "Per un càstig de la UEFA",
+      "Perquè plovia",
+      "Perquè era de nit"
      ],
-     "correcta": 2
+     "correcta": 0
     }
    ]
   },
   {
-   "id": "20261210-09",
+   "id": "20261211-09",
    "categoria": "successos",
    "categoria_nom": "Successos",
-   "ambit": "Espanya",
-   "titol": "Estafa de 3,3 milions a una empresa de Bilbao",
-   "text": "La Guàrdia Civil ha resolt una estafa de més de 3,3 milions d'euros a una empresa de Bilbao. Ha identificat nou persones que haurien participat a blanquejar els diners.\n\nEls ciberdelinqüents van accedir al correu electrònic del director financer mitjançant un \"phishing\", una tècnica per obtenir dades enganyant la víctima. Després es van fer passar pel directiu i van enviar al banc ordres per fer 12 transferències a comptes de l'estranger.\n\nPerquè l'empresa no ho descobrís, van canviar la configuració del correu. La investigació va començar quan el representant d'una empresa de consultoria va denunciar transferències no autoritzades. Es diu \"Gobelas\".",
-   "paraules": 101,
+   "ambit": "Catalunya",
+   "titol": "Un llegat de 2 milions per estudiar medicina",
+   "text": "Antonio Mariñosa era veí de la Pobla de Segur, al Pallars Jussà. Va morir el gener passat amb 99 anys. En el seu testament va deixar dos milions d'euros perquè joves del poble puguin estudiar medicina.\n\nAmb els diners s'han creat dues beques de 60.000 euros, amb els noms dels seus dos fills. Cada beca es pagarà en sis anys, amb 10.000 euros al començament de cada curs.\n\nLes poden demanar els joves que comencin medicina i hagin nascut a la Pobla de Segur o hi visquin des de fa més de dos anys. Per continuar cobrant, hauran d'aprovar totes les assignatures de cada curs.\n\nLes beques les gestiona una fundació del Col·legi de Metges de Lleida.",
+   "paraules": 117,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/sucesos/20261209/11703687/destapada-ciberestafa-3-3-millones-euros-empresa-bilbao.html"
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/societat/educacio/home-deixa-2-milions-d-euros-testament-perque-joves-pobla-segur-estudiin-medicina_1_5939005.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Phishing",
-     "significat": "Engany per internet per aconseguir contrasenyes o dades."
+     "paraula": "Testament",
+     "significat": "Document on una persona diu què vol que es faci amb els seus béns quan mori."
     },
     {
-     "paraula": "Blanquejar diners",
-     "significat": "Fer semblar legals uns diners obtinguts amb un delicte."
+     "paraula": "Beca",
+     "significat": "Ajuda de diners per poder estudiar."
     }
    ],
-   "pregunta": "Quantes transferències van fer els estafadors?",
-   "resposta": "Dotze.",
+   "pregunta": "Quants euros val cada beca?",
+   "resposta": "60.000 euros.",
    "quiz": [
     {
-     "pregunta": "Quants diners es van estafar?",
+     "pregunta": "Què van permetre els diners del testament?",
      "opcions": [
-      "Uns 300.000 euros",
-      "Més de 3,3 milions",
-      "Més de 33 milions"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quantes persones ha identificat la Guàrdia Civil?",
-     "opcions": [
-      "Nou",
-      "Dotze",
-      "Tres"
+      "Crear dues beques per estudiar medicina",
+      "Construir un hospital",
+      "Comprar un camp de futbol"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Com van entrar al correu del directiu?",
+     "pregunta": "Quants euros es paguen cada any de cada beca?",
      "opcions": [
-      "Trencant un ordinador",
-      "Amb una trucada",
-      "Amb un phishing"
+      "10.000",
+      "60.000",
+      "2 milions"
      ],
-     "correcta": 2
+     "correcta": 0
+    },
+    {
+     "pregunta": "Què han de fer els becaris per continuar cobrant?",
+     "opcions": [
+      "Aprovar totes les assignatures",
+      "Viure a Lleida",
+      "Treballar al poble"
+     ],
+     "correcta": 0
     }
    ]
   },
   {
-   "id": "20261210-10",
+   "id": "20261211-10",
    "categoria": "successos",
    "categoria_nom": "Successos",
-   "ambit": "Espanya",
-   "titol": "Retiren un cotxe a Palma per una targeta d'aparcament falsificada",
-   "text": "La Policia Local de Palma ha denunciat el propietari d'un cotxe que estava aparcat en una plaça reservada per a persones amb mobilitat reduïda. Feia servir una targeta caducada des de fa 22 anys.\n\nEls fets van passar el 5 de desembre, cap a les cinc de la tarda, en un centre comercial del Coll d'en Rabassa. Els agents vigilaven l'ús correcte d'aquestes places. Van veure que la targeta, aparentment emesa a Suïssa, tenia un format diferent del dels models europeus habituals.\n\nLa targeta havia caducat el 2004. Algú hi havia afegit un dos a la data per fer-la passar pel 2024. Però aquest any també ja havia passat. Els agents van fer les denúncies i van retirar el cotxe al dipòsit municipal.",
-   "paraules": 123,
+   "ambit": "Catalunya",
+   "titol": "Educació dona pautes per usar la IA a l'escola",
+   "text": "El departament d'Educació ha enviat a escoles i instituts dos documents amb recomanacions sobre intel·ligència artificial (IA). Sumen unes 100 pàgines. El president Salvador Illa ja havia avançat al setembre que el Govern vol prohibir la IA als menors de 14 anys.\n\nEducació recomana demanar a les famílies una autorització perquè els alumnes de més de 14 anys usin la IA. També aconsella no escriure dades personals en aquestes eines.\n\nAls alumnes de menys de 14 anys se'ls ha d'ensenyar com funciona la IA, encara que no la puguin usar.\n\nEn el treball de recerca de 4t d'ESO, l'alumne haurà d'explicar com ha usat la IA. La defensa oral serà més important.",
+   "paraules": 112,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/local/baleares/20261209/11703951/dos-decadas-aparcando-plazas-minusvalidos-serlo-policia-palma-retira-coche-tarjeta-caducada-2004.html"
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/societat/educacio/educacio-recomana-als-instituts-demanin-families-autoritzacio-ia_1_5938374.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Mobilitat reduïda",
-     "significat": "Dificultat per caminar o desplaçar-se amb facilitat."
+     "paraula": "Intel·ligència artificial",
+     "significat": "Programes d'ordinador que fan tasques semblants a les d'una persona."
     },
     {
-     "paraula": "Dipòsit municipal",
-     "significat": "Lloc on l'ajuntament guarda els vehicles retirats."
+     "paraula": "Treball de recerca",
+     "significat": "Treball llarg que fan els alumnes de 4t d'ESO."
     }
    ],
-   "pregunta": "Quin any havia caducat la targeta?",
-   "resposta": "El 2004.",
+   "pregunta": "Què haurà d'explicar l'alumne al treball de recerca?",
+   "resposta": "Com ha usat la intel·ligència artificial.",
    "quiz": [
     {
-     "pregunta": "Qui ha denunciat el propietari?",
+     "pregunta": "Qui ha enviat els documents als centres?",
      "opcions": [
-      "La Guàrdia Civil",
-      "La Policia Local de Palma",
-      "Els bombers"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Què van afegir a la data de la targeta?",
-     "opcions": [
-      "Un dos",
-      "Un zero",
-      "Un nou"
+      "El departament d'Educació",
+      "Ryanair",
+      "El Celta"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "On van portar el cotxe?",
+     "pregunta": "Quantes pàgines sumen aproximadament els documents?",
      "opcions": [
-      "A casa seva",
-      "A un taller",
-      "Al dipòsit municipal"
+      "100",
+      "10",
+      "1.000"
      ],
-     "correcta": 2
+     "correcta": 0
+    },
+    {
+     "pregunta": "Per què s'ensenya la IA a menors de 14 anys?",
+     "opcions": [
+      "Perquè la coneguin encara que no la puguin usar",
+      "Perquè la usin cada dia",
+      "Perquè no hi hagi classes"
+     ],
+     "correcta": 0
     }
    ]
   },
   {
-   "id": "20261210-11",
+   "id": "20261211-11",
    "categoria": "ciencia",
    "categoria_nom": "Ciència i tecnologia",
    "ambit": "Món",
-   "titol": "Uns avantpassats humans ja menjaven elefant fa 2,6 milions d'anys",
-   "text": "Uns investigadors han trobat la prova més antiga que els avantpassats dels humans menjaven elefant. Va passar fa 2,6 milions d'anys a la vora d'un llac, en el que ara és Etiòpia. L'estudi s'ha publicat a la revista Nature.\n\nEl grup va portar pedres grans fins al lloc per tallar eines i treure la carn de l'animal. Va competir amb hienes i cocodrils, que també van deixar marques als ossos. El descobriment avança en 800.000 anys el rècord anterior, fet amb fòssils de Tanzània.\n\nL'elefant era d'una espècie extingida i pesava unes deu tones. Segons un autor, aquells humans no podien matar un animal tan gran. Per això el van carronyejar i van menjar la carn crua, perquè encara no dominaven el foc. Els autors creuen que menjar elefants va obligar a cooperar més.",
-   "paraules": 134,
+   "titol": "Dues naus orbiten Mercuri per primera vegada",
+   "text": "Dues sondes espacials estudiaran Mercuri alhora des de l'òrbita. És la primera vegada que passa. Formen part de la missió BepiColombo, de l'Agència Espacial Europea (ESA) i la japonesa (JAXA).\n\nLes naus viatjaven juntes des de fa vuit anys. Dimecres a les 23.47 es van separar, quan eren a 8.847 quilòmetres de Mercuri. L'ordre final la va enviar l'equip japonès.\n\nEls responsables han confirmat que les dues naus tenen òrbites estables i que parlen amb la Terra. També han mostrat la primera imatge de Mercuri feta amb una càmera de l'orbitador europeu.\n\nEl 21 de novembre hi va haver un error informàtic en l'encesa dels motors. Els enginyers ho van corregir amb cinc maniobres noves.",
+   "paraules": 115,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/ciencia/20261210/11704858/bepicolombo-historia-desplegar-dos-naves-orbita-mercurio.html"
+    },
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/ciencia/2026-12-10/las-primeras-senales-confirman-la-separacion-y-encendido-de-las-naves-de-europa-y-japon-en-mercurio.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Òrbita",
+     "significat": "Camí que fa un objecte voltant d'un planeta."
+    },
+    {
+     "paraula": "Sonda",
+     "significat": "Nau espacial sense persones que estudia l'espai."
+    }
+   ],
+   "pregunta": "Quants anys van viatjar juntes les dues naus?",
+   "resposta": "Vuit anys.",
+   "quiz": [
+    {
+     "pregunta": "Quin planeta estudien les dues naus?",
+     "opcions": [
+      "Mercuri",
+      "Mart",
+      "Venus"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quantes naus formen la missió?",
+     "opcions": [
+      "Dues",
+      "Una",
+      "Cinc"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Qui va enviar l'última ordre de separació?",
+     "opcions": [
+      "L'equip japonès",
+      "L'equip català",
+      "Un astronauta"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261211-12",
+   "categoria": "ciencia",
+   "categoria_nom": "Ciència i tecnologia",
+   "ambit": "Món",
+   "titol": "Fa 2,6 milions d'anys ja menjaven elefant",
+   "text": "Uns científics han trobat la prova més antiga que els avantpassats dels humans menjaven elefant. Té 2,6 milions d'anys. Ho explica la revista Nature.\n\nLes restes són a Etiòpia, vora un antic llac. L'elefant era d'una espècie extingida i pesava unes deu tones. Més que els elefants actuals.\n\nEls avantpassats no el van caçar. Tampoc dominaven el foc. Van aprofitar un animal ja mort i en van menjar la carn crua. Van fer servir pedres tallades per separar la carn.\n\nLa troballa supera en 800.000 anys el rècord anterior. Segons els autors, menjar animals tan grans els va portar a cooperar i a millorar les eines.",
+   "paraules": 106,
    "minuts": 1,
    "fonts": [
     {
@@ -597,222 +654,161 @@
    ],
    "glossari": [
     {
-     "paraula": "Carronyejar",
-     "significat": "Menjar un animal que ja era mort."
+     "paraula": "Avantpassat",
+     "significat": "Persona o ésser de qui descendim, molt abans que nosaltres."
     },
     {
      "paraula": "Extingit",
-     "significat": "Que ja no existeix cap exemplar."
+     "significat": "Que ja no queda cap exemplar viu."
     }
    ],
-   "pregunta": "Quant pesava aproximadament l'elefant?",
-   "resposta": "Unes deu tones.",
+   "pregunta": "On es van trobar les restes?",
+   "resposta": "A Etiòpia.",
    "quiz": [
     {
-     "pregunta": "Quina és la novetat del descobriment?",
-     "opcions": [
-      "Una espècie nova de lleó",
-      "La prova més antiga de menjar elefant",
-      "Un foc de fa un milió d'anys"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quants anys fa que va passar?",
+     "pregunta": "Quants anys tenen les restes de l'elefant?",
      "opcions": [
       "2,6 milions",
       "800.000",
-      "1,8 milions"
+      "Mil"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Per què van menjar la carn crua?",
+     "pregunta": "Com van aconseguir la carn els avantpassats?",
      "opcions": [
-      "Els agradava així",
-      "No tenien eines",
-      "No dominaven el foc"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261210-12",
-   "categoria": "ciencia",
-   "categoria_nom": "Ciència i tecnologia",
-   "ambit": "Catalunya",
-   "titol": "Dos gossos medievals revelen l'origen de les races",
-   "text": "Un estudi d'ADN antic situa a l'Edat Mitjana l'origen genètic de diverses races de gossos europeus. Això és uns 600 anys abans dels registres existents. S'ha publicat a la revista Nature.\n\nEntre els animals estudiats hi ha dos gossos que van viure a Barcelona entre els segles XII i XIII. Un té relació amb el llebrer espanyol i l'altre amb grups de caça com els spaniels. La investigadora Laura Botigué, del CRAG, ha codirigit el treball.\n\nEls científics han analitzat 51 genomes antics d'Espanya, Alemanya i Hongria. Els han comparat amb 30 genomes eurasiàtics antics i 331 races actuals. Fins ara es creia que les races s'havien definit al segle XIX, quan els criadors van creuar gossos amb les característiques que volien.",
-   "paraules": 122,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/quin-l-origen-dels-gossos-estudi-determina-races-modernes-remunten-l-edat-mitjana_1_5937408.html"
-    },
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/ciencia/20261209/11703344/dos-perros-barcelona-medieval-revelan-herencia-razas-actuales.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Genoma",
-     "significat": "Conjunt de tota la informació genètica d'un ésser viu."
-    },
-    {
-     "paraula": "Llebrer",
-     "significat": "Gos prim i veloç, molt bo per córrer."
-    }
-   ],
-   "pregunta": "Qui lidera l'estudi des del CRAG?",
-   "resposta": "La investigadora Laura Botigué.",
-   "quiz": [
-    {
-     "pregunta": "Quan van viure els dos gossos de Barcelona?",
-     "opcions": [
-      "Als segles XII i XIII",
-      "Al segle XIX",
-      "Fa 2,6 milions d'anys"
+      "Aprofitant un animal ja mort",
+      "Cuinant-la al foc",
+      "Comprant-la"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quants genomes antics s'han analitzat?",
+     "pregunta": "Quin avantatge els va donar menjar animals grans?",
      "opcions": [
-      "331",
-      "51",
-      "30"
+      "Cooperar i millorar les eines",
+      "Tenir més por",
+      "Viure a l'aigua"
      ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quan es creia que es van definir les races?",
-     "opcions": [
-      "A l'Edat Mitjana",
-      "Fa mil anys",
-      "Al segle XIX"
-     ],
-     "correcta": 2
+     "correcta": 0
     }
    ]
   },
   {
-   "id": "20261210-13",
+   "id": "20261211-13",
    "categoria": "cultura",
    "categoria_nom": "Cultura",
    "ambit": "Món",
-   "titol": "Una Verge robada el 1959 reapareix abans d'una subhasta",
-   "text": "La catedral de Lille, a França, ha recuperat una escultura de la Verge robada el juliol del 1959, fa 67 anys. Es va trobar gairebé per casualitat, uns dies abans d'una subhasta.\n\nLa imatge, de pedra, fa uns 70 centímetres i es va fer al segle XII. Es deia Nostra Senyora de la Treille. Havia de sortir a subhasta per 1.350 euros, entre els béns d'un antiquari parisenc ja mort. Els fidels de la ciutat la veneraven des de feia gairebé vuit segles.\n\nQuan va desaparèixer, els lladres van deixar el mantell i la corona. Mai no se sabrà el motiu del robat, perquè la família de l'antiquari no té documents que expliquin com hi va arribar. Un urbanista de 46 anys, apassionat per l'art, va tenir un paper clau en la recuperació.",
-   "paraules": 133,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/cultura/20261209/11704227/catedral-lille-rescata-virgen-siglo-xii-robada-1959-pocos-dias-subastada.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Subhasta",
-     "significat": "Venda pública on s'adjudica l'objecte a qui ofereix més diners."
-    },
-    {
-     "paraula": "Antiquari",
-     "significat": "Persona que compra i ven objectes antics."
-    }
-   ],
-   "pregunta": "Quants anys feia que havien robat l'escultura?",
-   "resposta": "67 anys.",
-   "quiz": [
-    {
-     "pregunta": "Què ha recuperat la catedral de Lille?",
-     "opcions": [
-      "Una pintura",
-      "Una escultura de la Verge",
-      "Una campana"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "De quin segle és l'escultura?",
-     "opcions": [
-      "Del segle XII",
-      "Del segle XX",
-      "Del segle XVI"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quin preu tenia a la subhasta?",
-     "opcions": [
-      "13.500 euros",
-      "1.350.000 euros",
-      "1.350 euros"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261210-14",
-   "categoria": "cultura",
-   "categoria_nom": "Cultura",
-   "ambit": "Catalunya",
-   "titol": "'Eureka' s'estrena al Teatre Borràs amb un debat sobre vacunes",
-   "text": "L'obra de teatre 'Eureka' es representa al Teatre Borràs de Barcelona del 10 de desembre al 7 de febrer. És una comèdia de l'autor nord-americà Jonathan Spector, que la va escriure el 2018.\n\nL'obra passa en una escola progressista on les decisions es prenen sempre per unanimitat. Un brot de galteres posa a prova aquest equilibri, perquè s'obre el debat sobre la vacunació obligatòria.\n\nEl director, Pau Roca, la defineix com una comèdia amb humor intel·ligent i cinc personatges amb moltes contradiccions. Hi actuen Ramon Madaula, Rosa Boladeras, Vicenta Ndongo, Enric Cambray i Alba Sáez. L'espectacle és una coproducció de Sixto Paz i Focus.",
-   "paraules": 104,
+   "titol": "Mor Don McLean, el cantant d'American Pie",
+   "text": "El músic nord-americà Don McLean ha mort als 81 anys en un hospital de Palm Springs, a Califòrnia. Segons Ara, la causa va ser una malaltia del cor.\n\nÉs conegut sobretot per la cançó American Pie, publicada com a senzill el 1972. Dura més de vuit minuts. El piano marca el ritme i la tornada diu «Bye-bye, Miss American Pie».\n\nLa cançó ha estat una referència cultural durant generacions. Artistes com Madonna l'han versionada.\n\nMcLean va néixer el 2 d'octubre del 1945 a New Rochelle, a l'estat de Nova York. També va escriure Vincent, una cançó dedicada al pintor Vincent van Gogh, i la balada And I love you so.",
+   "paraules": 110,
    "minuts": 1,
    "fonts": [
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/cultura/teatre/eureka-comedia-portar-limit-bones-intencions-l-escola_1_5937522.html"
+     "enllac": "https://www.ara.cat/cultura/musica/mor-don-mclean-l-autor-d-american-pie_1_5939201.html"
     },
     {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/cultura/20261209/11704307/vacunas-debate-escuela-eureka.html"
+     "nom": "BBC",
+     "enllac": "https://www.bbc.co.uk/news/articles/cmregl3w379wo"
     }
    ],
    "glossari": [
     {
-     "paraula": "Unanimitat",
-     "significat": "Quan tothom està d'acord en una decisió."
+     "paraula": "Senzill",
+     "significat": "Cançó que es publica sola, no dins d'un disc."
     },
     {
-     "paraula": "Brot",
-     "significat": "Aparició de molts casos d'una malaltia en poc temps."
+     "paraula": "Versionar",
+     "significat": "Cantar una cançó que ja havia fet un altre artista."
     }
    ],
-   "pregunta": "Qui dirigeix l'obra?",
-   "resposta": "Pau Roca.",
+   "pregunta": "Quina és la cançó més coneguda de Don McLean?",
+   "resposta": "American Pie.",
    "quiz": [
     {
-     "pregunta": "On es representa 'Eureka'?",
+     "pregunta": "Quants anys tenia Don McLean?",
      "opcions": [
-      "Al Teatre Borràs",
-      "Al Liceu",
-      "Al Palau de la Música"
+      "81",
+      "45",
+      "99"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quants personatges té l'obra?",
+     "pregunta": "Com es diu la cançó dedicada a Van Gogh?",
      "opcions": [
-      "Tres",
-      "Cinc",
-      "Deu"
+      "Vincent",
+      "American Pie",
+      "Tapestry"
      ],
-     "correcta": 1
+     "correcta": 0
     },
     {
-     "pregunta": "Quin problema trasbalsa l'escola?",
+     "pregunta": "Quina artista ha versionat American Pie?",
      "opcions": [
-      "Una vaga",
-      "Una inundació",
-      "Un brot de galteres"
+      "Madonna",
+      "Rosalía",
+      "Shakira"
      ],
-     "correcta": 2
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261211-14",
+   "categoria": "cultura",
+   "categoria_nom": "Cultura",
+   "ambit": "Catalunya",
+   "titol": "Balandrau i Viva lideren les nominacions als Gaudí",
+   "text": "Les pel·lícules més nominades als premis Gaudí 2027 són «Balandrau, vent salvatge» i «Viva». La primera té 15 nominacions i la segona 13. És la 19a edició dels premis, que atorga l'Acadèmia del Cinema Català.\n\n«Balandrau, vent salvatge» és l'opera prima de Fernando Trullols. Explica una història real del Ripollès. «Viva», d'Aina Clotet, és el seu primer llargmetratge. Està ambientat en una Catalunya d'un futur proper i va guanyar un premi a Canes.\n\nAquest any, per primera vegada, hi havia més candidates en català que en altres llengües.\n\nLa gala de lliurament serà el dissabte 30 de gener del 2027.",
+   "paraules": 100,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/cultura/cinema/balandrau-vent-salvatge-viva-mes-nominades-als-gaudi-2027_1_5938405.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Nominació",
+     "significat": "Proposta d'una persona o obra per ser candidata a un premi."
+    },
+    {
+     "paraula": "Opera prima",
+     "significat": "Primera obra d'un autor o director."
+    }
+   ],
+   "pregunta": "Quantes nominacions té «Balandrau, vent salvatge»?",
+   "resposta": "Quinze.",
+   "quiz": [
+    {
+     "pregunta": "Quina pel·lícula té més nominacions?",
+     "opcions": [
+      "Balandrau, vent salvatge",
+      "Viva",
+      "Corredora"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quan serà la gala dels Gaudí?",
+     "opcions": [
+      "El 30 de gener del 2027",
+      "El 5 de desembre",
+      "El 17 de desembre"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Qui dirigeix «Viva»?",
+     "opcions": [
+      "Aina Clotet",
+      "Fernando Trullols",
+      "Dani Sancho"
+     ],
+     "correcta": 0
     }
    ]
   }
