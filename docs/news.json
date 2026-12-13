@@ -1,434 +1,410 @@
 {
- "data": "2026-12-12",
- "actualitzat": "2026-12-12T06:00:00+00:00",
+ "data": "2026-12-13",
+ "actualitzat": "2026-12-13T05:59:51Z",
  "histories": [
   {
-   "id": "20261212-01",
+   "id": "20261213-01",
    "categoria": "politica",
    "categoria_nom": "Política",
    "ambit": "Catalunya",
-   "titol": "Puigdemont torna a Catalunya després de nou anys",
-   "text": "L'expresident Carles Puigdemont torna a Catalunya aquest dissabte. Fa nou anys que vivia a Bèlgica. Se'n va anar el 2017, després de la declaració d'independència.\n\nAgafarà un avió a les 8 del matí a Brussel·les. Viatjarà amb familiars i amics, però sense polítics. Al Parlament el rebrà el seu president, Josep Rull, amb diputats de diversos partits. Els diputats del PSC, el PP i Vox no assistiran als actes.\n\nPot tornar perquè ja és vigent la llei d'amnistia. També s'ha tancat al Tribunal Suprem la causa del procés. Després visitarà Amer i Girona. S'ha de reunir amb el president Salvador Illa, però encara no hi ha data.",
-   "paraules": 107,
+   "titol": "Puigdemont torna al Parlament després de nou anys",
+   "text": "Carles Puigdemont ha tornat a Catalunya dissabte després de gairebé nou anys fora. Va arribar amb un avió des de Brussel·les i va anar al Parlament.\n\nPot tornar com a ciutadà lliure gràcies a la llei d'amnistia. Els Mossos d'Esquadra van calcular que unes 8.000 persones el van esperar al parc de la Ciutadella i al Parlament.\n\nL'expresident, que és líder de Junts, va dir que torna amb \"les conviccions intactes\". Va renovar el seu compromís amb la independència i va demanar unitat als partits independentistes. També va dir que cal mirar al futur.\n\nPuigdemont es va exiliar a Bèlgica després del referèndum de l'1 d'octubre del 2017. Dijous vinent farà una conferència al Fòrum per explicar els seus plans.",
+   "paraules": 120,
    "minuts": 1,
    "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/politica/puigdemont-surt-waterloo-tots-detalls-retorn-puigdemont_1_5938914.html"
-    },
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/espana/catalunya/2026-12-12/el-regreso-de-carles-puigdemont-a-cataluna-cierra-el-ciclo-politico-del-proces.html"
-    },
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/politica/20261212/11706356/primeras-horas-puigdemont-catalunya-coche-oficial-parlament-visita-amer.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Amnistia",
-     "significat": "Llei que perdona delictes i n'evita el càstig."
+     "enllac": "https://www.lavanguardia.com/politica/20261212/11707017/puigdemont-reivindica-1-recupera-retorica-proces-retorno.html"
     },
-    {
-     "paraula": "Exili",
-     "significat": "Viure lluny del país propi per no poder-hi tornar."
-    }
-   ],
-   "pregunta": "Quants anys ha viscut Puigdemont a Bèlgica?",
-   "resposta": "Nou anys.",
-   "quiz": [
-    {
-     "pregunta": "Des d'on torna Puigdemont?",
-     "opcions": [
-      "De París",
-      "De Brussel·les",
-      "De Roma"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Qui el rebrà al Parlament?",
-     "opcions": [
-      "Salvador Illa",
-      "Pedro Sánchez",
-      "Josep Rull"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Per què pot tornar ara?",
-     "opcions": [
-      "Perquè ja és vigent la llei d'amnistia",
-      "Perquè ha guanyat unes eleccions",
-      "Perquè ha acabat un viatge oficial"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261212-02",
-   "categoria": "politica",
-   "categoria_nom": "Política",
-   "ambit": "Espanya",
-   "titol": "L'Audiència Nacional atura l'extinció de la Fundació Franco",
-   "text": "L'Audiència Nacional ha suspès, de manera cautelar, el procés per extingir la Fundación Francisco Franco. Cautelar vol dir que la mesura és provisional, mentre es decideix el cas.\n\nEl Govern espanyol va demanar a la justícia, el 14 d'abril, que la fundació desaparegués. Segons el Govern, l'entitat fa apologia del franquisme i humilia les víctimes de la dictadura. La fundació va presentar un recurs contra aquesta decisió del ministeri de Cultura.\n\nEl tribunal ha acceptat el recurs. Explica que ara només jutja si el procés seguit pel ministeri era legal. Les raons per extingir la fundació s'examinaran més endavant, en un altre procediment.",
-   "paraules": 103,
-   "minuts": 1,
-   "fonts": [
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/cultura/memoria-historica/l-audiencia-nacional-suspen-cautelarment-l-extincio-fundacio-francisco-franco_1_5939861.html"
-    },
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/espana/2026-12-11/la-audiencia-nacional-da-la-razon-a-la-fundacion-franco-y-suspende-la-ejecucion-del-procedimiento-previo-para-instar-a-su-extincion.html"
+     "enllac": "https://www.ara.cat/politica/puigdemont-torna-catalunya-victoria-brac-dempeus_1_5940761.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Cautelar",
-     "significat": "Provisional: es pren abans de la decisió final."
+     "paraula": "amnistia",
+     "significat": "Llei que perdona delictes o infraccions i anul·la les seves conseqüències."
     },
     {
-     "paraula": "Apologia",
-     "significat": "Elogi o defensa d'una idea o d'una persona."
+     "paraula": "exili",
+     "significat": "Viure fora del teu país perquè no pots tornar-hi."
     }
    ],
-   "pregunta": "Què ha suspès l'Audiència Nacional?",
-   "resposta": "El procés per extingir la Fundación Francisco Franco.",
+   "pregunta": "Per què pot tornar Puigdemont com a ciutadà lliure?",
+   "resposta": "Gràcies a la llei d'amnistia.",
    "quiz": [
     {
-     "pregunta": "Què ha fet l'Audiència Nacional?",
+     "pregunta": "Des d'on va arribar Puigdemont?",
      "opcions": [
-      "Ha tancat la fundació",
-      "Ha canviat la llei",
-      "Ha suspès el procés cautelarment"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Quan va demanar el Govern l'extinció?",
-     "opcions": [
-      "El 14 d'abril",
-      "El 14 de juny",
-      "El 14 d'octubre"
+      "Des de Brussel·les",
+      "Des de París",
+      "Des de Madrid"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Què s'examinarà més endavant?",
+     "pregunta": "Quantes persones el van esperar, segons els Mossos?",
      "opcions": [
-      "Qui paga el judici",
-      "Les raons per extingir la fundació",
-      "On és la seu"
+      "800",
+      "8.000",
+      "80.000"
      ],
      "correcta": 1
+    },
+    {
+     "pregunta": "Què farà dijous vinent al Fòrum?",
+     "opcions": [
+      "Una festa",
+      "Un partit de futbol",
+      "Una conferència sobre els seus plans"
+     ],
+     "correcta": 2
     }
    ]
   },
   {
-   "id": "20261212-03",
+   "id": "20261213-02",
    "categoria": "economia",
    "categoria_nom": "Economia",
    "ambit": "Catalunya",
-   "titol": "Els peatges de la Generalitat pujaran el 2027",
-   "text": "La Generalitat apujarà el preu dels peatges de les seves autopistes l'any 2027. Les tarifes es posen al dia amb la inflació, que és l'augment general dels preus. Segons la informació publicada, la pujada és d'entre el 4% i el 4,81%.\n\nAfecta la C-16, amb el túnel del Cadí i el de Vallvidrera, i la C-32, entre Castelldefels i el Vendrell. Per exemple, un cotxe al túnel del Cadí pagarà 15,24 euros.\n\nEls veïns del Berguedà, la Cerdanya i l'Alt Urgell continuaran passant gratis pel Cadí. El Govern també paga uns 51,5 milions d'euros l'any en descomptes i bonificacions. Diu que vol fomentar una mobilitat amb menys contaminació.",
-   "paraules": 108,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/economia/generalitat-apujara-peatges-dues-carreteres-catalanes-4_25_5939965.html"
-    },
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/economia/20261211/11706345/generalitat-actualiza-peajes-alza-maxima-4-81.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Inflació",
-     "significat": "Pujada general dels preus al llarg del temps."
-    },
-    {
-     "paraula": "Bonificació",
-     "significat": "Descompte que es fa en un preu."
-    }
-   ],
-   "pregunta": "Quant pagarà un cotxe al túnel del Cadí?",
-   "resposta": "15,24 euros.",
-   "quiz": [
-    {
-     "pregunta": "Quan pujaran els peatges?",
-     "opcions": [
-      "El 2027",
-      "El 2030",
-      "Aquest mateix mes"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quant pagarà un cotxe al túnel del Cadí?",
-     "opcions": [
-      "12,28 euros",
-      "15,24 euros",
-      "19,02 euros"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Qui no pagarà pel túnel del Cadí?",
-     "opcions": [
-      "Tots els camioners",
-      "Els conductors joves",
-      "Els veïns de tres comarques"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261212-04",
-   "categoria": "economia",
-   "categoria_nom": "Economia",
-   "ambit": "Espanya",
-   "titol": "Les tarifes dels aeroports pujaran una mica el 2027",
-   "text": "Les tarifes dels aeroports espanyols pujaran un 0,45% l'any 2027. Ho ha decidit la CNMC, l'organisme que vigila els mercats i la competència. La pujada començarà l'1 de gener.\n\nAquestes tarifes les paguen les aerolínies a Aena, l'empresa que gestiona els aeroports. Les aerolínies les inclouen després en el preu dels bitllets. Així, els viatgers acaben pagant-les.\n\nEl Govern havia fixat una pujada anual del 0,33% per als anys 2027 a 2031. La CNMC explica que ha revisat la previsió de passatgers i diversos costos. Per això el 2027 la pujada és una mica més alta que la prevista. Són només uns pocs cèntims per passatger.",
-   "paraules": 106,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/economia/tarifes-d-aena-pujaran-0-45-2027_1_5939393.html"
-    },
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/economia/20261211/11705888/cnmc-sube-tarifas-aeroportuarias-0-45-encima-plan-gobierno.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Aerolínia",
-     "significat": "Companyia que ofereix vols amb avió."
-    },
-    {
-     "paraula": "Tarifa",
-     "significat": "Preu fixat per un servei."
-    }
-   ],
-   "pregunta": "Quant pujaran les tarifes aeroportuàries el 2027?",
-   "resposta": "Un 0,45%.",
-   "quiz": [
-    {
-     "pregunta": "Quin organisme ha aprovat la pujada?",
-     "opcions": [
-      "La UE",
-      "La CNMC",
-      "Aena"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Qui acaba pagant les tarifes?",
-     "opcions": [
-      "Els pilots",
-      "Els ajuntaments",
-      "Els viatgers"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Quina pujada havia fixat el Govern?",
-     "opcions": [
-      "Un 0,33% anual",
-      "Un 3,8% anual",
-      "Un 1% anual"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261212-05",
-   "categoria": "medi_ambient",
-   "categoria_nom": "Medi ambient",
-   "ambit": "Món",
-   "titol": "Mor Punch, el petit macaco famós per un peluix",
-   "text": "Punch, un macaco japonès d'un any, ha mort aquest divendres al zoo d'Ichikawa, al Japó. Es va fer famós a internet perquè no se separava d'un peluix.\n\nLa seva mare el va abandonar poc després de néixer. Els cuidadors del zoo el van criar i li van donar un peluix d'orangutan. El petit el feia servir per sentir-se segur, fins i tot per dormir.\n\nDes de dimecres tenia poca gana i problemes d'estómac. El zoo creu que tenia una inflamació als intestins. Ha dit que explicarà més detalls més endavant.\n\nL'alcalde d'Ichikawa ha agraït l'afecte de tanta gent. Els experts expliquen que les cries de macaco necessiten aprendre aviat a viure amb altres macacos.",
-   "paraules": 114,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/clima-y-medio-ambiente/2026-12-11/muere-punch-el-macaco-de-un-zoo-de-japon-que-se-viralizo-por-no-separarse-de-un-peluche.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Zoo",
-     "significat": "Lloc on es cuiden i es mostren animals."
-    },
-    {
-     "paraula": "Intestí",
-     "significat": "Part de l'aparell digestiu per on passa el menjar."
-    }
-   ],
-   "pregunta": "Per què es va fer famós Punch?",
-   "resposta": "Perquè no se separava d'un peluix.",
-   "quiz": [
-    {
-     "pregunta": "Quin animal era Punch?",
-     "opcions": [
-      "Un ós panda",
-      "Un lloro",
-      "Un macaco japonès"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Quants anys tenia?",
-     "opcions": [
-      "Un",
-      "Cinc",
-      "Deu"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Qui el va criar?",
-     "opcions": [
-      "La seva mare",
-      "Els cuidadors del zoo",
-      "Un veterinari de Madrid"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261212-06",
-   "categoria": "esports",
-   "categoria_nom": "Esports",
-   "ambit": "Món",
-   "titol": "Els Celtics guanyen per primera vegada la Copa NBA",
-   "text": "Els Boston Celtics han guanyat la Copa NBA. Van vèncer els San Antonio Spurs per 94 a 84 a la final, a Indianapolis. És el primer cop que els Celtics guanyen aquest trofeu.\n\nPaul George va anotar 22 punts. Jayson Tatum en va fer 14 i va agafar 18 rebots. El francès Victor Wembanyama va marcar 30 punts pels Spurs, però no va poder evitar la derrota.\n\nL'espanyol Hugo González, de 20 anys, no va sortir a la pista. Tot i això, va ser campió i va rebre el premi de l'equip: 604.985 dòlars.\n\nEls Celtics ja tenien 18 anells de campió de la NBA. La Copa era l'únic trofeu que els faltava.",
+   "titol": "Bauhaus obre una botiga nova a Sant Andreu",
+   "text": "La cadena alemanya Bauhaus ha inaugurat el seu sisè centre a Catalunya. Està a l'avinguda Meridiana, al barri de Sant Andreu de Barcelona.\n\nLa botiga té 3.000 metres quadrats i ocupa el local on abans hi havia un outlet d'El Corte Inglés. Hi ven material de bricolatge, ferreteria, decoració i jardí. L'obertura ha costat 5,5 milions d'euros i dona feina a 45 persones.\n\nBauhaus va néixer l'any 1960 a Mannheim, a Alemanya. Té més de 300 botigues a Europa, 14 d'elles a Espanya. A Catalunya va arribar el 1989 i també té botigues a Gavà, Tarragona i Girona.\n\nEl consell delegat a Espanya, Bart Ginneberge, diu que l'empresa vol seguir creixent a Catalunya.",
    "paraules": 113,
    "minuts": 1,
    "fonts": [
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/deportes/20261212/11706705/94-84-celtics-conquistan-copa-nba-san-antonio-spurs.html"
+     "enllac": "https://www.lavanguardia.com/dinero/20261213/11706335/bauhaus-refuerza-apuesta-catalunya.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Rebot",
-     "significat": "Pilota que agafa un jugador després d'un tir fallat."
-    },
-    {
-     "paraula": "Anell",
-     "significat": "Joia que reben els campions de la NBA."
+     "paraula": "bricolatge",
+     "significat": "Fer arranjaments i petites obres a casa pel teu compte."
     }
    ],
-   "pregunta": "Quin resultat va tenir la final?",
-   "resposta": "94-84 a favor dels Celtics.",
+   "pregunta": "Quantes persones treballaran a la nova botiga?",
+   "resposta": "45 persones.",
    "quiz": [
     {
-     "pregunta": "Quin equip ha guanyat la Copa NBA?",
+     "pregunta": "Quina mena de productes ven Bauhaus?",
      "opcions": [
-      "Boston Celtics",
-      "San Antonio Spurs",
-      "New York Knicks"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quants punts va fer Wembanyama?",
-     "opcions": [
-      "14",
-      "30",
-      "22"
+      "Roba i sabates",
+      "Bricolatge, ferreteria i jardí",
+      "Aliments"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Per què és especial aquesta victòria?",
+     "pregunta": "On està la nova botiga?",
      "opcions": [
-      "Era la primera final de la història",
-      "Hi jugava un equip europeu",
-      "Era l'únic trofeu que faltava als Celtics"
+      "A Girona",
+      "A Gavà",
+      "A Sant Andreu, a Barcelona"
      ],
      "correcta": 2
+    },
+    {
+     "pregunta": "Quant ha costat l'obertura?",
+     "opcions": [
+      "5,5 milions d'euros",
+      "55 milions d'euros",
+      "550.000 euros"
+     ],
+     "correcta": 0
     }
    ]
   },
   {
-   "id": "20261212-07",
+   "id": "20261213-03",
    "categoria": "esports",
    "categoria_nom": "Esports",
    "ambit": "Catalunya",
-   "titol": "El Partizan venç el Barça de bàsquet, 16 anys després",
-   "text": "El Partizan de Belgrad ha guanyat el Barça per 83 a 76 en un partit de l'Euroliga de bàsquet. Es va jugar a Belgrad, a Sèrbia. Feia 16 anys que el Partizan no vencia els blaugrana.\n\nEl Barça arribava amb diverses baixes i només tenia un pivot, Olek Balcerowski. El Partizan, en canvi, venia de quatre derrotes seguides a l'Euroliga.\n\nEl Barça va encaixar 48 punts a la primera part. A la segona només en va anotar 31 i va tenir dificultats per marcar.\n\nEl Partizan va jugar davant més de 20.000 aficionats a Belgrad. Carlik Jones, del Partizan, va ser un dels jugadors destacats. L'entrenador del Barça és Joan Peñarroya, que fa 13 mesos entrenava el Partizan.",
-   "paraules": 118,
+   "titol": "El Barça guanya 0-6 al Màlaga i s'allunya del Madrid",
+   "text": "El Barça ha golejat el Màlaga per 0-6 a la Rosaleda, en un partit de Lliga. El Màlaga és l'últim classificat i encara no ha guanyat cap partit aquesta temporada.\n\nFermín López va fer dos gols. El primer va arribar al minut 15, i el segon abans de la mitja part. Raphinha va marcar de penal i va arribar als 22 gols en 16 partits de Lliga.\n\nEl Barça va tenir gairebé el 80% de la possessió de la pilota. L'entrenador, Hansi Flick, va repetir l'onze que havia jugat contra el Manchester City.\n\nAmb aquesta victòria, el Barça treu onze punts al Reial Madrid, de moment. Els madrilenys juguen diumenge contra l'Osasuna al Bernabéu.",
+   "paraules": 114,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "El País",
-     "enllac": "https://elpais.com/deportes/baloncesto/2026-12-11/el-partizan-ahoga-al-barcelona-y-acaba-con-16-anos-de-derrotas.html"
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/esports/barca/malaga-barca-lliga-2026-2027_1_5939408.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Euroliga",
-     "significat": "Competició de bàsquet entre els millors clubs d'Europa."
+     "paraula": "possessió",
+     "significat": "Temps que un equip té la pilota."
     },
     {
-     "paraula": "Pivot",
-     "significat": "Jugador alt que juga a prop de la cistella."
+     "paraula": "penal",
+     "significat": "Tir directe a porteria des de l'àrea gran, per una falta."
     }
    ],
-   "pregunta": "Quin va ser el resultat del partit?",
-   "resposta": "83-76 a favor del Partizan.",
+   "pregunta": "Quants punts treu el Barça al Madrid?",
+   "resposta": "Onze punts.",
    "quiz": [
     {
-     "pregunta": "Quin equip ha guanyat?",
+     "pregunta": "Quin va ser el resultat del partit?",
      "opcions": [
-      "El Barça",
-      "El Partizan",
-      "El Madrid"
+      "0-2",
+      "0-6",
+      "3-3"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quants anys feia que el Partizan no guanyava el Barça?",
+     "pregunta": "Qui va fer dos gols?",
      "opcions": [
-      "6",
-      "26",
-      "16"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Per què tenia dificultats el Barça?",
-     "opcions": [
-      "Tenia diverses baixes",
-      "No tenia entrenador",
-      "Jugava sense públic"
+      "Fermín López",
+      "Raphinha",
+      "Gerard"
      ],
      "correcta": 0
+    },
+    {
+     "pregunta": "Quin era el lloc del Màlaga a la classificació?",
+     "opcions": [
+      "El primer",
+      "El tercer",
+      "L'últim"
+     ],
+     "correcta": 2
     }
    ]
   },
   {
-   "id": "20261212-08",
+   "id": "20261213-04",
+   "categoria": "esports",
+   "categoria_nom": "Esports",
+   "ambit": "Catalunya",
+   "titol": "Rècord d'espectadors al pàdel del Palau Sant Jordi",
+   "text": "El Palau Sant Jordi de Barcelona ha viscut un rècord d'assistència en un partit de pàdel. En una semifinal van veure el partit 17.448 persones.\n\nL'anterior marca era de 16.920 espectadors. Es va aconseguir el maig passat, a la final de Buenos Aires.\n\nLa semifinal més seguida va enfrontar Arturo Coello i Agustín Tapia, números u del món, contra Franco Stupaczuk i Jon Sanz. Stupaczuk i Sanz van tenir tres pilotes de partit al tercer set. Però Coello i Tapia les van salvar i van guanyar el set per 7-5.\n\nTambé van passar a la final Lebrón i Augsburger, que van remuntar després de perdre el primer set. En la competició femenina, Paula Josemaría i Bea González van guanyar la seva semifinal.",
+   "paraules": 122,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/deportes/20261212/11706884/barcelona-conquista-record-publico-padel-semifinales-recuerdo.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "remuntar",
+     "significat": "Guanyar després d'anar perdent."
+    }
+   ],
+   "pregunta": "Quants espectadors va tenir el partit rècord?",
+   "resposta": "17.448 persones.",
+   "quiz": [
+    {
+     "pregunta": "On es va jugar la semifinal?",
+     "opcions": [
+      "Al Palau Sant Jordi",
+      "A Buenos Aires",
+      "A Madrid"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quantes pilotes de partit van tenir Stupaczuk i Sanz?",
+     "opcions": [
+      "Una",
+      "Dues",
+      "Tres"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Què va passar amb l'antic rècord d'assistència?",
+     "opcions": [
+      "Va quedar igualat",
+      "Va ser superat",
+      "Es va perdre"
+     ],
+     "correcta": 1
+    }
+   ]
+  },
+  {
+   "id": "20261213-05",
+   "categoria": "esports",
+   "categoria_nom": "Esports",
+   "ambit": "Món",
+   "titol": "Man City i Chelsea empaten 3-3 a la Premier League",
+   "text": "El Manchester City i el Chelsea han empatat 3-3 en un partit ple de gols a la Premier League. També van deixar punts el Liverpool, que va empatar 0-0 contra el Leeds.\n\nAixò ajuda l'Arsenal, que és el líder. Si guanya al Bournemouth, pot ampliar l'avantatge.\n\nAl partit de l'Etihad, el Chelsea va marcar primer amb un gol de Colwill. Després, el City va remuntar amb gols d'Haaland, el seu tretzè de la lliga, i de Ndiaye. Al final, Rogers i Palmer van tornar a posar el Chelsea per davant. Però Colwill va marcar sense voler a la seva porteria i el partit va acabar en empat.\n\nA Anfield, el Liverpool va tenir moltes ocasions, però no va marcar cap gol.",
+   "paraules": 121,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/deportes/futbol/20261212/11707014/manchester-city-chelsea-liverpool-tropiezan-arsenal-premier-league.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "remuntar",
+     "significat": "Guanyar després d'anar perdent."
+    },
+    {
+     "paraula": "avantatge",
+     "significat": "Diferència de punts a favor respecte dels altres."
+    }
+   ],
+   "pregunta": "Quin equip es pot beneficiar dels empats?",
+   "resposta": "L'Arsenal.",
+   "quiz": [
+    {
+     "pregunta": "Com va acabar el City-Chelsea?",
+     "opcions": [
+      "3-3",
+      "0-0",
+      "2-1"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Qui va marcar el tretzè gol de lliga?",
+     "opcions": [
+      "Palmer",
+      "Haaland",
+      "Rogers"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Per què va acabar en empat el partit?",
+     "opcions": [
+      "Va plourer",
+      "Va faltar un jugador",
+      "Colwill va marcar a la seva porteria"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261213-06",
    "categoria": "successos",
    "categoria_nom": "Successos",
+   "ambit": "Catalunya",
+   "titol": "Recuperen sa i estalvi un nadó dins d'un cotxe robat",
+   "text": "Els Mossos d'Esquadra investiguen el robatori d'un cotxe amb un nadó dins. Va passar cap a la 1 de la matinada a Sant Adrià de Besòs.\n\nEls pares estaven descarregant el vehicle quan alguns individus se'l van endur. El nadó tenia uns catorze mesos.\n\nImmediatament, els Mossos i la policia local van fer un dispositiu per trobar-lo. Cap a les 2.30 hores, agents de Santa Coloma de Gramenet van localitzar el cotxe aparcat en un carrer. L'infant era a dins i estava en bon estat.\n\nSeguint el protocol, el nadó va ser portat a un hospital per fer-li una revisió. Els Mossos continuen investigant el robatori.",
+   "paraules": 106,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/societat/successos/roben-cotxe-bebe-sant-adria-besos_25_5940674.html"
+    },
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/local/barcelona/20261212/11706813/roban-coche-bebe-plena-madrugada-policia-localiza-sano-salvo.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "dispositiu",
+     "significat": "Grup de persones i mitjans organitzats per fer una feina concreta."
+    }
+   ],
+   "pregunta": "On van trobar el cotxe?",
+   "resposta": "Aparcat en un carrer de Santa Coloma de Gramenet.",
+   "quiz": [
+    {
+     "pregunta": "Quina edat tenia el nadó?",
+     "opcions": [
+      "Uns catorze mesos",
+      "Tres anys",
+      "Una setmana"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quan van trobar el cotxe?",
+     "opcions": [
+      "Cap a les 8 del matí",
+      "Cap a les 2.30 de la matinada",
+      "A migdia"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Per què van portar el nadó a l'hospital?",
+     "opcions": [
+      "Estava ferit",
+      "No volia menjar",
+      "Per fer-li una revisió, segons el protocol"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261213-07",
+   "categoria": "successos",
+   "categoria_nom": "Successos",
+   "ambit": "Catalunya",
+   "titol": "Els Mossos detenen 70 persones en una operació",
+   "text": "Els Mossos d'Esquadra han fet un nou dispositiu Kanpai a tot Catalunya. L'objectiu és actuar contra les persones que cometen molts delictes repetits, la multireincidència.\n\nL'operació va durar des de les 14.00 hores de divendres fins a les 5.00 de dissabte. Hi van participar més de 750 agents dels Mossos. També van col·laborar uns 300 agents d'altres cossos, com la Policia Nacional, la Guàrdia Civil i les policies locals.\n\nEl resultat va ser de 70 persones detingudes i 86 d'investigades. Els agents van identificar 3.203 persones. També van posar 171 denúncies per infringir la llei de seguretat ciutadana i van identificar 310 vehicles.\n\nEls Mossos fan aquest tipus d'operacions de manera simultània en diverses regions policials.",
+   "paraules": 116,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/societat/successos/setanta-detinguts-nou-macrodispositiu-multireincidencia_25_5940659.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "multireincidència",
+     "significat": "Fet de cometre molts delictes una vegada i una altra."
+    },
+    {
+     "paraula": "investigat",
+     "significat": "Persona a la qual la policia o un jutge investiguen, però que no ha estat condemnada."
+    }
+   ],
+   "pregunta": "Quantes persones van ser detingudes?",
+   "resposta": "Setanta.",
+   "quiz": [
+    {
+     "pregunta": "Com es diu el dispositiu?",
+     "opcions": [
+      "Kanpai",
+      "Pla Sol",
+      "Nit Blava"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quants agents dels Mossos hi van participar?",
+     "opcions": [
+      "Uns 75",
+      "Més de 7.500",
+      "Més de 750"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Contra quin problema actua l'operació?",
+     "opcions": [
+      "Els incendis",
+      "La multireincidència",
+      "Els accidents de trànsit"
+     ],
+     "correcta": 1
+    }
+   ]
+  },
+  {
+   "id": "20261213-08",
+   "categoria": "ciencia",
+   "categoria_nom": "Ciència i tecnologia",
    "ambit": "Espanya",
-   "titol": "Julieta rep el trasplantament de pulmons més petit del món",
-   "text": "Julieta és una nena de sis mesos de l'hospital La Paz de Madrid. Ha rebut un trasplantament doble de pulmons. És una de les criatures més petites del món que han passat per aquesta operació.\n\nVa néixer amb una malaltia genètica que no li deixava respirar bé. Aquesta malaltia no té cura. Només un trasplantament la podia salvar.\n\nDurant quatre mesos d'espera, una màquina anomenada ECMO va fer la feina dels pulmons. Treia la sang del cos, l'oxigenava i la tornava.\n\nL'hospital explica que la donant era encara més petita: acabava de néixer. Ara Julieta respira sola. Si tot va bé, podrà passar el Nadal a casa.",
-   "paraules": 107,
+   "titol": "Nena de sis mesos rep un trasplantament inèdit",
+   "text": "L'Hospital La Paz de Madrid ha fet un trasplantament doble de pulmons sense precedents. La receptora, la Julieta, és una de les criatures més petites del món que l'han rebut. Té sis mesos.\n\nLa Julieta tenia una malaltia genètica greu que no li deixava respirar bé. No té cura ni tractament. La seva vida depenia d'un trasplantament, però era molt difícil per la seva edat i la mida dels seus òrgans.\n\nLa donant era un nounat que havia mort. La seva família va decidir donar els òrgans. Els pulmons cabien tots dos a les mans d'un adult.\n\nAra, tres mesos després, la nena respira sola, només amb una mica d'oxigen. Haurà de prendre medicació sempre i fer controls mèdics.",
+   "paraules": 119,
    "minuts": 1,
    "fonts": [
     {
@@ -438,328 +414,100 @@
    ],
    "glossari": [
     {
-     "paraula": "Trasplantament",
-     "significat": "Operació en què es posa un òrgan sa en un cos malalt."
+     "paraula": "trasplantament",
+     "significat": "Operació en què es posa a una persona un òrgan d'una altra."
     },
     {
-     "paraula": "Genètica",
+     "paraula": "genètica",
      "significat": "Que ve dels gens, que es reben dels pares."
     }
    ],
-   "pregunta": "Quant de temps va esperar Julieta el trasplantament amb la màquina ECMO?",
-   "resposta": "Quatre mesos.",
+   "pregunta": "Com respira ara la Julieta?",
+   "resposta": "Sola, només amb una mica d'oxigen.",
    "quiz": [
     {
-     "pregunta": "On està ingressada Julieta?",
+     "pregunta": "En quin hospital van fer l'operació?",
      "opcions": [
-      "A Girona",
-      "A Lleida",
-      "A Madrid"
+      "A Barcelona",
+      "A La Paz, a Madrid",
+      "A París"
      ],
-     "correcta": 2
+     "correcta": 1
     },
     {
-     "pregunta": "Quants mesos té Julieta?",
+     "pregunta": "Quants mesos té la Julieta?",
      "opcions": [
       "Sis",
-      "Dotze",
-      "Dos"
+      "Dos",
+      "Dotze"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Què va fer l'ECMO?",
+     "pregunta": "Per què necessitava un trasplantament?",
      "opcions": [
-      "Va operar la nena",
-      "Va fer la feina dels pulmons",
-      "Va portar els òrgans"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261212-09",
-   "categoria": "successos",
-   "categoria_nom": "Successos",
-   "ambit": "Espanya",
-   "titol": "Un ciberatac afecta l'Organització Nacional de Trasplantaments",
-   "text": "L'Organització Nacional de Trasplantaments (ONT) ha patit un ciberatac aquest divendres. Aquest organisme coordina la donació i el trasplantament d'òrgans a Espanya.\n\nEl Govern encara no sap fins on ha arribat la intrusió. De moment, ningú no ha dit que l'hagi fet.\n\nL'ONT assegura que no s'ha perdut informació delicada. Tampoc no s'ha aturat cap trasplantament, però alguns processos van més lents. L'intercanvi de dades sobre donants es fa per telèfon, com abans.\n\nLa directora de l'ONT diu que han tallat l'accés remot als sistemes. El Centre Criptològic Nacional ha obert una investigació. Segons fonts de la Generalitat, a Catalunya no s'ha detectat cap afectació.",
-   "paraules": 105,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/salut/hackegen-sistemes-l-organitzacio-nacional-trasplantaments_1_5939689.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Ciberatac",
-     "significat": "Intent d'entrar a ordinadors o xarxes d'altres sense permís."
-    },
-    {
-     "paraula": "Donant",
-     "significat": "Persona que dona un òrgan perquè en puguin trasplantar."
-    }
-   ],
-   "pregunta": "Com es fa ara l'intercanvi de dades sobre donants?",
-   "resposta": "Per telèfon.",
-   "quiz": [
-    {
-     "pregunta": "Què coordina l'ONT?",
-     "opcions": [
-      "Les donacions i trasplantaments",
-      "Els trens d'alta velocitat",
-      "Les escoles"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quan es va produir l'atac?",
-     "opcions": [
-      "Dilluns",
-      "Divendres",
-      "Diumenge"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Què han fet davant l'atac?",
-     "opcions": [
-      "Han tancat els hospitals",
-      "Han aturat tots els trasplantaments",
-      "Han tallat l'accés remot"
+      "Es va caure",
+      "Tenia una infecció passatgera",
+      "Una malaltia genètica li impedia respirar bé"
      ],
      "correcta": 2
     }
    ]
   },
   {
-   "id": "20261212-10",
+   "id": "20261213-09",
    "categoria": "ciencia",
    "categoria_nom": "Ciència i tecnologia",
    "ambit": "Món",
-   "titol": "Un fòssil mostra que els espinosaures es mossegaven entre ells",
-   "text": "Uns científics han estudiat un fòssil de mandíbula d'espinosaure. Aquest dinosaure carnívoro és un dels més grans que han existit. El fòssil es va trobar al sud-est del Marroc.\n\nLa peça mesura 22 centímetres. Té onze ferides, que encaixen amb les mossegades d'un altre espinosaure de mida semblant. Els experts diuen que és la primera prova directa que aquests animals es barallaven entre ells.\n\nAlgunes ferides entren un centímetre a l'os. Com que estan cicatritzades en graus diferents, l'animal va sobreviure a, almenys, tres baralles.\n\nEl fòssil té uns 100 milions d'anys. L'estudi s'ha publicat el 9 de desembre a la revista Journal of Vertebrate Paleontology.",
-   "paraules": 106,
+   "titol": "Atacs informàtics exposen dades de clients de tres aerolínies",
+   "text": "Les aerolínies Ryanair, Wizz Air i Jet2 han explicat que han patit atacs informàtics. Les dades personals de milers de clients han quedat exposades.\n\nEn el cas de Ryanair, la fuga va passar en un proveïdor extern de pagaments, anomenat APEXX. Va afectar unes 500.000 persones. Segons l'empresa, hi havia noms, dades de contacte i números de reserva, però no dades de pagament.\n\nJet2 diu que 75.000 clients van quedar afectats. Wizz Air assegura que algú va aconseguir més de mig milió d'adreces de correu electrònic.\n\nWizz Air demana als clients que canviïn la contrasenya. També han de desconfiar de missatges sospitosos que diguin que són de l'aerolínia.",
+   "paraules": 108,
    "minuts": 1,
    "fonts": [
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/ciencia/20261211/11706359/mandibula-fosilizada-prueba-espinosaurios-batian-mordiscos.html"
+     "enllac": "https://www.lavanguardia.com/sucesos/20261212/11706837/ataques-informaticos-afectan-miles-clientes-ryanair-wizz-air-jet2.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Fòssil",
-     "significat": "Resta d'un ésser viu molt antic, convertida en pedra."
+     "paraula": "proveïdor",
+     "significat": "Empresa que ofereix un servei a una altra."
     },
     {
-     "paraula": "Cicatritzar",
-     "significat": "Curar-se una ferida fins que es tanca."
+     "paraula": "contrasenya",
+     "significat": "Paraula secreta per entrar en un compte."
     }
    ],
-   "pregunta": "Quantes ferides té la mandíbula?",
-   "resposta": "Onze.",
+   "pregunta": "Què demana Wizz Air als clients?",
+   "resposta": "Que canviïn la contrasenya.",
    "quiz": [
     {
-     "pregunta": "On es va trobar el fòssil?",
+     "pregunta": "Quines dades de Ryanair no es van veure afectades?",
      "opcions": [
-      "A Austràlia",
-      "Al Marroc",
-      "A Mèxic"
+      "Els noms",
+      "Les dades de pagament",
+      "Els números de reserva"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quants centímetres mesura la peça?",
+     "pregunta": "Quants clients de Jet2 van quedar afectats?",
      "opcions": [
-      "12",
-      "52",
-      "22"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Per què creuen que va sobreviure?",
-     "opcions": [
-      "Les ferides estan cicatritzades",
-      "Era l'animal més gran",
-      "Vivia dins l'aigua"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261212-11",
-   "categoria": "ciencia",
-   "categoria_nom": "Ciència i tecnologia",
-   "ambit": "Món",
-   "titol": "Els pobles de l'Amazònia ja feien pa fa 750 anys",
-   "text": "Es pensava que el pa va arribar a Amèrica amb els conqueridors espanyols. Un nou estudi diu que no és així. Els pobles indígenes de l'Amazònia feien pa fa uns 750 anys.\n\nL'estudi s'ha publicat a la revista Science. Els científics van analitzar 44 mostres de pa indígena, enterrades a la selva i en horts propers a jaciments.\n\nLa datació amb carboni radioactiu va mostrar que algunes mostres són de l'any 1200 aproximadament. Feien la massa amb mandioca, tubercles i blat de moro.\n\nEls experts diuen que l'Amazònia va ser un centre independent d'innovació agrícola. Alguns europeus d'aquella època van descriure aquests mètodes com a «podridura», perquè no els coneixien.",
-   "paraules": 110,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/ciencia/20261210/11705143/espanoles-llevaron-pan-america-estudio-revela-indigenas-amazonia-producian-alimento-mas-750-anos.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Indígena",
-     "significat": "Persona d'un poble que viu en un lloc des de fa molt de temps."
-    },
-    {
-     "paraula": "Mandioca",
-     "significat": "Arrel que es menja i serveix per fer farina."
-    }
-   ],
-   "pregunta": "Quantes mostres de pa van analitzar?",
-   "resposta": "44.",
-   "quiz": [
-    {
-     "pregunta": "Fa quant feien pa a l'Amazònia?",
-     "opcions": [
-      "Uns 75 anys",
-      "Uns 7.500 anys",
-      "Uns 750 anys"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Amb què feien la massa?",
-     "opcions": [
-      "Mandioca, tubercles i blat de moro",
-      "Només arròs",
-      "Patates i pasta"
+      "75.000",
+      "500.000",
+      "7.500"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Per què alguns europeus parlaven de «podridura»?",
+     "pregunta": "Què han de fer els clients amb missatges estranys?",
      "opcions": [
-      "El pa era vell",
-      "No coneixien aquells mètodes",
-      "El pa es feia a l'aigua"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261212-12",
-   "categoria": "cultura",
-   "categoria_nom": "Cultura",
-   "ambit": "Món",
-   "titol": "GTA VI guanya el premi al millor joc de l'any",
-   "text": "El videojoc Grand Theft Auto VI ha guanyat vuit dels nou premis als quals aspirava als Game Awards. Aquests premis es consideren els Oscar dels videojocs. La gala va ser a Los Angeles.\n\nEntre els guardons hi ha el de Joc de l'Any, el més important. També va guanyar els de millor direcció, narrativa i banda sonora. Només va perdre el de millor direcció artística, que va ser per al remake de The Legend of Zelda: Ocarina of Time.\n\nAmb deu premis en total, és el joc més premiat de la història dels Game Awards. El rècord en una sola gala continua sent de Clair Obscur: Expedition 33, amb nou.\n\nEl joc va sortir a finals de novembre, després de 13 anys d'espera.",
-   "paraules": 123,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/cultura/2026-12-11/gta-vi-arrasa-en-los-game-awards-los-oscar-de-los-videojuegos-y-se-alza-como-juego-del-ano-2026.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Banda sonora",
-     "significat": "Música d'una pel·lícula o d'un videojoc."
-    },
-    {
-     "paraula": "Remake",
-     "significat": "Nova versió d'una obra antiga."
-    }
-   ],
-   "pregunta": "Quants anys d'espera va tenir el joc?",
-   "resposta": "13 anys.",
-   "quiz": [
-    {
-     "pregunta": "Quin premi principal va guanyar GTA VI?",
-     "opcions": [
-      "Joc de l'Any",
-      "Millor joc indie",
-      "Millor remake"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "On es va fer la gala?",
-     "opcions": [
-      "A Tòquio",
-      "A Los Angeles",
-      "A Londres"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Qui va guanyar el premi de millor direcció artística?",
-     "opcions": [
-      "GTA VI",
-      "Clair Obscur",
-      "Zelda: Ocarina of Time"
+      "Respondre-los",
+      "Reenviar-los",
+      "Desconfiar-ne"
      ],
      "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261212-13",
-   "categoria": "cultura",
-   "categoria_nom": "Cultura",
-   "ambit": "Món",
-   "titol": "Mor Don McLean, autor de la cançó «American Pie»",
-   "text": "El músic nord-americà Don McLean ha mort aquest dijous als 81 anys. Va morir en un hospital de Palm Springs, a Califòrnia, per una malaltia del cor.\n\nÉs conegut sobretot per la cançó «American Pie», del 1971. És una balada de més de vuit minuts. La lletra s'ha interpretat com un retrat poètic de la cultura popular dels Estats Units.\n\nLa cançó va ser un èxit enorme. Artistes com Madonna, Tori Amos i Garth Brooks n'han fet versions.\n\nMcLean va néixer el 1945 a New Rochelle, a l'estat de Nova York. Va publicar el primer disc, «Tapestry», el 1970. També va fer «Vincent», una cançó dedicada al pintor Vincent van Gogh.",
-   "paraules": 111,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/cultura/musica/mor-don-mclean-l-autor-d-american-pie_1_5939201.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Balada",
-     "significat": "Cançó lenta i melodiosa, sovint sentimental."
-    },
-    {
-     "paraula": "Versió",
-     "significat": "Cançó cantada per un artista diferent de l'original."
-    }
-   ],
-   "pregunta": "Quina és la cançó més coneguda de McLean?",
-   "resposta": "«American Pie».",
-   "quiz": [
-    {
-     "pregunta": "Quants anys tenia McLean?",
-     "opcions": [
-      "61",
-      "81",
-      "71"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "De quin any és «American Pie»?",
-     "opcions": [
-      "1991",
-      "2001",
-      "1971"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Per a qui va fer la cançó «Vincent»?",
-     "opcions": [
-      "Per al pintor Van Gogh",
-      "Per a Madonna",
-      "Per a un amic seu"
-     ],
-     "correcta": 0
     }
    ]
   }
