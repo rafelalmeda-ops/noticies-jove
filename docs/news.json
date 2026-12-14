@@ -1,511 +1,568 @@
 {
- "data": "2026-12-13",
- "actualitzat": "2026-12-13T05:59:51Z",
+ "data": "2026-12-14",
+ "actualitzat": "2026-12-14T06:30:00+00:00",
  "histories": [
   {
-   "id": "20261213-01",
+   "id": "20261214-01",
    "categoria": "politica",
    "categoria_nom": "Política",
    "ambit": "Catalunya",
-   "titol": "Puigdemont torna al Parlament després de nou anys",
-   "text": "Carles Puigdemont ha tornat a Catalunya dissabte després de gairebé nou anys fora. Va arribar amb un avió des de Brussel·les i va anar al Parlament.\n\nPot tornar com a ciutadà lliure gràcies a la llei d'amnistia. Els Mossos d'Esquadra van calcular que unes 8.000 persones el van esperar al parc de la Ciutadella i al Parlament.\n\nL'expresident, que és líder de Junts, va dir que torna amb \"les conviccions intactes\". Va renovar el seu compromís amb la independència i va demanar unitat als partits independentistes. També va dir que cal mirar al futur.\n\nPuigdemont es va exiliar a Bèlgica després del referèndum de l'1 d'octubre del 2017. Dijous vinent farà una conferència al Fòrum per explicar els seus plans.",
-   "paraules": 120,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/politica/20261212/11707017/puigdemont-reivindica-1-recupera-retorica-proces-retorno.html"
-    },
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/politica/puigdemont-torna-catalunya-victoria-brac-dempeus_1_5940761.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "amnistia",
-     "significat": "Llei que perdona delictes o infraccions i anul·la les seves conseqüències."
-    },
-    {
-     "paraula": "exili",
-     "significat": "Viure fora del teu país perquè no pots tornar-hi."
-    }
-   ],
-   "pregunta": "Per què pot tornar Puigdemont com a ciutadà lliure?",
-   "resposta": "Gràcies a la llei d'amnistia.",
-   "quiz": [
-    {
-     "pregunta": "Des d'on va arribar Puigdemont?",
-     "opcions": [
-      "Des de Brussel·les",
-      "Des de París",
-      "Des de Madrid"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quantes persones el van esperar, segons els Mossos?",
-     "opcions": [
-      "800",
-      "8.000",
-      "80.000"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Què farà dijous vinent al Fòrum?",
-     "opcions": [
-      "Una festa",
-      "Un partit de futbol",
-      "Una conferència sobre els seus plans"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261213-02",
-   "categoria": "economia",
-   "categoria_nom": "Economia",
-   "ambit": "Catalunya",
-   "titol": "Bauhaus obre una botiga nova a Sant Andreu",
-   "text": "La cadena alemanya Bauhaus ha inaugurat el seu sisè centre a Catalunya. Està a l'avinguda Meridiana, al barri de Sant Andreu de Barcelona.\n\nLa botiga té 3.000 metres quadrats i ocupa el local on abans hi havia un outlet d'El Corte Inglés. Hi ven material de bricolatge, ferreteria, decoració i jardí. L'obertura ha costat 5,5 milions d'euros i dona feina a 45 persones.\n\nBauhaus va néixer l'any 1960 a Mannheim, a Alemanya. Té més de 300 botigues a Europa, 14 d'elles a Espanya. A Catalunya va arribar el 1989 i també té botigues a Gavà, Tarragona i Girona.\n\nEl consell delegat a Espanya, Bart Ginneberge, diu que l'empresa vol seguir creixent a Catalunya.",
-   "paraules": 113,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/dinero/20261213/11706335/bauhaus-refuerza-apuesta-catalunya.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "bricolatge",
-     "significat": "Fer arranjaments i petites obres a casa pel teu compte."
-    }
-   ],
-   "pregunta": "Quantes persones treballaran a la nova botiga?",
-   "resposta": "45 persones.",
-   "quiz": [
-    {
-     "pregunta": "Quina mena de productes ven Bauhaus?",
-     "opcions": [
-      "Roba i sabates",
-      "Bricolatge, ferreteria i jardí",
-      "Aliments"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "On està la nova botiga?",
-     "opcions": [
-      "A Girona",
-      "A Gavà",
-      "A Sant Andreu, a Barcelona"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Quant ha costat l'obertura?",
-     "opcions": [
-      "5,5 milions d'euros",
-      "55 milions d'euros",
-      "550.000 euros"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261213-03",
-   "categoria": "esports",
-   "categoria_nom": "Esports",
-   "ambit": "Catalunya",
-   "titol": "El Barça guanya 0-6 al Màlaga i s'allunya del Madrid",
-   "text": "El Barça ha golejat el Màlaga per 0-6 a la Rosaleda, en un partit de Lliga. El Màlaga és l'últim classificat i encara no ha guanyat cap partit aquesta temporada.\n\nFermín López va fer dos gols. El primer va arribar al minut 15, i el segon abans de la mitja part. Raphinha va marcar de penal i va arribar als 22 gols en 16 partits de Lliga.\n\nEl Barça va tenir gairebé el 80% de la possessió de la pilota. L'entrenador, Hansi Flick, va repetir l'onze que havia jugat contra el Manchester City.\n\nAmb aquesta victòria, el Barça treu onze punts al Reial Madrid, de moment. Els madrilenys juguen diumenge contra l'Osasuna al Bernabéu.",
-   "paraules": 114,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/esports/barca/malaga-barca-lliga-2026-2027_1_5939408.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "possessió",
-     "significat": "Temps que un equip té la pilota."
-    },
-    {
-     "paraula": "penal",
-     "significat": "Tir directe a porteria des de l'àrea gran, per una falta."
-    }
-   ],
-   "pregunta": "Quants punts treu el Barça al Madrid?",
-   "resposta": "Onze punts.",
-   "quiz": [
-    {
-     "pregunta": "Quin va ser el resultat del partit?",
-     "opcions": [
-      "0-2",
-      "0-6",
-      "3-3"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Qui va fer dos gols?",
-     "opcions": [
-      "Fermín López",
-      "Raphinha",
-      "Gerard"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quin era el lloc del Màlaga a la classificació?",
-     "opcions": [
-      "El primer",
-      "El tercer",
-      "L'últim"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261213-04",
-   "categoria": "esports",
-   "categoria_nom": "Esports",
-   "ambit": "Catalunya",
-   "titol": "Rècord d'espectadors al pàdel del Palau Sant Jordi",
-   "text": "El Palau Sant Jordi de Barcelona ha viscut un rècord d'assistència en un partit de pàdel. En una semifinal van veure el partit 17.448 persones.\n\nL'anterior marca era de 16.920 espectadors. Es va aconseguir el maig passat, a la final de Buenos Aires.\n\nLa semifinal més seguida va enfrontar Arturo Coello i Agustín Tapia, números u del món, contra Franco Stupaczuk i Jon Sanz. Stupaczuk i Sanz van tenir tres pilotes de partit al tercer set. Però Coello i Tapia les van salvar i van guanyar el set per 7-5.\n\nTambé van passar a la final Lebrón i Augsburger, que van remuntar després de perdre el primer set. En la competició femenina, Paula Josemaría i Bea González van guanyar la seva semifinal.",
-   "paraules": 122,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/deportes/20261212/11706884/barcelona-conquista-record-publico-padel-semifinales-recuerdo.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "remuntar",
-     "significat": "Guanyar després d'anar perdent."
-    }
-   ],
-   "pregunta": "Quants espectadors va tenir el partit rècord?",
-   "resposta": "17.448 persones.",
-   "quiz": [
-    {
-     "pregunta": "On es va jugar la semifinal?",
-     "opcions": [
-      "Al Palau Sant Jordi",
-      "A Buenos Aires",
-      "A Madrid"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quantes pilotes de partit van tenir Stupaczuk i Sanz?",
-     "opcions": [
-      "Una",
-      "Dues",
-      "Tres"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Què va passar amb l'antic rècord d'assistència?",
-     "opcions": [
-      "Va quedar igualat",
-      "Va ser superat",
-      "Es va perdre"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261213-05",
-   "categoria": "esports",
-   "categoria_nom": "Esports",
-   "ambit": "Món",
-   "titol": "Man City i Chelsea empaten 3-3 a la Premier League",
-   "text": "El Manchester City i el Chelsea han empatat 3-3 en un partit ple de gols a la Premier League. També van deixar punts el Liverpool, que va empatar 0-0 contra el Leeds.\n\nAixò ajuda l'Arsenal, que és el líder. Si guanya al Bournemouth, pot ampliar l'avantatge.\n\nAl partit de l'Etihad, el Chelsea va marcar primer amb un gol de Colwill. Després, el City va remuntar amb gols d'Haaland, el seu tretzè de la lliga, i de Ndiaye. Al final, Rogers i Palmer van tornar a posar el Chelsea per davant. Però Colwill va marcar sense voler a la seva porteria i el partit va acabar en empat.\n\nA Anfield, el Liverpool va tenir moltes ocasions, però no va marcar cap gol.",
-   "paraules": 121,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/deportes/futbol/20261212/11707014/manchester-city-chelsea-liverpool-tropiezan-arsenal-premier-league.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "remuntar",
-     "significat": "Guanyar després d'anar perdent."
-    },
-    {
-     "paraula": "avantatge",
-     "significat": "Diferència de punts a favor respecte dels altres."
-    }
-   ],
-   "pregunta": "Quin equip es pot beneficiar dels empats?",
-   "resposta": "L'Arsenal.",
-   "quiz": [
-    {
-     "pregunta": "Com va acabar el City-Chelsea?",
-     "opcions": [
-      "3-3",
-      "0-0",
-      "2-1"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Qui va marcar el tretzè gol de lliga?",
-     "opcions": [
-      "Palmer",
-      "Haaland",
-      "Rogers"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Per què va acabar en empat el partit?",
-     "opcions": [
-      "Va plourer",
-      "Va faltar un jugador",
-      "Colwill va marcar a la seva porteria"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261213-06",
-   "categoria": "successos",
-   "categoria_nom": "Successos",
-   "ambit": "Catalunya",
-   "titol": "Recuperen sa i estalvi un nadó dins d'un cotxe robat",
-   "text": "Els Mossos d'Esquadra investiguen el robatori d'un cotxe amb un nadó dins. Va passar cap a la 1 de la matinada a Sant Adrià de Besòs.\n\nEls pares estaven descarregant el vehicle quan alguns individus se'l van endur. El nadó tenia uns catorze mesos.\n\nImmediatament, els Mossos i la policia local van fer un dispositiu per trobar-lo. Cap a les 2.30 hores, agents de Santa Coloma de Gramenet van localitzar el cotxe aparcat en un carrer. L'infant era a dins i estava en bon estat.\n\nSeguint el protocol, el nadó va ser portat a un hospital per fer-li una revisió. Els Mossos continuen investigant el robatori.",
-   "paraules": 106,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/successos/roben-cotxe-bebe-sant-adria-besos_25_5940674.html"
-    },
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/local/barcelona/20261212/11706813/roban-coche-bebe-plena-madrugada-policia-localiza-sano-salvo.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "dispositiu",
-     "significat": "Grup de persones i mitjans organitzats per fer una feina concreta."
-    }
-   ],
-   "pregunta": "On van trobar el cotxe?",
-   "resposta": "Aparcat en un carrer de Santa Coloma de Gramenet.",
-   "quiz": [
-    {
-     "pregunta": "Quina edat tenia el nadó?",
-     "opcions": [
-      "Uns catorze mesos",
-      "Tres anys",
-      "Una setmana"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quan van trobar el cotxe?",
-     "opcions": [
-      "Cap a les 8 del matí",
-      "Cap a les 2.30 de la matinada",
-      "A migdia"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Per què van portar el nadó a l'hospital?",
-     "opcions": [
-      "Estava ferit",
-      "No volia menjar",
-      "Per fer-li una revisió, segons el protocol"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261213-07",
-   "categoria": "successos",
-   "categoria_nom": "Successos",
-   "ambit": "Catalunya",
-   "titol": "Els Mossos detenen 70 persones en una operació",
-   "text": "Els Mossos d'Esquadra han fet un nou dispositiu Kanpai a tot Catalunya. L'objectiu és actuar contra les persones que cometen molts delictes repetits, la multireincidència.\n\nL'operació va durar des de les 14.00 hores de divendres fins a les 5.00 de dissabte. Hi van participar més de 750 agents dels Mossos. També van col·laborar uns 300 agents d'altres cossos, com la Policia Nacional, la Guàrdia Civil i les policies locals.\n\nEl resultat va ser de 70 persones detingudes i 86 d'investigades. Els agents van identificar 3.203 persones. També van posar 171 denúncies per infringir la llei de seguretat ciutadana i van identificar 310 vehicles.\n\nEls Mossos fan aquest tipus d'operacions de manera simultània en diverses regions policials.",
+   "titol": "Mor Pasqual Maragall als 85 anys",
+   "text": "Pasqual Maragall ha mort als 85 anys. Va ser alcalde de Barcelona i president de la Generalitat de Catalunya.\n\nCom a alcalde, va estar al capdavant de la ciutat quan es van celebrar els Jocs Olímpics. Per això se'l coneix com l'alcalde olímpic.\n\nL'octubre del 2007 va explicar que tenia Alzheimer. Va dir que lluitaria contra la malaltia i que volia acabar amb els prejudicis. El 2008 va crear la Fundació Pasqual Maragall, que impulsa la recerca sobre aquesta malaltia.\n\nLa vetlla pública serà dimecres al Palau de la Generalitat. Molts polítics han expressat les seves reaccions a la seva mort. Maragall deia que no hi ha res escrit que digui que la malaltia sigui invencible.",
    "paraules": 116,
    "minuts": 1,
    "fonts": [
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/successos/setanta-detinguts-nou-macrodispositiu-multireincidencia_25_5940659.html"
+     "enllac": "https://www.ara.cat/politica/adeu-pasqual-maragall-alcalde-olimpic-president-mes-estimat_1_5085492.html"
+    },
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/politica/llegat-maragall-investigacio-l-alzheimer_1_5234350.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "multireincidència",
-     "significat": "Fet de cometre molts delictes una vegada i una altra."
+     "paraula": "Alzheimer",
+     "significat": "Malaltia del cervell que fa perdre la memòria poc a poc."
     },
     {
-     "paraula": "investigat",
-     "significat": "Persona a la qual la policia o un jutge investiguen, però que no ha estat condemnada."
+     "paraula": "vetlla",
+     "significat": "Acte en què la gent s'acomiada d'una persona que ha mort."
     }
    ],
-   "pregunta": "Quantes persones van ser detingudes?",
-   "resposta": "Setanta.",
+   "pregunta": "Quina malaltia va explicar Maragall que tenia?",
+   "resposta": "Alzheimer.",
    "quiz": [
     {
-     "pregunta": "Com es diu el dispositiu?",
+     "pregunta": "Quina edat tenia Maragall quan va morir?",
      "opcions": [
-      "Kanpai",
-      "Pla Sol",
-      "Nit Blava"
+      "85 anys",
+      "75 anys",
+      "95 anys"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quants agents dels Mossos hi van participar?",
+     "pregunta": "On serà la vetlla pública?",
      "opcions": [
-      "Uns 75",
-      "Més de 7.500",
-      "Més de 750"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Contra quin problema actua l'operació?",
-     "opcions": [
-      "Els incendis",
-      "La multireincidència",
-      "Els accidents de trànsit"
+      "Al Camp Nou",
+      "Al Palau de la Generalitat",
+      "A la Sagrada Família"
      ],
      "correcta": 1
+    },
+    {
+     "pregunta": "Per què va crear una fundació el 2008?",
+     "opcions": [
+      "Per fer esport",
+      "Per ensenyar història",
+      "Per impulsar la recerca sobre l'Alzheimer"
+     ],
+     "correcta": 2
     }
    ]
   },
   {
-   "id": "20261213-08",
-   "categoria": "ciencia",
-   "categoria_nom": "Ciència i tecnologia",
+   "id": "20261214-02",
+   "categoria": "economia",
+   "categoria_nom": "Economia",
    "ambit": "Espanya",
-   "titol": "Nena de sis mesos rep un trasplantament inèdit",
-   "text": "L'Hospital La Paz de Madrid ha fet un trasplantament doble de pulmons sense precedents. La receptora, la Julieta, és una de les criatures més petites del món que l'han rebut. Té sis mesos.\n\nLa Julieta tenia una malaltia genètica greu que no li deixava respirar bé. No té cura ni tractament. La seva vida depenia d'un trasplantament, però era molt difícil per la seva edat i la mida dels seus òrgans.\n\nLa donant era un nounat que havia mort. La seva família va decidir donar els òrgans. Els pulmons cabien tots dos a les mans d'un adult.\n\nAra, tres mesos després, la nena respira sola, només amb una mica d'oxigen. Haurà de prendre medicació sempre i fer controls mèdics.",
-   "paraules": 119,
+   "titol": "Els aliments frescos pugen de preu abans de Nadal",
+   "text": "Els preus dels aliments frescos pugen més que la inflació general. Segons l'Institut Nacional d'Estadística, al novembre van pujar un 5,2%. La inflació general va ser del 4,1%.\n\nL'organització de consumidors OCU calcula que el dinar de Nadal pot costar un 8,6% més que l'any passat. Seria l'augment més gran des del 2018.\n\nAlguns productes han pujat molt. La pularda costa un 72% més i les cloïsses un 27% més. Només baixen el besuc i les ostres, que venien de preus molt alts.\n\nEls experts diuen que els aliments processats i de rebost es mantenen més estables. Els frescos són els que més fan pujar la cistella de la compra.",
+   "paraules": 110,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/salut/julieta-nado-pulmons-trasplantats-mes-petits-mon_1_5939949.html"
+     "nom": "El País",
+     "enllac": "https://elpais.com/economia/2026-12-14/el-precio-de-los-alimentos-frescos-no-da-tregua-a-las-puertas-de-la-navidad.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "trasplantament",
-     "significat": "Operació en què es posa a una persona un òrgan d'una altra."
+     "paraula": "inflació",
+     "significat": "Pujada general dels preus al llarg del temps."
     },
     {
-     "paraula": "genètica",
-     "significat": "Que ve dels gens, que es reben dels pares."
+     "paraula": "pularda",
+     "significat": "Gallina jove criada per ser menjada."
     }
    ],
-   "pregunta": "Com respira ara la Julieta?",
-   "resposta": "Sola, només amb una mica d'oxigen.",
+   "pregunta": "Quant més pot costar el dinar de Nadal segons l'OCU?",
+   "resposta": "Un 8,6% més que l'any passat.",
    "quiz": [
     {
-     "pregunta": "En quin hospital van fer l'operació?",
+     "pregunta": "Quant van pujar els aliments frescos al novembre?",
      "opcions": [
-      "A Barcelona",
-      "A La Paz, a Madrid",
-      "A París"
+      "Un 2,3%",
+      "Un 5,2%",
+      "Un 8,6%"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quants mesos té la Julieta?",
+     "pregunta": "Quin producte ha pujat un 72%?",
      "opcions": [
-      "Sis",
-      "Dos",
-      "Dotze"
+      "La pularda",
+      "La lubina",
+      "El pernil"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Per què necessitava un trasplantament?",
+     "pregunta": "Quins productes baixen de preu?",
      "opcions": [
-      "Es va caure",
-      "Tenia una infecció passatgera",
-      "Una malaltia genètica li impedia respirar bé"
+      "Les cloïsses i la pularda",
+      "El pernil i el xai",
+      "El besuc i les ostres"
      ],
      "correcta": 2
     }
    ]
   },
   {
-   "id": "20261213-09",
-   "categoria": "ciencia",
-   "categoria_nom": "Ciència i tecnologia",
-   "ambit": "Món",
-   "titol": "Atacs informàtics exposen dades de clients de tres aerolínies",
-   "text": "Les aerolínies Ryanair, Wizz Air i Jet2 han explicat que han patit atacs informàtics. Les dades personals de milers de clients han quedat exposades.\n\nEn el cas de Ryanair, la fuga va passar en un proveïdor extern de pagaments, anomenat APEXX. Va afectar unes 500.000 persones. Segons l'empresa, hi havia noms, dades de contacte i números de reserva, però no dades de pagament.\n\nJet2 diu que 75.000 clients van quedar afectats. Wizz Air assegura que algú va aconseguir més de mig milió d'adreces de correu electrònic.\n\nWizz Air demana als clients que canviïn la contrasenya. També han de desconfiar de missatges sospitosos que diguin que són de l'aerolínia.",
-   "paraules": 108,
+   "id": "20261214-03",
+   "categoria": "economia",
+   "categoria_nom": "Economia",
+   "ambit": "Catalunya",
+   "titol": "Les vendes de cava cauen menys que fa uns mesos",
+   "text": "Les vendes de cava han baixat un 6,89% en els nou primers mesos del 2026. La caiguda és més petita que la del primer semestre, que va ser del 8,22%.\n\nEn valor, les vendes han crescut a països com Bèlgica (2,25%) i el Regne Unit (6,64%). A Espanya han baixat un 2,1%.\n\nL'any 2025 les vendes van caure un 12,88%. Es van vendre 190 milions d'ampolles, menys que els 253 milions del 2023.\n\nLa presidenta de la DO Cava, Marta Vidal, diu que hi ha senyals de millora. També explica que el darrer trimestre de l'any serà clau per confirmar-ho.",
+   "paraules": 100,
    "minuts": 1,
    "fonts": [
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/sucesos/20261212/11706837/ataques-informaticos-afectan-miles-clientes-ryanair-wizz-air-jet2.html"
+     "enllac": "https://www.lavanguardia.com/economia/20261214/11707250/ventas-cava-atenuan-caida-6-8-primeros-nueve-meses-ano.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "proveïdor",
-     "significat": "Empresa que ofereix un servei a una altra."
+     "paraula": "trimestre",
+     "significat": "Període de tres mesos."
     },
     {
-     "paraula": "contrasenya",
-     "significat": "Paraula secreta per entrar en un compte."
+     "paraula": "DO",
+     "significat": "Denominació d'origen: nom que protegeix un producte d'un lloc concret."
     }
    ],
-   "pregunta": "Què demana Wizz Air als clients?",
-   "resposta": "Que canviïn la contrasenya.",
+   "pregunta": "Quantes ampolles de cava es van vendre el 2025?",
+   "resposta": "190 milions.",
    "quiz": [
     {
-     "pregunta": "Quines dades de Ryanair no es van veure afectades?",
+     "pregunta": "Quant han baixat les vendes de cava fins al setembre?",
      "opcions": [
-      "Els noms",
-      "Les dades de pagament",
-      "Els números de reserva"
+      "Un 12,88%",
+      "Un 6,89%",
+      "Un 2,1%"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quants clients de Jet2 van quedar afectats?",
+     "pregunta": "En quin país han crescut les vendes en valor?",
      "opcions": [
-      "75.000",
-      "500.000",
-      "7.500"
+      "Al Regne Unit",
+      "A Alemanya",
+      "A Espanya"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Què han de fer els clients amb missatges estranys?",
+     "pregunta": "Què farà clau el darrer trimestre?",
      "opcions": [
-      "Respondre-los",
-      "Reenviar-los",
-      "Desconfiar-ne"
+      "Baixar els preus",
+      "Tancar bodegues",
+      "Confirmar si la situació millora"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261214-04",
+   "categoria": "medi_ambient",
+   "categoria_nom": "Medi ambient",
+   "ambit": "Món",
+   "titol": "Europa debat una nova categoria de cotxes: els VEEF",
+   "text": "El Parlament Europeu debat aquest dimarts crear una nova classe de cotxes, els VEEF. Són vehicles amb motor de combustió que només podrien funcionar amb combustibles escollits, de tipus renovable.\n\nEls combustibles renovables es fan amb matèria orgànica, com cultius o oli usat. Els sintètics són una altra opció, però ara són molt cars.\n\nAlgunes organitzacions ecologistes i experts diuen que això podria alentir l'arribada dels cotxes elèctrics. Creuen que no baixaria prou les emissions.\n\nEls qui els defensen diuen que els VEEF poden ajudar a reduir la contaminació del transport. Una organització diu que omplir el dipòsit costaria de dues a set vegades més que carregar un cotxe elèctric.",
+   "paraules": 110,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/clima-y-medio-ambiente/2026-12-14/que-son-los-nuevos-coches-veef-y-por-que-podrian-frenar-la-llegada-de-vehiculos-electricos.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "emissions",
+     "significat": "Gasos contaminants que surten del tub d'escapament."
+    },
+    {
+     "paraula": "sintètic",
+     "significat": "Fet pels humans en un laboratori, no extret de la natura."
+    }
+   ],
+   "pregunta": "Què debat el Parlament Europeu?",
+   "resposta": "Crear una nova categoria de cotxes anomenada VEEF.",
+   "quiz": [
+    {
+     "pregunta": "Quan debat el tema el Parlament Europeu?",
+     "opcions": [
+      "Dilluns",
+      "Dimarts",
+      "Divendres"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Amb què es fan els combustibles renovables?",
+     "opcions": [
+      "Amb matèria orgànica",
+      "Amb carbó",
+      "Amb electricitat només"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Què temen els ecologistes?",
+     "opcions": [
+      "Que pugin els preus del pa",
+      "Que hi hagi menys cotxes",
+      "Que els cotxes elèctrics arribin més tard"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261214-05",
+   "categoria": "esports",
+   "categoria_nom": "Esports",
+   "ambit": "Catalunya",
+   "titol": "Lebrón i Augsburger guanyen la final de pàdel a Barcelona",
+   "text": "Juan Lebrón i Leo Augsburger han guanyat la final del Premier Padel Finals a Barcelona. Han vençut Tapia i Coello, que eren els campions del circuit.\n\nEl partit va durar 2 hores i 46 minuts. Lebrón i Augsburger van guanyar el primer set per 7-5. Tapia i Coello van guanyar el segon, 6-7, i van forçar el tercer set.\n\nEl tercer set també es va decidir en un desempat. Lebrón i Augsburger el van guanyar per 7-6.\n\nEn categoria femenina, Paula Josemaría i Bea González van guanyar per 6-4 i 6-2. Bea González ha repetit el títol de l'any anterior a Barcelona. Elles han guanyat vuit títols aquest any.",
+   "paraules": 109,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/deportes/20261213/11707392/lebron-augsburger-destronan-reyes-padel-final-leyenda.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "desempat",
+     "significat": "Joc especial que es juga quan dos rivals van empatats en un set."
+    }
+   ],
+   "pregunta": "Quant va durar la final masculina?",
+   "resposta": "2 hores i 46 minuts.",
+   "quiz": [
+    {
+     "pregunta": "Quina parella va guanyar la final masculina?",
+     "opcions": [
+      "Tapia i Coello",
+      "Galán i Chingotto",
+      "Lebrón i Augsburger"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "On es va jugar la final?",
+     "opcions": [
+      "Al Palau Sant Jordi",
+      "Al Bernabéu",
+      "Al Camp Nou"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Com va acabar el tercer set?",
+     "opcions": [
+      "Amb un 6-0",
+      "Amb un desempat de 7-6",
+      "Amb un 6-4"
+     ],
+     "correcta": 1
+    }
+   ]
+  },
+  {
+   "id": "20261214-06",
+   "categoria": "esports",
+   "categoria_nom": "Esports",
+   "ambit": "Espanya",
+   "titol": "El Reial Madrid golejà l'Osasuna per 5-0",
+   "text": "El Reial Madrid va guanyar per 5-0 l'Osasuna al Santiago Bernabéu. Va ser l'últim partit de l'any a casa. El Madrid va dominar el partit sense passar cap sobresalt.\n\nVinícius va marcar un gol des de lluny. També va tornar a jugar Mendy, set mesos després del seu darrer partit. El cinquè gol el va marcar Espí.\n\nL'Osasuna va jugar amb molts jugadors darrere per defensar-se. El Madrid va accelerar en alguns moments i va aconseguir marcar. El públic del Bernabéu havia estat exigent amb Vinícius, però aquesta vegada es va reconciliar amb ell.\n\nMalgrat la victòria, el Madrid continua a vuit punts del Barcelona a la Lliga.",
+   "paraules": 108,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/deportes/futbol/2026-12-13/fiesta-de-fin-de-ano-en-el-bernabeu-con-goleada-del-madrid-a-osasuna.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "golejada",
+     "significat": "Victòria amb molts gols de diferència."
+    }
+   ],
+   "pregunta": "Quants punts per sota del Barcelona és el Madrid?",
+   "resposta": "Vuit punts.",
+   "quiz": [
+    {
+     "pregunta": "Com va acabar el partit?",
+     "opcions": [
+      "5-0",
+      "3-0",
+      "2-1"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Qui va tornar a jugar després de set mesos?",
+     "opcions": [
+      "Vinícius",
+      "Mendy",
+      "Espí"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Qui va marcar el cinquè gol?",
+     "opcions": [
+      "Vinícius",
+      "Mendy",
+      "Espí"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261214-07",
+   "categoria": "successos",
+   "categoria_nom": "Successos",
+   "ambit": "Catalunya",
+   "titol": "Incendi en una nau industrial de Vic sense ferits",
+   "text": "Un incendi va afectar una nau industrial al Parc d'Activitats Econòmiques d'Osona, a Vic. El foc va començar dissabte a la tarda.\n\nL'avís es va rebre a les 19.22 hores. Les persones que treballaven a la nau van poder sortir per elles mateixes. No hi ha hagut ferits.\n\nL'edifici es va ensorrar durant la nit. Els Bombers de la Generalitat van enviar fins a catorze dotacions i un equip de drons.\n\nDiumenge al matí, el foc ja estava controlat. Deu dotacions i una vintena de bombers van continuar treballant per apagar-lo del tot. Els bombers van entrar a l'edifici ensorrat per atacar el foc des de dins.",
+   "paraules": 107,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/sucesos/20261213/11707338/espectaculares-imagenes-incendio-nave-industrial-vic.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "dotació",
+     "significat": "Grup de bombers amb el seu camió i material."
+    },
+    {
+     "paraula": "nau industrial",
+     "significat": "Edifici gran on hi ha una fàbrica o un magatzem."
+    }
+   ],
+   "pregunta": "Hi va haver ferits en l'incendi?",
+   "resposta": "No, ningú no va resultar ferit.",
+   "quiz": [
+    {
+     "pregunta": "A quina ciutat va ser l'incendi?",
+     "opcions": [
+      "A Girona",
+      "A Vic",
+      "A Reus"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "A quina hora es va rebre l'avís?",
+     "opcions": [
+      "A les 19.22 hores",
+      "A les 9.22 hores",
+      "A les 12.00 hores"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Què va passar amb l'edifici durant la nit?",
+     "opcions": [
+      "Es va tancar",
+      "Es va buidar",
+      "Es va ensorrar"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261214-08",
+   "categoria": "successos",
+   "categoria_nom": "Successos",
+   "ambit": "Catalunya",
+   "titol": "El 112 rep cada dia 700 trucades innecessàries",
+   "text": "El 112 de Catalunya rep cada dia entre 8.000 i 10.000 trucades. Són unes set trucades cada minut, o un telèfon que sona cada vuit segons.\n\nUns 700 d'aquests avisos no són emergències. El 112 recorda que serveix per a situacions de risc vital i no per demanar informació.\n\nEls operadors atenen la trucada des dels centres de Reus i de l'Hospitalet de Llobregat. Després passen l'avís als Bombers, als Mossos d'Esquadra o al servei que toqui.\n\nFer servir bé el 112 ajuda que les persones que ho necessiten de debò siguin ateses abans. Si no és una emergència, no cal trucar-hi.",
+   "paraules": 102,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/societat/successos/112-aten-dia-700-trucades-no-hauria-rebre_1_5932388.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "emergència",
+     "significat": "Situació greu que cal atendre de pressa."
+    },
+    {
+     "paraula": "operador",
+     "significat": "Persona que contesta les trucades."
+    }
+   ],
+   "pregunta": "Per a què serveix el 112?",
+   "resposta": "Per a situacions de risc vital.",
+   "quiz": [
+    {
+     "pregunta": "Quantes trucades innecessàries rep cada dia?",
+     "opcions": [
+      "Unes 70",
+      "Unes 700",
+      "Unes 7.000"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Des de quins centres s'atenen les trucades?",
+     "opcions": [
+      "Reus i l'Hospitalet",
+      "Girona i Lleida",
+      "Tarragona i Sabadell"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Per què cal fer-lo servir bé?",
+     "opcions": [
+      "Perquè sigui més car",
+      "Perquè hi hagi menys operadors",
+      "Perquè qui ho necessita sigui atès abans"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261214-09",
+   "categoria": "ciencia",
+   "categoria_nom": "Ciència i tecnologia",
+   "ambit": "Món",
+   "titol": "Ratolins creixen fora de l'úter fins a mig embaràs",
+   "text": "Uns científics han fet créixer embrions de ratolí fora de l'úter de la mare. Els han mantingut vius fins al dia 9,5, que és més o menys la meitat dels 20 dies que dura la gestació d'un ratolí.\n\nL'equip de Jacob Hanna, de l'Institut Weizmann d'Israel, ha dissenyat un mètode per etapes. Primer els embrions creixen en un medi especial. Després es fixen en una superfície del laboratori. Més tard s'usen recipients que giren.\n\nEls embrions ja tenien cervell i budell. Els investigadors van veure com bategava el cor.\n\nEls resultats s'han publicat en un estudi previ, i obren la porta a fer-ho també amb humans.",
+   "paraules": 106,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/ciencia/2026-12-14/el-desarrollo-de-embriones-de-raton-fuera-del-utero-hasta-la-mitad-de-la-gestacion-abre-la-posibilidad-de-hacerlo-en-humanos.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "embrió",
+     "significat": "Ésser viu en les primeres fases del seu desenvolupament."
+    },
+    {
+     "paraula": "gestació",
+     "significat": "Temps que una cria creix dins la mare."
+    }
+   ],
+   "pregunta": "Fins a quin dia han crescut els embrions?",
+   "resposta": "Fins al dia 9,5.",
+   "quiz": [
+    {
+     "pregunta": "On han crescut els embrions de ratolí?",
+     "opcions": [
+      "Dins la mare",
+      "Al laboratori",
+      "En un riu"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quant dura la gestació d'un ratolí?",
+     "opcions": [
+      "20 dies",
+      "9 dies",
+      "60 dies"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Què van veure els investigadors?",
+     "opcions": [
+      "Que els ratolins corrien",
+      "Que els embrions parlaven",
+      "Que el cor bategava"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261214-10",
+   "categoria": "cultura",
+   "categoria_nom": "Cultura",
+   "ambit": "Catalunya",
+   "titol": "El cant dels ocells, la peça de pau de Casals",
+   "text": "El 2026 es compleixen 150 anys del naixement de Pau Casals. Va néixer a El Vendrell el 29 de desembre del 1876.\n\nEl 1941, a Prades, a França, Casals va tocar amb el violoncel El cant dels ocells. És una cançó de Nadal catalana que li cantava la seva mare. Els refugiats espanyols que l'escoltaven van plorar.\n\nDes de llavors, va tancar els seus concerts amb aquesta peça. Es va convertir en un símbol de pau.\n\nVa néixer a El Vendrell i va morir a Puerto Rico als 96 anys. Aquests dies se sentirà en diversos concerts. Per exemple, obrirà el concert de Sant Esteve del Palau de la Música Catalana, el 26 de desembre.",
+   "paraules": 115,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/cultura/2026-12-14/la-musica-de-navidad-con-la-que-pau-casals-pidio-paz-y-libertad-desde-el-exilio.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "exili",
+     "significat": "Viure lluny del teu país perquè no hi pots viure."
+    },
+    {
+     "paraula": "violoncel",
+     "significat": "Instrument de corda gran que es toca assegut."
+    }
+   ],
+   "pregunta": "Quin instrument tocava Pau Casals?",
+   "resposta": "El violoncel.",
+   "quiz": [
+    {
+     "pregunta": "On va néixer Pau Casals?",
+     "opcions": [
+      "A Prades",
+      "A El Vendrell",
+      "A Barcelona"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quina cançó va tancar els seus concerts?",
+     "opcions": [
+      "El cant dels ocells",
+      "La Santa Espina",
+      "El Pessebre"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quin símbol va esdevenir la peça?",
+     "opcions": [
+      "De guerra",
+      "De festa",
+      "De pau"
      ],
      "correcta": 2
     }
