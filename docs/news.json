@@ -1,570 +1,765 @@
 {
- "data": "2026-12-14",
- "actualitzat": "2026-12-14T06:30:00+00:00",
+ "data": "2026-12-15",
+ "actualitzat": "2026-12-15T06:30:00Z",
  "histories": [
   {
-   "id": "20261214-01",
+   "id": "20261215-01",
+   "categoria": "politica",
+   "categoria_nom": "Política",
+   "ambit": "Espanya",
+   "titol": "Sánchez i Feijóo preparen el traspàs de poders",
+   "text": "Pedro Sánchez, president en funcions, i Alberto Núñez Feijóo, líder del PP, s'han reunit dilluns. La reunió ha durat dues hores i ha estat al Palau de la Moncloa. Han acordat crear un equip de treball conjunt per preparar el traspàs de poders.\n\nCada part ja ha triat els seus representants. Feijóo ha explicat que també hi participarà Vox. Ha proposat que aquest partit designi una persona més per formar part de l'equip.\n\nFeijóo ha dit que la reunió ha anat amb normalitat i cordialitat. Segons La Vanguardia, ha demanat informació sobre sis temes, com els pressupostos i les relacions amb altres països. Vol les respostes per escrit. El diari afegeix que podria arribar a la Moncloa a mitjan gener.",
+   "paraules": 120,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/politica/acaba-reunio-feijoo-sanchez-pel-traspas-poders-despres-dues-hores_1_5942840.html"
+    },
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/politica/20261215/11708476/feijoo-incorpora-vox-proceso-traspaso-poderes-sanchez.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "traspàs de poders",
+     "significat": "El canvi d'un govern a un altre."
+    },
+    {
+     "paraula": "en funcions",
+     "significat": "Que continua governant fins que n'hi hagi un de nou."
+    }
+   ],
+   "pregunta": "Quant de temps va durar la reunió?",
+   "resposta": "Dues hores.",
+   "quiz": [
+    {
+     "pregunta": "Què han acordat Sánchez i Feijóo?",
+     "opcions": [
+      "Crear un equip de treball conjunt",
+      "Convocar noves eleccions",
+      "Fer un viatge a Brussel·les"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quin partit s'hi incorporarà a proposta de Feijóo?",
+     "opcions": [
+      "Junts",
+      "Vox",
+      "ERC"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Per què Feijóo demana informació a Sánchez?",
+     "opcions": [
+      "Per preparar la seva arribada al govern",
+      "Per canviar el nom del partit",
+      "Per anar de vacances"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261215-02",
    "categoria": "politica",
    "categoria_nom": "Política",
    "ambit": "Catalunya",
-   "titol": "Mor Pasqual Maragall als 85 anys",
-   "text": "Pasqual Maragall ha mort als 85 anys. Va ser alcalde de Barcelona i president de la Generalitat de Catalunya.\n\nCom a alcalde, va estar al capdavant de la ciutat quan es van celebrar els Jocs Olímpics. Per això se'l coneix com l'alcalde olímpic.\n\nL'octubre del 2007 va explicar que tenia Alzheimer. Va dir que lluitaria contra la malaltia i que volia acabar amb els prejudicis. El 2008 va crear la Fundació Pasqual Maragall, que impulsa la recerca sobre aquesta malaltia.\n\nLa vetlla pública serà dimecres al Palau de la Generalitat. Molts polítics han expressat les seves reaccions a la seva mort. Maragall deia que no hi ha res escrit que digui que la malaltia sigui invencible.",
-   "paraules": 116,
+   "titol": "Catalunya prepara el funeral de Pasqual Maragall",
+   "text": "Pasqual Maragall, expresident de la Generalitat i exalcalde de Barcelona, va morir diumenge als 85 anys. El Govern ha decretat quatre dies de dol.\n\nEl comiat serà un \"funeral de país\". Serà el primer d'un expresident escollit pel poble des de la Transició. L'últim va ser el de Josep Tarradellas, el 1988. El Govern aplicarà per primera vegada el Protocol Canonges. S'han convidat les principals autoritats de Catalunya i de l'Estat. Entre elles, el rei Felip VI i Pedro Sánchez, que encara han de confirmar si hi aniran.\n\nRepresentants de tots els colors polítics han recordat Maragall. El president, Salvador Illa, ha dit que continuarà el seu projecte d'una Catalunya \"oberta\".",
+   "paraules": 111,
    "minuts": 1,
    "fonts": [
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/politica/adeu-pasqual-maragall-alcalde-olimpic-president-mes-estimat_1_5085492.html"
+     "enllac": "https://www.ara.cat/politica/vetlla-publica-pasqual-maragall-sera-dimecres-palau-generalitat_1_5942467.html"
     },
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/politica/llegat-maragall-investigacio-l-alzheimer_1_5234350.html"
+     "enllac": "https://www.ara.cat/politica/catalunya-s-encomana-llegat-maragall_1_5942864.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Alzheimer",
-     "significat": "Malaltia del cervell que fa perdre la memòria poc a poc."
+     "paraula": "dol",
+     "significat": "Temps de tristesa i respecte després de la mort d'una persona."
     },
     {
-     "paraula": "vetlla",
-     "significat": "Acte en què la gent s'acomiada d'una persona que ha mort."
+     "paraula": "Transició",
+     "significat": "Etapa en què Espanya va passar de la dictadura a la democràcia."
     }
    ],
-   "pregunta": "Quina malaltia va explicar Maragall que tenia?",
-   "resposta": "Alzheimer.",
+   "pregunta": "Quants dies de dol ha decretat el Govern?",
+   "resposta": "Quatre dies.",
    "quiz": [
     {
-     "pregunta": "Quina edat tenia Maragall quan va morir?",
+     "pregunta": "Quants anys tenia Pasqual Maragall quan va morir?",
      "opcions": [
-      "85 anys",
       "75 anys",
+      "85 anys",
       "95 anys"
      ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "On serà la vetlla pública?",
-     "opcions": [
-      "Al Camp Nou",
-      "Al Palau de la Generalitat",
-      "A la Sagrada Família"
-     ],
      "correcta": 1
     },
     {
-     "pregunta": "Per què va crear una fundació el 2008?",
+     "pregunta": "Quin protocol s'aplicarà per primera vegada?",
      "opcions": [
-      "Per fer esport",
-      "Per ensenyar història",
-      "Per impulsar la recerca sobre l'Alzheimer"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261214-02",
-   "categoria": "economia",
-   "categoria_nom": "Economia",
-   "ambit": "Espanya",
-   "titol": "Els aliments frescos pugen de preu abans de Nadal",
-   "text": "Els preus dels aliments frescos pugen més que la inflació general. Segons l'Institut Nacional d'Estadística, al novembre van pujar un 5,2%. La inflació general va ser del 4,1%.\n\nL'organització de consumidors OCU calcula que el dinar de Nadal pot costar un 8,6% més que l'any passat. Seria l'augment més gran des del 2018.\n\nAlguns productes han pujat molt. La pularda costa un 72% més i les cloïsses un 27% més. Només baixen el besuc i les ostres, que venien de preus molt alts.\n\nEls experts diuen que els aliments processats i de rebost es mantenen més estables. Els frescos són els que més fan pujar la cistella de la compra.",
-   "paraules": 110,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/economia/2026-12-14/el-precio-de-los-alimentos-frescos-no-da-tregua-a-las-puertas-de-la-navidad.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "inflació",
-     "significat": "Pujada general dels preus al llarg del temps."
-    },
-    {
-     "paraula": "pularda",
-     "significat": "Gallina jove criada per ser menjada."
-    }
-   ],
-   "pregunta": "Quant més pot costar el dinar de Nadal segons l'OCU?",
-   "resposta": "Un 8,6% més que l'any passat.",
-   "quiz": [
-    {
-     "pregunta": "Quant van pujar els aliments frescos al novembre?",
-     "opcions": [
-      "Un 2,3%",
-      "Un 5,2%",
-      "Un 8,6%"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quin producte ha pujat un 72%?",
-     "opcions": [
-      "La pularda",
-      "La lubina",
-      "El pernil"
+      "El Protocol Canonges",
+      "El Protocol de Kyoto",
+      "El Protocol Olímpic"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quins productes baixen de preu?",
+     "pregunta": "Què farà el president Illa, segons el text?",
      "opcions": [
-      "Les cloïsses i la pularda",
-      "El pernil i el xai",
-      "El besuc i les ostres"
+      "Deixarà el càrrec",
+      "Continuarà el projecte de Maragall",
+      "Canviarà la data del funeral"
      ],
-     "correcta": 2
+     "correcta": 1
     }
    ]
   },
   {
-   "id": "20261214-03",
+   "id": "20261215-03",
    "categoria": "economia",
    "categoria_nom": "Economia",
-   "ambit": "Catalunya",
-   "titol": "Les vendes de cava cauen menys que fa uns mesos",
-   "text": "Les vendes de cava han baixat un 6,89% en els nou primers mesos del 2026. La caiguda és més petita que la del primer semestre, que va ser del 8,22%.\n\nEn valor, les vendes han crescut a països com Bèlgica (2,25%) i el Regne Unit (6,64%). A Espanya han baixat un 2,1%.\n\nL'any 2025 les vendes van caure un 12,88%. Es van vendre 190 milions d'ampolles, menys que els 253 milions del 2023.\n\nLa presidenta de la DO Cava, Marta Vidal, diu que hi ha senyals de millora. També explica que el darrer trimestre de l'any serà clau per confirmar-ho.",
-   "paraules": 100,
+   "ambit": "Món",
+   "titol": "Així seran els nous bitllets d'euro",
+   "text": "El Banc Central Europeu (BCE) ha presentat dilluns el disseny dels nous bitllets d'euro. Tindran aus i rius per una cara. A l'altra hi haurà institucions europees.\n\nEl disseny l'ha creat l'estudi Atelier Goppel-Toperngpong, d'Alemanya. Gairebé 10 milions d'europeus van participar en una enquesta per triar-lo. L'altra opció, amb figures de la cultura europea, ha quedat descartada.\n\nEncara caldrà esperar. La presidenta del BCE, Christine Lagarde, ha dit una data. Els bitllets no arribaran a la gent abans del 2030. Primer cal afegir mesures de seguretat i preparar la producció. A més, han de funcionar als caixers automàtics, i això també requereix temps.",
+   "paraules": 103,
    "minuts": 1,
    "fonts": [
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/economia/20261214/11707250/ventas-cava-atenuan-caida-6-8-primeros-nueve-meses-ano.html"
+     "enllac": "https://www.lavanguardia.com/economia/20261214/11708352/euro-renueva-diseno-billetes-simbologia-pajaros.html"
+    },
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/economia/banca/aixi-seran-nous-bitllets-d-euro_1_5943122.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "trimestre",
-     "significat": "Període de tres mesos."
+     "paraula": "BCE",
+     "significat": "Banc Central Europeu: l'entitat que gestiona l'euro."
     },
     {
-     "paraula": "DO",
-     "significat": "Denominació d'origen: nom que protegeix un producte d'un lloc concret."
+     "paraula": "caixer automàtic",
+     "significat": "Màquina on es poden treure diners."
     }
    ],
-   "pregunta": "Quantes ampolles de cava es van vendre el 2025?",
-   "resposta": "190 milions.",
+   "pregunta": "Quins animals i elements apareixeran als bitllets?",
+   "resposta": "Aus i rius.",
    "quiz": [
     {
-     "pregunta": "Quant han baixat les vendes de cava fins al setembre?",
+     "pregunta": "Què han presentat al BCE?",
      "opcions": [
-      "Un 12,88%",
-      "Un 6,89%",
-      "Un 2,1%"
+      "Una nova moneda",
+      "El disseny dels nous bitllets",
+      "Un nou banc"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "En quin país han crescut les vendes en valor?",
+     "pregunta": "Quanta gent va participar en l'enquesta?",
      "opcions": [
-      "Al Regne Unit",
-      "A Alemanya",
-      "A Espanya"
+      "Gairebé 10 milions",
+      "Uns 100.000",
+      "Només 500"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Què farà clau el darrer trimestre?",
+     "pregunta": "Per què no els tindrem abans del 2030?",
      "opcions": [
-      "Baixar els preus",
-      "Tancar bodegues",
-      "Confirmar si la situació millora"
+      "Perquè no agraden",
+      "Cal afegir seguretat i preparar la producció",
+      "Perquè no hi ha paper"
      ],
-     "correcta": 2
+     "correcta": 1
     }
    ]
   },
   {
-   "id": "20261214-04",
+   "id": "20261215-04",
+   "categoria": "economia",
+   "categoria_nom": "Economia",
+   "ambit": "Espanya",
+   "titol": "Redsys reconeix un ciberatac a 500.000 targetes",
+   "text": "Redsys, l'empresa que gestiona els pagaments amb targeta dels bancs d'Espanya, ha reconegut un ciberatac. Va passar el 30 de novembre, el dia del Cyber Monday. Va afectar unes 500.000 targetes, un 0,34% del total.\n\nEls atacants van poder obtenir dades de targetes escrites a mà en webs de compres. Eren el número, la data de caducitat i el codi CVV. No van obtenir els noms dels clients. Els pagaments a les botigues, el Bizum i les targetes guardades al mòbil no es van veure afectats.\n\nRedsys diu que va aturar l'atac el mateix dia i que no ha detectat cap frau. Explica que no ho va dir abans per evitar nous intents d'estafa.",
+   "paraules": 114,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/economia/20261214/11708482/redsys-reconoce-ciberataque-500-000-tarjetas-cyber-monday-danos-clientes.html"
+    },
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/economia/banca/redsys-xarxa-utilitzen-bancs-detecta-inten-frau-500-000-targetes_1_5943383.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "ciberatac",
+     "significat": "Atac fet per internet per robar dades o fer mal a un sistema informàtic."
+    },
+    {
+     "paraula": "frau",
+     "significat": "Engany per aconseguir diners de manera il·legal."
+    }
+   ],
+   "pregunta": "Quantes targetes va afectar l'atac?",
+   "resposta": "Unes 500.000.",
+   "quiz": [
+    {
+     "pregunta": "Què ha reconegut Redsys?",
+     "opcions": [
+      "Un ciberatac",
+      "Una fallada de llum",
+      "Un canvi de nom"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quin dia va passar?",
+     "opcions": [
+      "El 30 de novembre",
+      "El 25 de desembre",
+      "El 1 de gener"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Per què no ho va explicar abans?",
+     "opcions": [
+      "Per evitar nous intents d'estafa",
+      "Perquè se'n va oblidar",
+      "Perquè no era important"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261215-05",
    "categoria": "medi_ambient",
    "categoria_nom": "Medi ambient",
-   "ambit": "Món",
-   "titol": "Europa debat una nova categoria de cotxes: els VEEF",
-   "text": "El Parlament Europeu debat aquest dimarts crear una nova classe de cotxes, els VEEF. Són vehicles amb motor de combustió que només podrien funcionar amb combustibles escollits, de tipus renovable.\n\nEls combustibles renovables es fan amb matèria orgànica, com cultius o oli usat. Els sintètics són una altra opció, però ara són molt cars.\n\nAlgunes organitzacions ecologistes i experts diuen que això podria alentir l'arribada dels cotxes elèctrics. Creuen que no baixaria prou les emissions.\n\nEls qui els defensen diuen que els VEEF poden ajudar a reduir la contaminació del transport. Una organització diu que omplir el dipòsit costaria de dues a set vegades més que carregar un cotxe elèctric.",
-   "paraules": 110,
+   "ambit": "Espanya",
+   "titol": "Cada any neva menys i més amunt a la muntanya",
+   "text": "Cada any neva menys a Espanya, i la neu cau cada cop més amunt a la muntanya. Ho expliquen dos estudis de l'Agència Estatal de Meteorologia (Aemet), escrits pel meteoròleg Benito Fuentes.\n\nSegons els estudis, la temperatura mitjana a la Península va pujar 1,75 graus entre 1961 i 2025. Si continua pujant, la neu caurà a més altura. A finals de segle, el nivell on neva podria pujar fins a 400 metres. La temporada d'esquí podria ser fins a un 40% més curta.\n\nLa neu és important. Les estacions d'esquí van guanyar uns 193 milions d'euros la temporada 2025-2026. A més, quan la neu es fon, l'aigua alimenta els rius. Algunes estacions, com Navacerrada, ja s'han tancat per falta de neu.",
+   "paraules": 121,
    "minuts": 1,
    "fonts": [
     {
      "nom": "El País",
-     "enllac": "https://elpais.com/clima-y-medio-ambiente/2026-12-14/que-son-los-nuevos-coches-veef-y-por-que-podrian-frenar-la-llegada-de-vehiculos-electricos.html"
+     "enllac": "https://elpais.com/clima-y-medio-ambiente/2026-12-15/la-nieve-se-retira-a-las-cumbres-en-espana-cada-vez-cae-a-cotas-mas-altas-y-durante-menos-dias.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "emissions",
-     "significat": "Gasos contaminants que surten del tub d'escapament."
+     "paraula": "Aemet",
+     "significat": "L'agència que estudia el temps i el clima a Espanya."
     },
     {
-     "paraula": "sintètic",
-     "significat": "Fet pels humans en un laboratori, no extret de la natura."
+     "paraula": "cota",
+     "significat": "L'altura a la qual cau la neu."
     }
    ],
-   "pregunta": "Què debat el Parlament Europeu?",
-   "resposta": "Crear una nova categoria de cotxes anomenada VEEF.",
+   "pregunta": "Quant podria pujar el nivell de la neu a finals de segle?",
+   "resposta": "Fins a 400 metres.",
    "quiz": [
     {
-     "pregunta": "Quan debat el tema el Parlament Europeu?",
+     "pregunta": "Què passa amb la neu a Espanya?",
      "opcions": [
-      "Dilluns",
-      "Dimarts",
-      "Divendres"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Amb què es fan els combustibles renovables?",
-     "opcions": [
-      "Amb matèria orgànica",
-      "Amb carbó",
-      "Amb electricitat només"
+      "Cada any neva menys",
+      "Cada any neva més",
+      "Ja no neva mai"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Què temen els ecologistes?",
+     "pregunta": "Quants graus va pujar la temperatura entre 1961 i 2025?",
      "opcions": [
-      "Que pugin els preus del pa",
-      "Que hi hagi menys cotxes",
-      "Que els cotxes elèctrics arribin més tard"
+      "0,5 graus",
+      "1,75 graus",
+      "5 graus"
      ],
-     "correcta": 2
+     "correcta": 1
+    },
+    {
+     "pregunta": "Per què és important la neu?",
+     "opcions": [
+      "Perquè en fondre's alimenta els rius",
+      "Perquè escalfa les cases",
+      "Perquè fa créixer els núvols"
+     ],
+     "correcta": 0
     }
    ]
   },
   {
-   "id": "20261214-05",
+   "id": "20261215-06",
    "categoria": "esports",
    "categoria_nom": "Esports",
    "ambit": "Catalunya",
-   "titol": "Lebrón i Augsburger guanyen la final de pàdel a Barcelona",
-   "text": "Juan Lebrón i Leo Augsburger han guanyat la final del Premier Padel Finals a Barcelona. Han vençut Tapia i Coello, que eren els campions del circuit.\n\nEl partit va durar 2 hores i 46 minuts. Lebrón i Augsburger van guanyar el primer set per 7-5. Tapia i Coello van guanyar el segon, 6-7, i van forçar el tercer set.\n\nEl tercer set també es va decidir en un desempat. Lebrón i Augsburger el van guanyar per 7-6.\n\nEn categoria femenina, Paula Josemaría i Bea González van guanyar per 6-4 i 6-2. Bea González ha repetit el títol de l'any anterior a Barcelona. Elles han guanyat vuit títols aquest any.",
-   "paraules": 109,
+   "titol": "L'Espanyol empata amb el Celta i falla dos penals",
+   "text": "L'Espanyol i el Celta van empatar 1-1 dilluns a Cornellà. Els pericos no guanyen a casa des del 16 d'agost.\n\nJavi Hernández va marcar el primer gol de l'Espanyol amb un xut des de fora de l'àrea. Va ser el seu primer gol a Primera. Ilaix Moriba va empatar per al Celta al minut 84.\n\nAl temps afegit, l'Espanyol va tenir un penal. El capità, Puado, el va fallar. Es va haver de repetir i el va tornar a fallar.\n\nAbans del partit, els jugadors van sortir al camp amb onze gossos. Era la campanya \"Els pericos no abandonen\". L'entrenador, Eder Sarabia, ha dirigit cinc partits i l'equip encara no ha perdut cap.",
+   "paraules": 113,
    "minuts": 1,
    "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/esports/rcd-espanyol/penal-maleit-puado-aigualeix-primera-gran-nit-sarabia-casa_1_5943357.html"
+    },
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/deportes/20261213/11707392/lebron-augsburger-destronan-reyes-padel-final-leyenda.html"
+     "enllac": "https://www.lavanguardia.com/deportes/20261214/11708493/puado-desperdicia-dos-penaltis-anadido-espanyol-sigue-ganar-casa.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "desempat",
-     "significat": "Joc especial que es juga quan dos rivals van empatats en un set."
-    }
-   ],
-   "pregunta": "Quant va durar la final masculina?",
-   "resposta": "2 hores i 46 minuts.",
-   "quiz": [
-    {
-     "pregunta": "Quina parella va guanyar la final masculina?",
-     "opcions": [
-      "Tapia i Coello",
-      "Galán i Chingotto",
-      "Lebrón i Augsburger"
-     ],
-     "correcta": 2
+     "paraula": "penal",
+     "significat": "Xut directe a porteria des d'un punt marcat, que es xuta quan hi ha una falta dins l'àrea."
     },
     {
-     "pregunta": "On es va jugar la final?",
-     "opcions": [
-      "Al Palau Sant Jordi",
-      "Al Bernabéu",
-      "Al Camp Nou"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Com va acabar el tercer set?",
-     "opcions": [
-      "Amb un 6-0",
-      "Amb un desempat de 7-6",
-      "Amb un 6-4"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261214-06",
-   "categoria": "esports",
-   "categoria_nom": "Esports",
-   "ambit": "Espanya",
-   "titol": "El Reial Madrid golejà l'Osasuna per 5-0",
-   "text": "El Reial Madrid va guanyar per 5-0 l'Osasuna al Santiago Bernabéu. Va ser l'últim partit de l'any a casa. El Madrid va dominar el partit sense passar cap sobresalt.\n\nVinícius va marcar un gol des de lluny. També va tornar a jugar Mendy, set mesos després del seu darrer partit. El cinquè gol el va marcar Espí.\n\nL'Osasuna va jugar amb molts jugadors darrere per defensar-se. El Madrid va accelerar en alguns moments i va aconseguir marcar. El públic del Bernabéu havia estat exigent amb Vinícius, però aquesta vegada es va reconciliar amb ell.\n\nMalgrat la victòria, el Madrid continua a vuit punts del Barcelona a la Lliga.",
-   "paraules": 108,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/deportes/futbol/2026-12-13/fiesta-de-fin-de-ano-en-el-bernabeu-con-goleada-del-madrid-a-osasuna.html"
+     "paraula": "temps afegit",
+     "significat": "Minuts extra que es juguen al final del partit."
     }
    ],
-   "glossari": [
-    {
-     "paraula": "golejada",
-     "significat": "Victòria amb molts gols de diferència."
-    }
-   ],
-   "pregunta": "Quants punts per sota del Barcelona és el Madrid?",
-   "resposta": "Vuit punts.",
+   "pregunta": "Qui va fallar els dos penals?",
+   "resposta": "Puado.",
    "quiz": [
     {
      "pregunta": "Com va acabar el partit?",
      "opcions": [
-      "5-0",
+      "1-1",
       "3-0",
       "2-1"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Qui va tornar a jugar després de set mesos?",
+     "pregunta": "Amb quants gossos van sortir els jugadors?",
      "opcions": [
-      "Vinícius",
-      "Mendy",
-      "Espí"
+      "Amb tres",
+      "Amb onze",
+      "Amb vint"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Qui va marcar el cinquè gol?",
+     "pregunta": "Quin dia va ser l'última victòria de l'Espanyol a casa?",
      "opcions": [
-      "Vinícius",
-      "Mendy",
-      "Espí"
+      "El 16 d'agost",
+      "El 1 de maig",
+      "El 25 de desembre"
      ],
-     "correcta": 2
+     "correcta": 0
     }
    ]
   },
   {
-   "id": "20261214-07",
-   "categoria": "successos",
-   "categoria_nom": "Successos",
+   "id": "20261215-07",
+   "categoria": "esports",
+   "categoria_nom": "Esports",
    "ambit": "Catalunya",
-   "titol": "Incendi en una nau industrial de Vic sense ferits",
-   "text": "Un incendi va afectar una nau industrial al Parc d'Activitats Econòmiques d'Osona, a Vic. El foc va començar dissabte a la tarda.\n\nL'avís es va rebre a les 19.22 hores. Les persones que treballaven a la nau van poder sortir per elles mateixes. No hi ha hagut ferits.\n\nL'edifici es va ensorrar durant la nit. Els Bombers de la Generalitat van enviar fins a catorze dotacions i un equip de drons.\n\nDiumenge al matí, el foc ja estava controlat. Deu dotacions i una vintena de bombers van continuar treballant per apagar-lo del tot. Els bombers van entrar a l'edifici ensorrat per atacar el foc des de dins.",
-   "paraules": 107,
+   "titol": "Cubarsí guanya el premi Golden Boy",
+   "text": "El futbolista del Barça Pau Cubarsí ha guanyat el Golden Boy. És el premi al millor jugador d'Europa menor de 21 anys. L'organitza el diari italià Tuttosport i la gala va ser a Torí.\n\nCubarsí, defensa de 19 anys, va aconseguir 475 punts dels 500 possibles. Vota un jurat de 50 periodistes de 26 països. Cap membre del jurat el va deixar fora del podi.\n\nÉs el sisè espanyol que guanya el premi, que existeix des del 2003. Abans el van guanyar Cesc Fàbregas, Isco, Pedri, Gavi i Lamine Yamal.\n\nCubarsí no va viatjar a Torí perquè el Barça juga dimarts a Saragossa, a la Copa del Rei. Ha dit que el premi és \"un reconeixement al sacrifici i a l'esforç\".",
+   "paraules": 121,
    "minuts": 1,
    "fonts": [
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/sucesos/20261213/11707338/espectaculares-imagenes-incendio-nave-industrial-vic.html"
+     "enllac": "https://www.lavanguardia.com/deportes/fc-barcelona/20261214/11708386/cubarsi-quita-espina-gala-balon-oro-golden-boy-orgulloso.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "dotació",
-     "significat": "Grup de bombers amb el seu camió i material."
+     "paraula": "jurat",
+     "significat": "Grup de persones que decideix qui guanya un premi."
     },
     {
-     "paraula": "nau industrial",
-     "significat": "Edifici gran on hi ha una fàbrica o un magatzem."
+     "paraula": "podi",
+     "significat": "Els tres primers llocs d'una votació o competició."
     }
    ],
-   "pregunta": "Hi va haver ferits en l'incendi?",
-   "resposta": "No, ningú no va resultar ferit.",
+   "pregunta": "Quants punts va aconseguir Cubarsí?",
+   "resposta": "475 punts.",
    "quiz": [
     {
-     "pregunta": "A quina ciutat va ser l'incendi?",
+     "pregunta": "Quin premi ha guanyat Cubarsí?",
      "opcions": [
-      "A Girona",
-      "A Vic",
-      "A Reus"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "A quina hora es va rebre l'avís?",
-     "opcions": [
-      "A les 19.22 hores",
-      "A les 9.22 hores",
-      "A les 12.00 hores"
+      "El Golden Boy",
+      "La Bota d'Or",
+      "El Pitxitxi"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Què va passar amb l'edifici durant la nit?",
+     "pregunta": "Quants periodistes formen el jurat?",
      "opcions": [
-      "Es va tancar",
-      "Es va buidar",
-      "Es va ensorrar"
+      "10",
+      "50",
+      "200"
      ],
-     "correcta": 2
+     "correcta": 1
+    },
+    {
+     "pregunta": "Per què no va viatjar a Torí?",
+     "opcions": [
+      "Perquè estava malalt",
+      "Perquè el Barça juga dimarts a Saragossa",
+      "Perquè no volia anar-hi"
+     ],
+     "correcta": 1
     }
    ]
   },
   {
-   "id": "20261214-08",
+   "id": "20261215-08",
+   "categoria": "successos",
+   "categoria_nom": "Successos",
+   "ambit": "Espanya",
+   "titol": "Detinguts per canviar etiquetes de preu en botigues",
+   "text": "La Policia Nacional ha detingut tres homes a Múrcia. Són els presumptes autors d'una estafa en dues botigues d'una mateixa cadena.\n\nEls sospitosos canviaven les etiquetes de preu. Posaven etiquetes d'articles semblants, però més barats. Així, dues bateries solars de 1.724 euros es van cobrar per només 20,99 euros.\n\nEl grup es repartia la feina en tres caixes. Dos intentaven pagar amb targetes sense diners. Això bloquejava el cobrament i distreia el personal. Mentrestant, el tercer passava les bateries amb l'etiqueta canviada.\n\nLa policia creu que potser no va ser l'única vegada. Podrien haver fet el mateix en botigues de la cadena a Albacete, Almeria, Alacant, València i Xàtiva.",
+   "paraules": 109,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/sucesos/20261214/11707880/tres-detenidos-manipular-etiquetas-precios-pagar-dos-baterias-solares-1-724-euros-20-99.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "estafa",
+     "significat": "Engany per aconseguir diners o coses sense pagar el preu real."
+    },
+    {
+     "paraula": "presumpte",
+     "significat": "Que és sospitós, però encara no s'ha demostrat que sigui culpable."
+    }
+   ],
+   "pregunta": "Per quant es van cobrar les dues bateries solars?",
+   "resposta": "Per 20,99 euros.",
+   "quiz": [
+    {
+     "pregunta": "Quantes persones han estat detingudes?",
+     "opcions": [
+      "Una",
+      "Tres",
+      "Deu"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "A quina ciutat es va fer l'estafa descrita?",
+     "opcions": [
+      "A Múrcia",
+      "A Girona",
+      "A Bilbao"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Per què dos membres pagaven amb targetes sense diners?",
+     "opcions": [
+      "Per bloquejar el cobrament i distreure el personal",
+      "Per comprar més coses",
+      "Per ajudar la botiga"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261215-09",
    "categoria": "successos",
    "categoria_nom": "Successos",
    "ambit": "Catalunya",
-   "titol": "El 112 rep cada dia 700 trucades innecessàries",
-   "text": "El 112 de Catalunya rep cada dia entre 8.000 i 10.000 trucades. Són unes set trucades cada minut, o un telèfon que sona cada vuit segons.\n\nUns 700 d'aquests avisos no són emergències. El 112 recorda que serveix per a situacions de risc vital i no per demanar informació.\n\nEls operadors atenen la trucada des dels centres de Reus i de l'Hospitalet de Llobregat. Després passen l'avís als Bombers, als Mossos d'Esquadra o al servei que toqui.\n\nFer servir bé el 112 ajuda que les persones que ho necessiten de debò siguin ateses abans. Si no és una emergència, no cal trucar-hi.",
-   "paraules": 102,
+   "titol": "Acaba el judici als activistes del riu Siurana",
+   "text": "Dilluns va acabar a Reus el judici a dos activistes ecologistes pel riu Siurana. Fa nou anys, unes cinquanta persones van tapar amb fustes el pas de l'aigua cap a la presa de Riudecanyes. Llavors, el riu va tornar a tenir aigua durant 15 hores.\n\nLa Comunitat de Regants, propietària dels pantans, demana quatre anys de presó per a cada activista. També demana multes de més de 7.000 euros. La Fiscalia demana multes de fins a 3.240 euros i una indemnització de 4.498 euros.\n\nLa defensa diu que els activistes no van cometre cap delicte i demana que els absolguin. Un dels acusats diu que només van tornar l'aigua al riu. El judici s'havia ajornat sis vegades. Ara cal esperar la sentència.",
+   "paraules": 122,
    "minuts": 1,
    "fonts": [
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/successos/112-aten-dia-700-trucades-no-hauria-rebre_1_5932388.html"
+     "enllac": "https://www.ara.cat/societat/medi-ambient/acaba-judici-als-activistes-desviar-aigua-cap-siurana-durant-15-hores_1_5943127.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "emergència",
-     "significat": "Situació greu que cal atendre de pressa."
+     "paraula": "sentència",
+     "significat": "Decisió final que pren un jutge en un judici."
     },
     {
-     "paraula": "operador",
-     "significat": "Persona que contesta les trucades."
+     "paraula": "indemnització",
+     "significat": "Diners que es paguen per reparar un dany."
     }
    ],
-   "pregunta": "Per a què serveix el 112?",
-   "resposta": "Per a situacions de risc vital.",
+   "pregunta": "Quantes vegades es va ajornar el judici?",
+   "resposta": "Sis vegades.",
    "quiz": [
     {
-     "pregunta": "Quantes trucades innecessàries rep cada dia?",
+     "pregunta": "Què van fer els activistes fa nou anys?",
      "opcions": [
-      "Unes 70",
-      "Unes 700",
-      "Unes 7.000"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Des de quins centres s'atenen les trucades?",
-     "opcions": [
-      "Reus i l'Hospitalet",
-      "Girona i Lleida",
-      "Tarragona i Sabadell"
+      "Van desviar aigua cap al riu amb fustes",
+      "Van construir un pont",
+      "Van plantar arbres"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Per què cal fer-lo servir bé?",
+     "pregunta": "Quantes hores va tornar a tenir aigua el riu?",
      "opcions": [
-      "Perquè sigui més car",
-      "Perquè hi hagi menys operadors",
-      "Perquè qui ho necessita sigui atès abans"
+      "15 hores",
+      "3 hores",
+      "Tres dies"
      ],
-     "correcta": 2
+     "correcta": 0
+    },
+    {
+     "pregunta": "Què demana la defensa?",
+     "opcions": [
+      "Que els condemnin",
+      "Que els absolguin",
+      "Que es repeteixi el judici"
+     ],
+     "correcta": 1
     }
    ]
   },
   {
-   "id": "20261214-09",
+   "id": "20261215-10",
    "categoria": "ciencia",
    "categoria_nom": "Ciència i tecnologia",
    "ambit": "Món",
-   "titol": "Ratolins creixen fora de l'úter fins a mig embaràs",
-   "text": "Uns científics han fet créixer embrions de ratolí fora de l'úter de la mare. Els han mantingut vius fins al dia 9,5, que és més o menys la meitat dels 20 dies que dura la gestació d'un ratolí.\n\nL'equip de Jacob Hanna, de l'Institut Weizmann d'Israel, ha dissenyat un mètode per etapes. Primer els embrions creixen en un medi especial. Després es fixen en una superfície del laboratori. Més tard s'usen recipients que giren.\n\nEls embrions ja tenien cervell i budell. Els investigadors van veure com bategava el cor.\n\nEls resultats s'han publicat en un estudi previ, i obren la porta a fer-ho també amb humans.",
-   "paraules": 106,
+   "titol": "Dues naus comencen a explorar Mercuri per separat",
+   "text": "Dues naus espacials han començat a explorar Mercuri cadascuna pel seu compte. Formen la missió BepiColombo, de l'Agència Espacial Europea (ESA) i de l'agència japonesa JAXA.\n\nLes naus havien viatjat juntes durant vuit anys. Es van separar dimecres a les 23:47, hora peninsular. Eren a uns 8.847 quilòmetres de la superfície de Mercuri.\n\nÉs la primera vegada que dues sondes estudiaran aquest planeta alhora des de l'òrbita. Totes dues estan en òrbites estables i parlen amb la Terra. Ja s'ha mostrat la primera imatge de Mercuri presa per la càmera de l'orbitador europeu.\n\nUn responsable de l'ESA ha dit: \"Som exactament on volíem estar\".",
+   "paraules": 104,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "El País",
-     "enllac": "https://elpais.com/ciencia/2026-12-14/el-desarrollo-de-embriones-de-raton-fuera-del-utero-hasta-la-mitad-de-la-gestacion-abre-la-posibilidad-de-hacerlo-en-humanos.html"
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/ciencia/20261210/11704858/bepicolombo-historia-desplegar-dos-naves-orbita-mercurio.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "embrió",
-     "significat": "Ésser viu en les primeres fases del seu desenvolupament."
+     "paraula": "òrbita",
+     "significat": "Camí que fa un objecte al voltant d'un planeta."
     },
     {
-     "paraula": "gestació",
-     "significat": "Temps que una cria creix dins la mare."
+     "paraula": "sonda",
+     "significat": "Nau espacial sense persones que estudia l'espai."
     }
    ],
-   "pregunta": "Fins a quin dia han crescut els embrions?",
-   "resposta": "Fins al dia 9,5.",
+   "pregunta": "Quants anys van viatjar juntes les naus?",
+   "resposta": "Vuit anys.",
    "quiz": [
     {
-     "pregunta": "On han crescut els embrions de ratolí?",
+     "pregunta": "Què han fet les dues naus de BepiColombo?",
      "opcions": [
-      "Dins la mare",
-      "Al laboratori",
-      "En un riu"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quant dura la gestació d'un ratolí?",
-     "opcions": [
-      "20 dies",
-      "9 dies",
-      "60 dies"
+      "S'han separat a Mercuri",
+      "S'han estavellat",
+      "Han tornat a la Terra"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Què van veure els investigadors?",
+     "pregunta": "Quines agències participen en la missió?",
      "opcions": [
-      "Que els ratolins corrien",
-      "Que els embrions parlaven",
-      "Que el cor bategava"
+      "NASA i Rússia",
+      "ESA i JAXA",
+      "Xina i l'Índia"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Què té de nou aquesta exploració?",
+     "opcions": [
+      "Dues sondes estudien Mercuri alhora",
+      "Hi ha astronautes a bord",
+      "Es farà de nit"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261215-11",
+   "categoria": "ciencia",
+   "categoria_nom": "Ciència i tecnologia",
+   "ambit": "Món",
+   "titol": "Un fòssil mostra que els espinosaures es barallaven",
+   "text": "Uns científics han descobert que els espinosaures es barallaven entre ells. Ho han vist en un fòssil de mandíbula trobat al sud-est del Marroc. L'estudi es va publicar el 9 de desembre.\n\nEl fòssil fa 22 centímetres i té onze lesions. Set formen dues fileres. Segons els investigadors, semblen marques de dents d'un altre espinosaure de mida semblant. Algunes ferides entren un centímetre a l'os.\n\nLes ferides estaven cicatritzades en diferents graus. Per això, creuen que l'animal va viure almenys tres baralles i va sobreviure. És la primera prova directa d'aquest comportament en aquests dinosaures.\n\nL'animal va viure fa uns 100 milions d'anys, en una zona plena de rius.",
+   "paraules": 109,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/ciencia/20261211/11706359/mandibula-fosilizada-prueba-espinosaurios-batian-mordiscos.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "fòssil",
+     "significat": "Resta d'un ésser viu molt antic, convertida en pedra."
+    },
+    {
+     "paraula": "cicatritzar",
+     "significat": "Curar-se una ferida."
+    }
+   ],
+   "pregunta": "On es va trobar el fòssil?",
+   "resposta": "Al sud-est del Marroc.",
+   "quiz": [
+    {
+     "pregunta": "Quina part de l'animal és el fòssil?",
+     "opcions": [
+      "Una mandíbula",
+      "Una cua",
+      "Un ou"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quantes lesions té?",
+     "opcions": [
+      "Onze",
+      "Dues",
+      "Cent"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Per què creuen que va viure almenys tres baralles?",
+     "opcions": [
+      "Perquè les ferides estaven cicatritzades en graus diferents",
+      "Perquè tenia tres cues",
+      "Perquè era molt gran"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261215-12",
+   "categoria": "cultura",
+   "categoria_nom": "Cultura",
+   "ambit": "Catalunya",
+   "titol": "Rosalía estrenarà el Nadal la pel·lícula del Lux Tour",
+   "text": "Rosalía estrenarà el 25 de desembre una pel·lícula del seu Lux Tour. Es dirà \"The Lux Tour - Live from Miami\". Es podrà veure a Amazon Music i a Prime Video a partir de les 6 del matí.\n\nLa pel·lícula recull el concert que va fer el 16 de setembre al Kaseya Center de Miami. Va ser l'últim de la gira. Ja hi ha un tràiler disponible.\n\nEl Lux Tour va tenir 57 concerts en 17 països, tots amb les entrades esgotades. Combinava música, teatre, ballet i òpera. És la gira més llarga de Rosalía com a artista principal.\n\nAquest any l'artista, nascuda a Sant Esteve Sesrovires, ha guanyat cinc premis als Grammy Llatins. Aspira als Grammy 2027 amb nou nominacions.",
+   "paraules": 121,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/cultura/musica/rosalia-estrenara-25-desembre-pel-licula-lux-tour_1_5942980.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "gira",
+     "significat": "Sèrie de concerts que un artista fa en diferents llocs."
+    },
+    {
+     "paraula": "nominació",
+     "significat": "Proposta d'una persona o obra per optar a un premi."
+    }
+   ],
+   "pregunta": "Quants concerts va tenir el Lux Tour?",
+   "resposta": "57 concerts.",
+   "quiz": [
+    {
+     "pregunta": "Quan s'estrenarà la pel·lícula?",
+     "opcions": [
+      "El 25 de desembre",
+      "El 1 de gener",
+      "El 14 de febrer"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "On es va fer el concert que recull la pel·lícula?",
+     "opcions": [
+      "A Barcelona",
+      "A Miami",
+      "A París"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quantes nominacions als Grammy 2027 té Rosalía?",
+     "opcions": [
+      "Tres",
+      "Cinc",
+      "Nou"
      ],
      "correcta": 2
     }
    ]
   },
   {
-   "id": "20261214-10",
+   "id": "20261215-13",
    "categoria": "cultura",
    "categoria_nom": "Cultura",
-   "ambit": "Catalunya",
-   "titol": "El cant dels ocells, la peça de pau de Casals",
-   "text": "El 2026 es compleixen 150 anys del naixement de Pau Casals. Va néixer a El Vendrell el 29 de desembre del 1876.\n\nEl 1941, a Prades, a França, Casals va tocar amb el violoncel El cant dels ocells. És una cançó de Nadal catalana que li cantava la seva mare. Els refugiats espanyols que l'escoltaven van plorar.\n\nDes de llavors, va tancar els seus concerts amb aquesta peça. Es va convertir en un símbol de pau.\n\nVa néixer a El Vendrell i va morir a Puerto Rico als 96 anys. Aquests dies se sentirà en diversos concerts. Per exemple, obrirà el concert de Sant Esteve del Palau de la Música Catalana, el 26 de desembre.",
-   "paraules": 115,
+   "ambit": "Espanya",
+   "titol": "El Prado restaura un \"Rubens tridimensional\"",
+   "text": "El Museu del Prado ha presentat la restauració de \"La dansa del déu Pan\". És un relleu d'ivori que va ser de Rubens. El va fer Lucas Faydherbe, un deixeble del pintor, als últims anys de vida de Rubens.\n\nL'obra tenia 33 peces, tallades d'una mateixa part d'una dent d'elefant. Per restaurar-la, els experts van fer una còpia exacta amb un escàner i una impressora 3D. Així van protegir les peces originals mentre les netejaven.\n\nAlgunes parts havien desaparegut, com una de les flautes del déu Pan. Per recrear-les, van fer servir una foto de finals del segle XIX. Les parts noves són de resina i tenen un color semblant a l'ivori.\n\nAra l'obra es pot veure a les sales de Rubens.",
+   "paraules": 122,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "El País",
-     "enllac": "https://elpais.com/cultura/2026-12-14/la-musica-de-navidad-con-la-que-pau-casals-pidio-paz-y-libertad-desde-el-exilio.html"
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/cultura/20261215/11708409/prado-restaura-rubens-tridimensional.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "exili",
-     "significat": "Viure lluny del teu país perquè no hi pots viure."
+     "paraula": "relleu",
+     "significat": "Obra d'art on les figures sobresurten d'una superfície plana."
     },
     {
-     "paraula": "violoncel",
-     "significat": "Instrument de corda gran que es toca assegut."
+     "paraula": "resina",
+     "significat": "Material que s'endureix i es pot modelar i pintar."
     }
    ],
-   "pregunta": "Quin instrument tocava Pau Casals?",
-   "resposta": "El violoncel.",
+   "pregunta": "De quin material és la part original de l'obra?",
+   "resposta": "D'ivori.",
    "quiz": [
     {
-     "pregunta": "On va néixer Pau Casals?",
+     "pregunta": "Quina obra ha restaurat el Prado?",
      "opcions": [
-      "A Prades",
-      "A El Vendrell",
-      "A Barcelona"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quina cançó va tancar els seus concerts?",
-     "opcions": [
-      "El cant dels ocells",
-      "La Santa Espina",
-      "El Pessebre"
+      "La dansa del déu Pan",
+      "Les Meninas",
+      "El Guernica"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quin símbol va esdevenir la peça?",
+     "pregunta": "Què van fer servir per protegir les peces originals?",
      "opcions": [
-      "De guerra",
-      "De festa",
-      "De pau"
+      "Una còpia feta amb impressora 3D",
+      "Una caixa forta",
+      "Una capa de pintura"
      ],
-     "correcta": 2
+     "correcta": 0
+    },
+    {
+     "pregunta": "Com van saber com eren les parts que faltaven?",
+     "opcions": [
+      "Per una foto del segle XIX",
+      "Per un somni",
+      "Per una carta de Rubens"
+     ],
+     "correcta": 0
     }
    ]
   }
