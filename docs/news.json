@@ -1,826 +1,692 @@
 {
-  "data": "2026-12-17",
-  "actualitzat": "2026-12-17T06:30:00+00:00",
+  "data": "2026-12-18",
+  "actualitzat": "2026-12-18T06:30:00+00:00",
   "histories": [
     {
-      "id": "20261217-01",
+      "id": "20261218-01",
       "categoria": "politica",
       "categoria_nom": "Política",
       "ambit": "Catalunya",
-      "titol": "Catalunya s’acomiada de Pasqual Maragall",
-      "text": "Catalunya s’ha acomiadat de Pasqual Maragall. Va ser alcalde de Barcelona durant els Jocs Olímpics del 1992 i 127è president de la Generalitat.\n\nDimecres, milers de persones van fer cua al Palau de la Generalitat per visitar la capella ardent. La cua arribava fins a la catedral. Algunes persones van esperar més de dues hores.\n\nAquest dijous al matí hi havia prevista l’última cerimònia al Saló de Sant Jordi. L’Orfeó Català havia de cantar el Virolai i Els Segadors. Els Mossos d’Esquadra havien de retirar la senyera del fèretre i donar-la a la família. Després, les campanes de la catedral tocarien per acomiadar-lo.",
-      "paraules": 103,
+      "titol": "Illa i Puigdemont es reuniran al Palau de la Generalitat",
+      "text": "El president de la Generalitat, Salvador Illa, i Carles Puigdemont es reuniran aquest divendres a les 14 h al Palau de la Generalitat. Ho ha explicat l'oficina de Puigdemont en un comunicat. També ho han confirmat fonts del Govern.\n\nSerà la primera trobada entre tots dos després que Puigdemont tornés de l'exili a Bèlgica, el dissabte passat. Puigdemont és el líder de Junts i va ser president de Catalunya.\n\nDes del Palau asseguren que la reunió seguirà el mateix protocol que altres trobades d'Illa amb expresidents. No hi haurà declaracions públiques després. Les reunions anteriors han durat al voltant d'una hora.",
+      "paraules": 101,
       "minuts": 1,
       "fonts": [
         {
           "nom": "Ara",
-          "enllac": "https://www.ara.cat/politica/l-ultim-adeu-multitudinari-pasqual-maragall_1_5944979.html"
-        },
-        {
-          "nom": "La Vanguardia",
-          "enllac": "https://www.lavanguardia.com/politica/20261217/11710406/ceremonia-llena-detalles-simbolicos-cierra-hoy-actos-funerarios-maragall.html"
+          "enllac": "https://www.ara.cat/politica/illa-puigdemont-reuniran-dema-palau-generalitat_1_5946638.html"
         }
       ],
       "glossari": [
         {
-          "paraula": "capella ardent",
-          "significat": "Sala on es vetlla el cos d’una persona morta abans del funeral."
+          "paraula": "exili",
+          "significat": "Viure fora del teu país, sovint perquè no pots tornar-hi."
         },
         {
-          "paraula": "fèretre",
-          "significat": "Caixa on es porta el cos d’una persona morta."
-        },
-        {
-          "paraula": "senyera",
-          "significat": "La bandera de Catalunya."
+          "paraula": "protocol",
+          "significat": "Conjunt de normes que s'han de seguir en un acte oficial."
         }
       ],
-      "pregunta": "Quina cerimònia hi havia prevista aquest dijous al matí?",
-      "resposta": "L’última cerimònia de comiat de Pasqual Maragall, al Saló de Sant Jordi.",
+      "pregunta": "On es faran la reunió?",
+      "resposta": "Al Palau de la Generalitat.",
       "quiz": [
         {
-          "pregunta": "On van fer cua milers de persones dimecres?",
+          "pregunta": "Quan es faran la reunió?",
           "opcions": [
-            "Al Camp Nou",
-            "Al Palau de la Generalitat",
-            "A l’Ajuntament de Girona"
+            "Dilluns a les 10 h",
+            "Divendres a les 14 h",
+            "Dissabte a les 20 h"
           ],
           "correcta": 1
         },
         {
-          "pregunta": "Quin cor havia de cantar el Virolai?",
+          "pregunta": "Des d'on va tornar Puigdemont?",
           "opcions": [
-            "La Cobla Sant Jordi",
-            "El Cor de Cambra",
-            "L’Orfeó Català"
-          ],
-          "correcta": 2
-        },
-        {
-          "pregunta": "Qui havia de donar la senyera a la família?",
-          "opcions": [
-            "Els Mossos d’Esquadra",
-            "Els Bombers",
-            "Els alcaldes"
+            "Des de Bèlgica",
+            "Des de França",
+            "Des d'Itàlia"
           ],
           "correcta": 0
+        },
+        {
+          "pregunta": "Per què no hi haurà declaracions públiques?",
+          "opcions": [
+            "Perquè la reunió serà molt llarga",
+            "Perquè Illa no hi serà",
+            "Perquè seguiran el protocol d'altres trobades"
+          ],
+          "correcta": 2
         }
       ]
     },
     {
-      "id": "20261217-02",
+      "id": "20261218-02",
       "categoria": "politica",
       "categoria_nom": "Política",
-      "ambit": "Món",
-      "titol": "Rússia i Ucraïna fan el canvi de presoners més gran",
-      "text": "Rússia i Ucraïna han fet el canvi de presoners més gran des que va començar la guerra, el febrer del 2022. Dimecres, cada bàndol va alliberar 502 presoners. En dos dies, s’han intercanviat 2.004 persones.\n\nEls enviats dels Estats Units, Kushner i Witkoff, eren a la frontera entre Bielorússia i Ucraïna. Kushner va dir que s’havien previst 3.404 persones en total. L’agència russa Tass explica que a final d’any s’intercanviaran 700 militars més.\n\nEls dos països han dit que respectaran tres treves de 48 hores: Nadal, Cap d’Any i el Nadal ortodox del gener. Així, hi hauria sis dies de pau. El president ucraïnès, Volodímir Zelenski, va celebrar l’intercanvi, però va dir que la guerra continua.",
-      "paraules": 116,
-      "minuts": 1,
-      "fonts": [
-        {
-          "nom": "BBC",
-          "enllac": "https://www.bbc.com/news/articles/cwdr18prkzj2o"
-        }
-      ],
-      "glossari": [
-        {
-          "paraula": "presoner",
-          "significat": "Persona que és retinguda pel bàndol enemic durant una guerra."
-        },
-        {
-          "paraula": "treva",
-          "significat": "Pausa d’uns dies en què s’atura la lluita en una guerra."
-        }
-      ],
-      "pregunta": "Quantes persones s’han intercanviat en dos dies?",
-      "resposta": "2.004 persones.",
-      "quiz": [
-        {
-          "pregunta": "Quants presoners va alliberar cada bàndol dimecres?",
-          "opcions": [
-            "202",
-            "1.002",
-            "502"
-          ],
-          "correcta": 2
-        },
-        {
-          "pregunta": "On eren els enviats dels Estats Units?",
-          "opcions": [
-            "A la frontera entre Bielorússia i Ucraïna",
-            "A Madrid",
-            "A Brussel·les"
-          ],
-          "correcta": 0
-        },
-        {
-          "pregunta": "Quant duraran cadascuna de les treves previstes?",
-          "opcions": [
-            "24 hores",
-            "48 hores",
-            "Una setmana"
-          ],
-          "correcta": 1
-        }
-      ]
-    },
-    {
-      "id": "20261217-03",
-      "categoria": "economia",
-      "categoria_nom": "Economia",
-      "ambit": "Món",
-      "titol": "La UE i l’Índia ratifiquen un gran acord comercial",
-      "text": "La UE i l’Índia han ratificat un gran acord comercial. L’han negociat durant divuit anys. El van signar dimecres a Brussel·les, davant del primer ministre indi, Narendra Modi.\n\nL’acord eliminarà aranzels per valor de 4.000 milions d’euros. Un aranzel és un impost que es paga per les mercaderies que entren en un país. Segons el text, beneficiarà 2.000 milions de persones.\n\nEuropa vol vendre a més països, perquè hi ha tensions comercials amb els Estats Units i la Xina. El president del Consell Europeu, António Costa, va dir que Europa i l’Índia aposten per un comerç basat en normes. També es va ratificar el nou president del Banc Central Europeu, l’espanyol Pablo Hernández de Cos.",
-      "paraules": 115,
-      "minuts": 1,
-      "fonts": [
-        {
-          "nom": "La Vanguardia",
-          "enllac": "https://www.lavanguardia.com/economia/20261216/11710328/ue-e-india-ratifican-madre-todos-acuerdos-comerciales.html"
-        }
-      ],
-      "glossari": [
-        {
-          "paraula": "ratificar",
-          "significat": "Confirmar oficialment un acord perquè sigui definitiu."
-        },
-        {
-          "paraula": "aranzel",
-          "significat": "Impost que es paga per les mercaderies que entren en un país."
-        }
-      ],
-      "pregunta": "Per què Europa vol aquest acord?",
-      "resposta": "Per vendre a més països, perquè hi ha tensions comercials amb els Estats Units i la Xina.",
-      "quiz": [
-        {
-          "pregunta": "Quants anys van durar les negociacions?",
-          "opcions": [
-            "Divuit",
-            "Vuit",
-            "Trenta"
-          ],
-          "correcta": 0
-        },
-        {
-          "pregunta": "Quin primer ministre era present a la signatura?",
-          "opcions": [
-            "Rishi Sunak",
-            "Narendra Modi",
-            "Pedro Sánchez"
-          ],
-          "correcta": 1
-        },
-        {
-          "pregunta": "Què eliminarà l’acord?",
-          "opcions": [
-            "Totes les fronteres",
-            "Els impostos sobre la feina",
-            "Aranzels per 4.000 milions d’euros"
-          ],
-          "correcta": 2
-        }
-      ]
-    },
-    {
-      "id": "20261217-04",
-      "categoria": "economia",
-      "categoria_nom": "Economia",
       "ambit": "Espanya",
-      "titol": "Un ciberatac exposa dades de 500.000 targetes",
-      "text": "Redsys, una plataforma de pagaments que fan servir els bancs, ha patit un ciberatac. Les dades de unes 500.000 targetes han quedat exposades. Va passar entre el 27 i el 30 de novembre, però es va saber aquesta setmana.\n\nRedsys diu que no va afectar les compres en botigues físiques ni el Bizum. Podrien estar afectats els qui van pagar per internet escrivint el número de la targeta i el codi.\n\nDe moment, no s’han detectat operacions fraudulentes. Els bancs han bloquejat moviments sospitosos. El Banc d’Espanya recomana valorar el bloqueig o el canvi de les targetes afectades. També demana als bancs que expliquin als clients que mai els demanaran claus ni codis.",
-      "paraules": 113,
-      "minuts": 1,
-      "fonts": [
-        {
-          "nom": "Ara",
-          "enllac": "https://www.ara.cat/economia/banca/banc-d-espanya-recomana-bloqueig-targetes-arran-ciberatac-redsys_25_5945845.html"
-        },
-        {
-          "nom": "La Vanguardia",
-          "enllac": "https://www.lavanguardia.com/economia/20261216/11709750/tarjeta-afectada-ciberataque-redsys.html"
-        }
-      ],
-      "glossari": [
-        {
-          "paraula": "ciberatac",
-          "significat": "Atac informàtic per entrar en sistemes o robar dades."
-        },
-        {
-          "paraula": "fraudulent",
-          "significat": "Fet amb engany per aconseguir diners."
-        }
-      ],
-      "pregunta": "Què recomana el Banc d’Espanya?",
-      "resposta": "Valorar el bloqueig o el canvi de les targetes que podrien estar afectades.",
-      "quiz": [
-        {
-          "pregunta": "Quantes targetes van quedar exposades?",
-          "opcions": [
-            "Unes 5.000",
-            "Unes 500.000",
-            "Uns 5 milions"
-          ],
-          "correcta": 1
-        },
-        {
-          "pregunta": "Quin pagament no va quedar afectat?",
-          "opcions": [
-            "Tots els pagaments",
-            "Cap pagament",
-            "El Bizum"
-          ],
-          "correcta": 2
-        },
-        {
-          "pregunta": "Què demana el Banc d’Espanya als bancs sobre els clients?",
-          "opcions": [
-            "Que els expliquin que mai els demanaran claus",
-            "Que tanquin tots els comptes",
-            "Que no diguin res"
-          ],
-          "correcta": 0
-        }
-      ]
-    },
-    {
-      "id": "20261217-05",
-      "categoria": "medi_ambient",
-      "categoria_nom": "Medi ambient",
-      "ambit": "Món",
-      "titol": "El 2026 serà l’any més càlid del Regne Unit",
-      "text": "El servei meteorològic del Regne Unit, el Met Office, diu que el 2026 serà l’any més càlid mai registrat al país. Superarà el rècord de l’any 2025. És el segon any seguit que es trenca. La temperatura mitjana anual serà de 10,24 graus. Segons el Met Office, només un desembre molt més fred del normal podria evitar el rècord. Aquest any hi ha hagut ones de calor al maig i a l’agost. També el juny més càlid i el juliol més sec a Anglaterra i Gal·les.\n\nEl científic Mike Kendon, del Met Office, ho atribueix als gasos de cremar combustibles fòssils. El sindicat d’agricultors NFU diu que el clima extrem ha sortit molt car als pagesos.",
-      "paraules": 116,
-      "minuts": 1,
-      "fonts": [
-        {
-          "nom": "BBC",
-          "enllac": "https://www.bbc.com/news/articles/cmvg269xzpppo"
-        }
-      ],
-      "glossari": [
-        {
-          "paraula": "rècord",
-          "significat": "La xifra més alta o més baixa mai registrada."
-        },
-        {
-          "paraula": "combustible fòssil",
-          "significat": "Carbó, petroli o gas, que en cremar emeten gasos que escalfen el planeta."
-        }
-      ],
-      "pregunta": "Quina temperatura mitjana tindrà el Regne Unit aquest any?",
-      "resposta": "10,24 graus.",
-      "quiz": [
-        {
-          "pregunta": "Quin any es superarà el rècord de temperatura?",
-          "opcions": [
-            "El 1976",
-            "El 2000",
-            "El 2025"
-          ],
-          "correcta": 2
-        },
-        {
-          "pregunta": "Quin mes ha estat el més sec segons el text?",
-          "opcions": [
-            "El juliol",
-            "El gener",
-            "El novembre"
-          ],
-          "correcta": 0
-        },
-        {
-          "pregunta": "Què diu Mike Kendon que ho causa?",
-          "opcions": [
-            "Els volcans",
-            "Els gasos de cremar combustibles fòssils",
-            "Les marees"
-          ],
-          "correcta": 1
-        }
-      ]
-    },
-    {
-      "id": "20261217-06",
-      "categoria": "medi_ambient",
-      "categoria_nom": "Medi ambient",
-      "ambit": "Món",
-      "titol": "Cotxes VEEF: per què hi ha debat",
-      "text": "El Parlament Europeu ha aprovat crear una nova categoria de cotxes: els VEEF. Són vehicles que només es mouen amb combustibles renovables, fets de matèria orgànica o residus. Encara falten molts passos perquè sigui definitiu.\n\nEntitats ecologistes, com Transport & Environment, creuen que aquests cotxes contaminen igual pel tub d’escapament. Temen que allarguin la vida dels motors de combustió, que haurien de deixar de vendre’s el 2035. També alerten que es podria fer trampa i posar-hi gasolina.\n\nL’associació europea de fabricants d’automòbils, ACEA, hi veu una via més per reduir emissions. L’empresa Repsol també ho defensa. Segons la plataforma de combustibles renovables, algunes d’aquestes fonts redueixen les emissions fins a un 87%.",
-      "paraules": 112,
-      "minuts": 1,
-      "fonts": [
-        {
-          "nom": "El País",
-          "enllac": "https://elpais.com/clima-y-medio-ambiente/2026-12-16/por-que-hay-tanta-polemica-con-los-nuevos-coches-veef.html"
-        },
-        {
-          "nom": "El País (explicació)",
-          "enllac": "https://elpais.com/clima-y-medio-ambiente/2026-12-14/que-son-los-nuevos-coches-veef-y-por-que-podrian-frenar-la-llegada-de-vehiculos-electricos.html"
-        }
-      ],
-      "glossari": [
-        {
-          "paraula": "combustible renovable",
-          "significat": "Carburant fet amb matèria orgànica o residus, no amb petroli."
-        },
-        {
-          "paraula": "emissions",
-          "significat": "Gasos que surten d’un cotxe o d’una fàbrica i contaminen l’aire."
-        }
-      ],
-      "pregunta": "Amb què es mouen els cotxes VEEF?",
-      "resposta": "Només amb combustibles renovables.",
-      "quiz": [
-        {
-          "pregunta": "Quin organisme ha aprovat la nova categoria?",
-          "opcions": [
-            "El Parlament Europeu",
-            "El Congrés dels Diputats",
-            "Les Nacions Unides"
-          ],
-          "correcta": 0
-        },
-        {
-          "pregunta": "Què temen els ecologistes?",
-          "opcions": [
-            "Que no hi hagi gasolina",
-            "Que allarguin la vida dels motors de combustió",
-            "Que els cotxes siguin massa barats"
-          ],
-          "correcta": 1
-        },
-        {
-          "pregunta": "Fins a quin percentatge redueixen emissions algunes fonts, segons la plataforma?",
-          "opcions": [
-            "12%",
-            "100%",
-            "87%"
-          ],
-          "correcta": 2
-        }
-      ]
-    },
-    {
-      "id": "20261217-07",
-      "categoria": "esports",
-      "categoria_nom": "Esports",
-      "ambit": "Catalunya",
-      "titol": "El Barça de bàsquet suma sis derrotes seguides",
-      "text": "El Barça de bàsquet ha perdut 78-72 a Vitòria contra el Baskonia. És la sisena derrota seguida a l’Eurolliga. L’equip ja té més derrotes que victòries: 8 victòries i 9 derrotes.\n\nEls blaugrana van anar nou punts per davant a la primera part. Però a la tercera part només van fer 9 punts i el Baskonia va remuntar. Joel Parra va ser el màxim anotador del Barça amb 18 punts.\n\nL’entrenador, Aleksander Sekulic, va dir que van perdre la confiança i van acabar molt nerviosos. El Baskonia va tirar 38 tirs lliures i el Barça, només 12. A més, l’equip té jugadors lesionats. El Barça jugarà divendres al Palau contra la Virtus de Bolonya.",
+      "titol": "La Policia busca documents a la seu de Vox",
+      "text": "Agents de la Policia Nacional van anar dijous a la seu de Vox, a Madrid. Hi van passar unes set hores. Buscaven documents sobre els contractes dels assistents dels eurodiputats del partit.\n\nL'ordre ve de la Fiscalia Europea. Investiga un possible frau al pressupost de la Unió Europea, malversació de fons públics i falsedat de documents. Un dia abans, la Fiscalia havia demanat al Parlament Europeu retirar la immunitat de Jorge Buxadé, cap de Vox a l'Eurocambra.\n\nBuxadé diu que els contractes eren legals i que els assistents van treballar. També creu que l'actuació busca afectar les converses de Vox amb el PP. La Fiscalia Europea no ha dit que hi hagi cap condemna.",
       "paraules": 114,
       "minuts": 1,
       "fonts": [
         {
           "nom": "La Vanguardia",
-          "enllac": "https://www.lavanguardia.com/deportes/baloncesto/20261216/11710439/baskonia-barca-euroliga-resumen.html"
+          "enllac": "https://www.lavanguardia.com/politica/20261218/11711634/buxade-cree-actuacion-fiscalia-intenta-afectar-negociaciones-pp.html"
         },
         {
-          "nom": "Ara",
-          "enllac": "https://www.ara.cat/esports/cronica-kosner-baskonia-barca_1_5945860.html"
+          "nom": "La Vanguardia",
+          "enllac": "https://www.lavanguardia.com/politica/20261218/11711349/udef-entra-sede-vox-presuntas-irregularidades-europa.html"
         }
       ],
       "glossari": [
         {
-          "paraula": "Eurolliga",
-          "significat": "La màxima competició europea de clubs de bàsquet."
+          "paraula": "immunitat",
+          "significat": "Protecció que impedeix investigar certes persones sense permís especial."
         },
         {
-          "paraula": "tir lliure",
-          "significat": "Tir sense defensor que es llança des d’una línia després d’una falta."
+          "paraula": "malversació",
+          "significat": "Fer servir diners públics per a coses per a les quals no estaven destinats."
         }
       ],
-      "pregunta": "Quant va quedar el partit a Vitòria?",
-      "resposta": "Baskonia 78, Barça 72.",
+      "pregunta": "Quina institució investiga el cas?",
+      "resposta": "La Fiscalia Europea.",
       "quiz": [
         {
-          "pregunta": "Quantes derrotes seguides porta el Barça?",
+          "pregunta": "Quantes hores van passar els agents a la seu?",
           "opcions": [
-            "Tres",
-            "Sis",
-            "Deu"
+            "Unes dues",
+            "Unes set",
+            "Unes vint"
           ],
           "correcta": 1
         },
         {
-          "pregunta": "Qui va ser el màxim anotador del Barça?",
+          "pregunta": "Qui és Jorge Buxadé?",
           "opcions": [
-            "Aleksander Sekulic",
-            "Justin Robinson",
-            "Joel Parra"
-          ],
-          "correcta": 2
-        },
-        {
-          "pregunta": "Contra qui jugarà el Barça divendres?",
-          "opcions": [
-            "Contra la Virtus de Bolonya",
-            "Contra el Madrid",
-            "Contra el Baskonia"
+            "Cap de Vox a l'Eurocambra",
+            "Ministre d'Hisenda",
+            "Jutge de l'Audiència"
           ],
           "correcta": 0
+        },
+        {
+          "pregunta": "Què diu Buxadé de l'actuació?",
+          "opcions": [
+            "Que és legal i justa",
+            "Que no sap res del cas",
+            "Que vol afectar les converses amb el PP"
+          ],
+          "correcta": 2
         }
       ]
     },
     {
-      "id": "20261217-08",
-      "categoria": "esports",
-      "categoria_nom": "Esports",
-      "ambit": "Món",
-      "titol": "Scottie Scheffler iguala Tiger Woods amb cinc premis",
-      "text": "El golfista nord-americà Scottie Scheffler ha estat escollit millor jugador de l’any del circuit PGA Tour. És el cinquè any seguit que ho aconsegueix. Així iguala el rècord de Tiger Woods, que ho va fer entre el 1999 i el 2003.\n\nScheffler té 30 anys i és el número u del món. Només quatre golfistes han guanyat aquest premi almenys cinc vegades. Woods n’ha guanyat onze. Aquest any, Scheffler va guanyar tres torneigs del circuit. Un va ser el Tour Championship, a l’agost. També va quedar segon al Masters, darrere de Rory McIlroy.\n\nEl premi al millor novell se l’ha endut el noruec Kristoffer Reitan. És el primer europeu que el guanya des que es va crear, el 1990.",
-      "paraules": 119,
+      "id": "20261218-03",
+      "categoria": "economia",
+      "categoria_nom": "Economia",
+      "ambit": "Espanya",
+      "titol": "L'Agència Tributària pateix una consulta il·legal de dades",
+      "text": "L'Agència Tributària ha informat que va rebre un atac informàtic a principis de desembre. Entre el 4 i el 9 es van fer moltes consultes no autoritzades de noms i cognoms a partir del NIF.\n\nEls atacants van fer servir certificats electrònics robats a col·laboradors socials. Van entrar per una ajuda d'un formulari fiscal. L'Agència explica que no es van veure declaracions, comptes bancaris ni contrasenyes.\n\nL'Agència va bloquejar els accessos i va tancar el formulari. Avisa que aquestes dades poden servir per enviar missatges falsos. Recomana no clicar enllaços ni obrir fitxers de correus o SMS sospitosos. Si cal fer un tràmit, s'ha d'entrar directament a la seu electrònica.",
+      "paraules": 110,
       "minuts": 1,
       "fonts": [
         {
-          "nom": "BBC",
-          "enllac": "https://www.bbc.com/sport/golf/articles/c6jd7mmm78yxo"
+          "nom": "La Vanguardia",
+          "enllac": "https://www.lavanguardia.com/economia/20261217/11711240/agencia-tributaria-sufrio-hackeo-nombres-apellidos-partir-nif-robados.html"
         }
       ],
       "glossari": [
         {
-          "paraula": "circuit",
-          "significat": "Conjunt de torneigs d’un esport que es juguen durant l’any."
+          "paraula": "NIF",
+          "significat": "Número que identifica una persona o empresa davant d'Hisenda."
         },
         {
-          "paraula": "novell",
-          "significat": "Que acaba de començar i és nou en una activitat."
+          "paraula": "phishing",
+          "significat": "Engany per aconseguir dades personals amb missatges falsos."
         }
       ],
-      "pregunta": "Quin rècord ha igualat Scheffler?",
-      "resposta": "El de Tiger Woods: cinc premis de millor jugador de l’any seguits.",
+      "pregunta": "Quines dades es van veure?",
+      "resposta": "Només noms i cognoms a partir del NIF.",
       "quiz": [
         {
-          "pregunta": "Quants anys seguits ha guanyat Scheffler el premi?",
+          "pregunta": "Quan es va produir l'atac?",
           "opcions": [
-            "Tres",
-            "Onze",
-            "Cinc"
-          ],
-          "correcta": 2
-        },
-        {
-          "pregunta": "Qui va guanyar el Masters aquest any?",
-          "opcions": [
-            "Rory McIlroy",
-            "Tiger Woods",
-            "Kristoffer Reitan"
+            "Entre el 4 i el 9 de desembre",
+            "Durant tot el novembre",
+            "El 25 de desembre"
           ],
           "correcta": 0
         },
         {
-          "pregunta": "De quin país és el millor novell?",
+          "pregunta": "Què no es va veure, segons l'Agència?",
           "opcions": [
-            "Espanya",
-            "Noruega",
-            "Estats Units"
+            "Els noms de les persones",
+            "Comptes bancaris ni contrasenyes",
+            "Els números de NIF"
           ],
           "correcta": 1
+        },
+        {
+          "pregunta": "Què recomana l'Agència davant d'un missatge sospitós?",
+          "opcions": [
+            "Respondre ràpid",
+            "Enviar-lo a un amic",
+            "No clicar enllaços ni obrir fitxers"
+          ],
+          "correcta": 2
         }
       ]
     },
     {
-      "id": "20261217-09",
+      "id": "20261218-04",
+      "categoria": "economia",
+      "categoria_nom": "Economia",
+      "ambit": "Món",
+      "titol": "El BCE apuja els tipus d'interès fins al 2,75%",
+      "text": "El Banc Central Europeu (BCE) ha apujat dijous els tipus d'interès un quart de punt. Ara són del 2,75%. És el nivell més alt des de feia gairebé dos anys i la tercera pujada d'aquest any.\n\nEl BCE explica que els preus pugen més del que preveia. Ho atribueix a la crisi de l'energia per la guerra de l'Iran. Calcula que la inflació no tornarà al 2% fins al 2029.\n\nEls tipus són el preu dels diners. Quan pugen, als bancs els costa més aconseguir diners i els passen aquest cost als clients. Per això hipoteques i préstecs es poden encarir. La idea és que, amb més cost, la gent gasti menys i els preus pugin més a poc a poc.",
+      "paraules": 121,
+      "minuts": 1,
+      "fonts": [
+        {
+          "nom": "Ara",
+          "enllac": "https://www.ara.cat/economia/banca/bce-apuja-tipus-pel-conflicte-proxim-orient-l-ultima-reunio-l-any_1_5946555.html"
+        }
+      ],
+      "glossari": [
+        {
+          "paraula": "inflació",
+          "significat": "Pujada general dels preus."
+        },
+        {
+          "paraula": "tipus d'interès",
+          "significat": "Preu que es paga per demanar diners prestats."
+        }
+      ],
+      "pregunta": "Fins a quin percentatge han pujat els tipus?",
+      "resposta": "Fins al 2,75%.",
+      "quiz": [
+        {
+          "pregunta": "Quant han pujat els tipus aquesta vegada?",
+          "opcions": [
+            "Un quart de punt",
+            "Tres punts",
+            "Mig punt"
+          ],
+          "correcta": 0
+        },
+        {
+          "pregunta": "Fins a quin any no tornarà la inflació al 2%?",
+          "opcions": [
+            "2027",
+            "2029",
+            "2035"
+          ],
+          "correcta": 1
+        },
+        {
+          "pregunta": "Per què s'han apujat els tipus?",
+          "opcions": [
+            "Perquè els bancs ho demanaven",
+            "Perquè no hi havia diners",
+            "Per frenar la pujada dels preus"
+          ],
+          "correcta": 2
+        }
+      ]
+    },
+    {
+      "id": "20261218-05",
+      "categoria": "esports",
+      "categoria_nom": "Esports",
+      "ambit": "Espanya",
+      "titol": "El Madrid guanya 1-3 a l'Ávila a la Copa",
+      "text": "El Real Madrid ha guanyat 1-3 al camp del Real Ávila, de Segona RFEF, i passa a la ronda següent de la Copa del Rei.\n\nDumfries va marcar als cinc minuts. Després, durant una hora, l'Ávila va aguantar el partit. A l'estadi hi havia 8.000 persones. Un soci va dir que fa dos anys eren uns 400.\n\nEl segon gol el va marcar Carlos Espí, amb una assistència d'Endrick, quan passava l'hora de joc. Després el partit es va obrir i el Madrid va fer el tercer. El porter Lunin va aturar totes les ocasions de l'Ávila. Mourinho, l'entrenador, va posar Vinícius de titular. Mbappé i Bellingham no van jugar.",
+      "paraules": 110,
+      "minuts": 1,
+      "fonts": [
+        {
+          "nom": "La Vanguardia",
+          "enllac": "https://www.lavanguardia.com/deportes/real-madrid/20261217/11711405/vinicius-espi-despiertan-real-avila-suena-hora.html"
+        }
+      ],
+      "glossari": [
+        {
+          "paraula": "ronda",
+          "significat": "Fase d'una competició en què es juguen uns partits."
+        },
+        {
+          "paraula": "titular",
+          "significat": "Jugador que comença el partit des del primer minut."
+        }
+      ],
+      "pregunta": "Quin va ser el resultat?",
+      "resposta": "Real Ávila 1, Real Madrid 3.",
+      "quiz": [
+        {
+          "pregunta": "En quina competició van jugar?",
+          "opcions": [
+            "Champions",
+            "Copa del Rei",
+            "Lliga"
+          ],
+          "correcta": 1
+        },
+        {
+          "pregunta": "Quantes persones hi havia a l'estadi?",
+          "opcions": [
+            "800",
+            "80.000",
+            "8.000"
+          ],
+          "correcta": 2
+        },
+        {
+          "pregunta": "Qui va fer el segon gol del Madrid?",
+          "opcions": [
+            "Carlos Espí",
+            "Dumfries",
+            "Lunin"
+          ],
+          "correcta": 0
+        }
+      ]
+    },
+    {
+      "id": "20261218-06",
+      "categoria": "esports",
+      "categoria_nom": "Esports",
+      "ambit": "Espanya",
+      "titol": "Endrick diu que vol marxar del Real Madrid",
+      "text": "Endrick, davanter del Real Madrid, ha dit que vol marxar de l'equip. Ho va dir després del partit de Copa contra l'Ávila, que el Madrid va guanyar 1-3.\n\n\"Mourinho és un gran entrenador, però jo vull sortir. Vull sumar minuts i jugar\", va afirmar. Va afegir que confia a poder marxar.\n\nL'entrenador, José Mourinho, havia dit el dimecres que els jugadors han de treballar cada dia per jugar un minut o noranta. També va dir que el jugador ja ha canviat molts cops d'equip. Segons el diari AS, el Milan ofereix 80 milions d'euros per ell. Aquesta temporada ha jugat només dos partits de titular.",
+      "paraules": 105,
+      "minuts": 1,
+      "fonts": [
+        {
+          "nom": "La Vanguardia",
+          "enllac": "https://www.lavanguardia.com/deportes/real-madrid/20261217/11711548/endrick-le-echa-pulso-mourinho-gran-entrenador-quiero-salir-jugar.html"
+        }
+      ],
+      "glossari": [
+        {
+          "paraula": "traspàs",
+          "significat": "Quan un jugador canvia d'un club a un altre i el nou club paga."
+        },
+        {
+          "paraula": "davanter",
+          "significat": "Jugador que ataca i intenta marcar gols."
+        }
+      ],
+      "pregunta": "Què ha dit Endrick que vol fer?",
+      "resposta": "Marxar del Madrid per jugar més minuts.",
+      "quiz": [
+        {
+          "pregunta": "De quin club és Endrick?",
+          "opcions": [
+            "Del Milan",
+            "Del Real Madrid",
+            "De l'Ávila"
+          ],
+          "correcta": 1
+        },
+        {
+          "pregunta": "Quants milions diu AS que ofereix el Milan?",
+          "opcions": [
+            "80",
+            "8",
+            "180"
+          ],
+          "correcta": 0
+        },
+        {
+          "pregunta": "Per què vol marxar Endrick?",
+          "opcions": [
+            "Perquè vol jugar més minuts",
+            "Perquè està lesionat",
+            "Perquè no li agrada la ciutat"
+          ],
+          "correcta": 0
+        }
+      ]
+    },
+    {
+      "id": "20261218-07",
+      "categoria": "successos",
+      "categoria_nom": "Successos",
+      "ambit": "Catalunya",
+      "titol": "Roben a casa d'un jugador del Barça a Sitges",
+      "text": "Els Mossos d'Esquadra investiguen un robatori a casa d'un jugador del FC Barcelona, a Sitges. Va passar dimecres a la nit, cap a les nou.\n\nEl vigilant de seguretat va veure per les càmeres dos homes dins la casa. L'avís als Mossos deia que eren tres. Els lladres van fugir.\n\nEls agents van veure que havien entrat per darrere i havien forçat una porta d'alumini. La casa estava desordenada i faltaven algunes coses. Encara no se sap què s'han endut ni quant val. La casa té càmeres i vigilància permanent. Segons el diari, no és la primera vegada que el jugador pateix un robatori. Altres futbolistes del Barça també n'han patit.",
+      "paraules": 111,
+      "minuts": 1,
+      "fonts": [
+        {
+          "nom": "La Vanguardia",
+          "enllac": "https://www.lavanguardia.com/sucesos/20261217/11710913/roban-casa-azulgrana-jules-kounde-sitges-pese-disponer-vigilancia-permanente.html"
+        }
+      ],
+      "glossari": [
+        {
+          "paraula": "vigilant",
+          "significat": "Persona que cuida la seguretat d'un lloc."
+        },
+        {
+          "paraula": "forçar",
+          "significat": "Obrir una porta o finestra amb violència sense tenir-ne la clau."
+        }
+      ],
+      "pregunta": "Per on van entrar els lladres?",
+      "resposta": "Per darrere, forçant una porta d'alumini.",
+      "quiz": [
+        {
+          "pregunta": "Quin cos de policia investiga el cas?",
+          "opcions": [
+            "Els Mossos d'Esquadra",
+            "La Guàrdia Civil",
+            "La Policia Local"
+          ],
+          "correcta": 0
+        },
+        {
+          "pregunta": "A quina població és la casa?",
+          "opcions": [
+            "Girona",
+            "Sitges",
+            "Tarragona"
+          ],
+          "correcta": 1
+        },
+        {
+          "pregunta": "Què va passar amb els lladres?",
+          "opcions": [
+            "Els van detenir de seguida",
+            "Es van quedar a la casa",
+            "Van fugir"
+          ],
+          "correcta": 2
+        }
+      ]
+    },
+    {
+      "id": "20261218-08",
       "categoria": "successos",
       "categoria_nom": "Successos",
       "ambit": "Espanya",
-      "titol": "María Jesús Lamas dirigirà l’Agència Europea de Medicaments",
-      "text": "L’espanyola María Jesús Lamas serà la nova directora de l’Agència Europea de Medicaments, l’EMA. El consell d’administració de l’agència la va triar dimecres, en una reunió a Amsterdam.\n\nL’EMA és l’organisme que avalua i controla els medicaments que es venen a Europa. Lamas va guanyar l’alemany Thomas Müller. Va obtenir una majoria de dos terços dels vots. Lamas dirigeix des del 2018 l’Agència Espanyola de Medicaments. Substituirà la irlandesa Emer Cooke.\n\nAl gener, haurà d’explicar els seus plans davant d’una comissió del Parlament Europeu. Després, la nomenaran de manera oficial. Segons el càlcul actual, començarà a la feina el maig del 2027.",
+      "titol": "Quatre detinguts amb gairebé una tona de cable de coure",
+      "text": "La Guàrdia Civil ha detingut quatre persones d'entre 18 i 31 anys a l'autovia A-2, a Guadalajara. Portaven gairebé una tona de cable de coure dins d'un cotxe.\n\nUna patrulla va veure el vehicle el 9 de desembre, cap a les 8.15 h. Anava tan carregat que el darrere estava molt baix. Els agents el van aturar i van trobar cable enrotllat, sense la coberta de plàstic, als seients i al maleter.\n\nNo van poder demostrar d'on venia el cable. El material pesava 973 quilos i val més de 9.000 euros. Dins del cotxe també hi havia guants, llanternes i vuit cúters. La investigació continua oberta. La Guàrdia Civil vol saber d'on és el cable i trobar els seus propietaris.",
+      "paraules": 120,
+      "minuts": 1,
+      "fonts": [
+        {
+          "nom": "La Vanguardia",
+          "enllac": "https://www.lavanguardia.com/sucesos/20261218/11711639/cuatro-detenidos-18-31-anos-transportaban-coche-tonelada-cable-cobre-2.html"
+        }
+      ],
+      "glossari": [
+        {
+          "paraula": "autovia",
+          "significat": "Carretera ampla amb dos carrils o més per sentit."
+        },
+        {
+          "paraula": "coberta",
+          "significat": "Capa de plàstic que envolta un cable."
+        }
+      ],
+      "pregunta": "Quant pesava el cable?",
+      "resposta": "973 quilos.",
+      "quiz": [
+        {
+          "pregunta": "On van detenir les quatre persones?",
+          "opcions": [
+            "A Barcelona",
+            "A l'autovia A-2",
+            "A Sevilla"
+          ],
+          "correcta": 1
+        },
+        {
+          "pregunta": "Per què van aturar el cotxe?",
+          "opcions": [
+            "Anava massa carregat",
+            "Anava massa lent",
+            "Tenia un fanal trencat"
+          ],
+          "correcta": 0
+        },
+        {
+          "pregunta": "Què vol fer ara la Guàrdia Civil?",
+          "opcions": [
+            "Vendre el cable",
+            "Tornar-lo sense preguntar",
+            "Saber d'on és i trobar els propietaris"
+          ],
+          "correcta": 2
+        }
+      ]
+    },
+    {
+      "id": "20261218-09",
+      "categoria": "ciencia",
+      "categoria_nom": "Ciència i tecnologia",
+      "ambit": "Món",
+      "titol": "Un estudi: l'estrella de Betlem no era natural",
+      "text": "Un estudi nou conclou que cap objecte natural del cel explica l'estrella de Betlem, la que guiava els Reis Mags segons l'evangeli de Mateu.\n\nEl físic Aaron Adair, del MIT, va simular més de 529 milions de configuracions d'òrbites d'objectes celestes. Cap reproduïa els moviments que descriu el relat. L'estudi es publica a la revista npj Heritage Science.\n\nLa dificultat és que la Terra gira i els estels semblen moure's d'est a oest. Per quedar-se quiets, l'estrella hauria d'anar en sentit contrari i molt ràpid. Els casos més semblants eren cometes que passaven molt a prop de la Terra. Però s'haurien vist moure's en pocs minuts. Les hipòtesis anteriors parlaven de la conjunció de Júpiter i Saturn o del cometa Halley.",
+      "paraules": 121,
+      "minuts": 1,
+      "fonts": [
+        {
+          "nom": "La Vanguardia",
+          "enllac": "https://www.lavanguardia.com/ciencia/20261217/11709274/estrella-belen-guio-reyes-magos-explicarse-ningun-fenomeno-astronomico.html"
+        }
+      ],
+      "glossari": [
+        {
+          "paraula": "simulació",
+          "significat": "Imitació per ordinador del que passaria en una situació."
+        },
+        {
+          "paraula": "òrbita",
+          "significat": "Camí que fa un astre al voltant d'un altre."
+        }
+      ],
+      "pregunta": "Quantes configuracions va simular el físic?",
+      "resposta": "Més de 529 milions.",
+      "quiz": [
+        {
+          "pregunta": "De quina universitat és el físic?",
+          "opcions": [
+            "Del MIT",
+            "De Cambridge",
+            "D'Oxford"
+          ],
+          "correcta": 0
+        },
+        {
+          "pregunta": "Quantes configuracions va provar?",
+          "opcions": [
+            "Uns 5.000",
+            "Més de 529 milions",
+            "Només 10"
+          ],
+          "correcta": 1
+        },
+        {
+          "pregunta": "Per què és difícil explicar l'estrella?",
+          "opcions": [
+            "Perquè era massa petita",
+            "Perquè no hi ha estudis",
+            "Perquè hauria d'anar contra el moviment aparent del cel"
+          ],
+          "correcta": 2
+        }
+      ]
+    },
+    {
+      "id": "20261218-10",
+      "categoria": "ciencia",
+      "categoria_nom": "Ciència i tecnologia",
+      "ambit": "Món",
+      "titol": "La IA en matemàtiques, avenç de l'any segons Science",
+      "text": "La revista Science ha escollit els èxits de la intel·ligència artificial en matemàtiques com l'avenç científic més important del 2026.\n\nSegons La Vanguardia, una IA ha demostrat la hipòtesi de Riemann, un dels problemes més difícils de les matemàtiques. Té a veure amb la regularitat dels nombres primers. Es va plantejar el 1859 i oferia un premi d'un milió de dòlars. La demostració ocupa més de 17 milions de línies de codi.\n\nEls matemàtics accepten que és correcta perquè una altra IA la ha comprovat. Però encara no saben per què ho és. Holden Thorp, director de Science, diu que els resultats de la IA només són ciència quan els humans els entenen i en parlen.",
+      "paraules": 116,
+      "minuts": 1,
+      "fonts": [
+        {
+          "nom": "La Vanguardia",
+          "enllac": "https://www.lavanguardia.com/ciencia/20261217/11711055/revolucion-ia-matematicas-elegida-avance-cientifico-mas-importante-2026.html"
+        }
+      ],
+      "glossari": [
+        {
+          "paraula": "hipòtesi",
+          "significat": "Idea que encara s'ha de demostrar."
+        },
+        {
+          "paraula": "nombre primer",
+          "significat": "Nombre que només es pot dividir per ell mateix i per 1."
+        }
+      ],
+      "pregunta": "Qui ha escollit l'avenç de l'any?",
+      "resposta": "La revista Science.",
+      "quiz": [
+        {
+          "pregunta": "Quin avenç ha triat Science?",
+          "opcions": [
+            "Un cotxe volador",
+            "Els èxits de la IA en matemàtiques",
+            "Una nova vacuna"
+          ],
+          "correcta": 1
+        },
+        {
+          "pregunta": "Quan es va plantejar la hipòtesi de Riemann?",
+          "opcions": [
+            "El 1859",
+            "El 2000",
+            "El 2026"
+          ],
+          "correcta": 0
+        },
+        {
+          "pregunta": "Què encara no saben els matemàtics?",
+          "opcions": [
+            "Si hi ha premi",
+            "Quant ocupa",
+            "Per què la demostració és correcta"
+          ],
+          "correcta": 2
+        }
+      ]
+    },
+    {
+      "id": "20261218-11",
+      "categoria": "cultura",
+      "categoria_nom": "Cultura",
+      "ambit": "Catalunya",
+      "titol": "La Diputació compra un gran arxiu de fotografies",
+      "text": "La Diputació de Barcelona ha comprat l'Arxiu Històric Fotogràfic de l'Institut d'Estudis Fotogràfics de Catalunya (IEFC). Ha pagat 1.028.500 euros, amb l'IVA inclòs.\n\nL'arxiu guarda més de 800.000 fotografies originals, la majoria en negatiu. Són sobretot de finals del segle XIX fins a mitjan segle XX. Mostren la història de Catalunya i d'Espanya vista per fotògrafs, fotoperiodistes i aficionats.\n\nHi ha més de 70 col·leccions. Una és la del fotoperiodista Alexandre Merletti, que el 1909 va fotografiar un judici des de la sala, tot i que estava prohibit. L'operació encaixa en el retorn de l'IEFC a l'Escola Industrial quan acabin les obres.",
       "paraules": 102,
       "minuts": 1,
       "fonts": [
         {
           "nom": "Ara",
-          "enllac": "https://www.ara.cat/societat/salut/l-espanyola-maria-jesus-lamas-nova-directora-l-agencia-europea-medicaments_1_5945217.html"
+          "enllac": "https://www.ara.cat/cultura/fotografia/diputacio-barcelona-compra-l-arxiu-l-institut-d-estudis-fotografics-catalunya-1-milio-d-euros_1_5946678.html"
         }
       ],
       "glossari": [
         {
-          "paraula": "medicament",
-          "significat": "Producte que serveix per curar o prevenir una malaltia."
+          "paraula": "negatiu",
+          "significat": "Imatge d'una fotografia antiga amb els colors invertits, que serveix per fer còpies."
         },
         {
-          "paraula": "consell d’administració",
-          "significat": "Grup de persones que pren les decisions importants d’una organització."
+          "paraula": "fotoperiodista",
+          "significat": "Fotògraf que fa imatges per explicar les notícies."
         }
       ],
-      "pregunta": "Què fa l’Agència Europea de Medicaments?",
-      "resposta": "Avalua i controla els medicaments que es venen a Europa.",
+      "pregunta": "Quantes fotografies té l'arxiu?",
+      "resposta": "Més de 800.000.",
       "quiz": [
         {
-          "pregunta": "On es va fer la votació?",
+          "pregunta": "Qui ha comprat l'arxiu?",
           "opcions": [
-            "A Amsterdam",
-            "A Madrid",
-            "A París"
-          ],
-          "correcta": 0
-        },
-        {
-          "pregunta": "Quan començarà Lamas a la feina?",
-          "opcions": [
-            "Aquest mateix mes",
-            "El maig del 2027",
-            "El 2030"
+            "La Generalitat",
+            "La Diputació de Barcelona",
+            "L'Ajuntament"
           ],
           "correcta": 1
         },
         {
-          "pregunta": "A qui substituirà?",
+          "pregunta": "Quantes col·leccions hi ha?",
           "opcions": [
-            "Thomas Müller",
-            "Ursula von der Leyen",
-            "Emer Cooke"
+            "Més de 70",
+            "Només 3",
+            "Unes 700"
+          ],
+          "correcta": 0
+        },
+        {
+          "pregunta": "Quan tornarà l'IEFC a l'Escola Industrial?",
+          "opcions": [
+            "Mai",
+            "Aquesta nit",
+            "Quan acabin les obres"
           ],
           "correcta": 2
         }
       ]
     },
     {
-      "id": "20261217-10",
-      "categoria": "successos",
-      "categoria_nom": "Successos",
-      "ambit": "Catalunya",
-      "titol": "Un incendi crema quatre caravanes a Roda de Berà",
-      "text": "Un incendi ha cremat quatre caravanes en un càmping de Roda de Berà, al Tarragonès. Va passar dimecres a primera hora. El 112 va rebre l’avís a les 7.52 hores.\n\nL’incendi ha afectat sis parcel·les del càmping Arc de Berà. Per sort, no hi ha hagut ferits. Els Bombers de la Generalitat ja han donat el foc per controlat. El foc no es va escampar més enllà de les parcel·les afectades.\n\nEn l’extinció van treballar set dotacions dels Bombers, amb quatre camions. També hi van anar patrulles de la Policia Local i dels Mossos d’Esquadra. El càmping està tancat per obres i no hi havia ningú dins. De moment, es desconeix per què va començar el foc.",
-      "paraules": 117,
-      "minuts": 1,
-      "fonts": [
-        {
-          "nom": "La Vanguardia",
-          "enllac": "https://www.lavanguardia.com/local/tarragona/20261216/11709976/incendio-controlado-quema-hilera-carvanas-camping-arc-bera.html"
-        }
-      ],
-      "glossari": [
-        {
-          "paraula": "parcel·la",
-          "significat": "Tros de terreny del càmping on s’instal·la una caravana o una tenda."
-        },
-        {
-          "paraula": "dotació",
-          "significat": "Grup de bombers amb un vehicle que va a una emergència."
-        }
-      ],
-      "pregunta": "Per què no hi havia ningú al càmping?",
-      "resposta": "Perquè estava tancat per obres.",
-      "quiz": [
-        {
-          "pregunta": "Quantes caravanes es van cremar?",
-          "opcions": [
-            "Deu",
-            "Quatre",
-            "Una"
-          ],
-          "correcta": 1
-        },
-        {
-          "pregunta": "A quina hora va arribar l’avís al 112?",
-          "opcions": [
-            "A les 12.00",
-            "A les 22.30",
-            "A les 7.52"
-          ],
-          "correcta": 2
-        },
-        {
-          "pregunta": "Quin és l’estat de la causa de l’incendi?",
-          "opcions": [
-            "Es desconeix",
-            "Va ser un llamp",
-            "Va ser una barbacoa"
-          ],
-          "correcta": 0
-        }
-      ]
-    },
-    {
-      "id": "20261217-11",
-      "categoria": "ciencia",
-      "categoria_nom": "Ciència i tecnologia",
-      "ambit": "Espanya",
-      "titol": "Un mapa del cervell d’un ratolí amb detall inèdit",
-      "text": "Un grup internacional de científics ha publicat el mapa més detallat d’un cervell complex, el d’un ratolí de laboratori. Els resultats van sortir dimecres en 30 estudis de la revista Nature i altres revistes del mateix grup.\n\nEl cervell d’un ratolí pesa mig gram i té uns 70 milions de neurones. Els investigadors han tret imatges d’unes 200.000 neurones. N’han reconstruït digitalment unes 25.000.\n\nEntendre aquests circuits ajudarà a saber què falla amb l’envelliment i en malalties com l’alzheimer i el parkinson. Només un dels 65 autors de l’estudi principal treballa a Espanya: Linus Manubens Gil, de la Universitat Politècnica de Catalunya. Ell va néixer a Santpedor.",
-      "paraules": 107,
-      "minuts": 1,
-      "fonts": [
-        {
-          "nom": "El País",
-          "enllac": "https://elpais.com/ciencia/2026-12-16/el-mapa-mas-detallado-del-cerebro-del-raton-revela-reglas-geometricas-ocultas-en-el-organo-del-pensamiento.html"
-        }
-      ],
-      "glossari": [
-        {
-          "paraula": "neurona",
-          "significat": "Cèl·lula del cervell que envia i rep missatges."
-        },
-        {
-          "paraula": "circuit neuronal",
-          "significat": "Conjunt de neurones connectades entre elles."
-        }
-      ],
-      "pregunta": "Quantes neurones han reconstruït els científics?",
-      "resposta": "Unes 25.000.",
-      "quiz": [
-        {
-          "pregunta": "De quin animal és el cervell cartografiat?",
-          "opcions": [
-            "D’un gat",
-            "D’un ocell",
-            "D’un ratolí"
-          ],
-          "correcta": 2
-        },
-        {
-          "pregunta": "Quant pesa el cervell d’un ratolí?",
-          "opcions": [
-            "Mig gram",
-            "Mig quilo",
-            "Cinc grams"
-          ],
-          "correcta": 0
-        },
-        {
-          "pregunta": "Per a què serveix entendre aquests circuits?",
-          "opcions": [
-            "Per fabricar cases",
-            "Per saber què falla en l’envelliment i malalties",
-            "Per predir el temps"
-          ],
-          "correcta": 1
-        }
-      ]
-    },
-    {
-      "id": "20261217-12",
-      "categoria": "ciencia",
-      "categoria_nom": "Ciència i tecnologia",
-      "ambit": "Catalunya",
-      "titol": "El xoc de dues galàxies va fer néixer estrelles",
-      "text": "Fa uns 11.000 milions d’anys, la Via Làctia va xocar amb una galàxia més petita, anomenada Gaia-Sausage-Enceladus. Ara, uns investigadors de Barcelona i París han descobert que aquest xoc va fer néixer moltes estrelles noves al centre de la nostra galàxia.\n\nL’equip va fer servir dades del satèl·lit Gaia sobre el moviment de les estrelles. També va estudiar les seves edats i la seva composició. Van analitzar cúmuls globulars, que són grups rodons d’estrelles.\n\nEls científics han trobat un grup de cúmuls que es va formar en aquell moment. L’han anomenat Tainá, una paraula tupí-guaraní que vol dir «estrella». L’estudi també dona pistes sobre Omega Centauri, el cúmul més gran de la Via Làctia. Els astrònoms en discuteixen l’origen des de fa quasi quaranta anys.",
-      "paraules": 125,
-      "minuts": 1,
-      "fonts": [
-        {
-          "nom": "La Vanguardia",
-          "enllac": "https://www.lavanguardia.com/ciencia/20261216/11709899/ultimo-gran-fuego-artificial-cosmico-dejado-rastros-observables-via-lactea.html"
-        }
-      ],
-      "glossari": [
-        {
-          "paraula": "galàxia",
-          "significat": "Enorme conjunt d’estrelles, gas i pols."
-        },
-        {
-          "paraula": "cúmul globular",
-          "significat": "Grup rodó d’estrelles que giren juntes."
-        }
-      ],
-      "pregunta": "Què vol dir la paraula Tainá?",
-      "resposta": "Estrella, en tupí-guaraní.",
-      "quiz": [
-        {
-          "pregunta": "Amb quina galàxia va xocar la Via Làctia?",
-          "opcions": [
-            "Gaia-Sausage-Enceladus",
-            "Andròmeda",
-            "El Sol"
-          ],
-          "correcta": 0
-        },
-        {
-          "pregunta": "Fa quant va passar el xoc?",
-          "opcions": [
-            "Uns 11 anys",
-            "Uns 11.000 milions d’anys",
-            "Uns 5.000 anys"
-          ],
-          "correcta": 1
-        },
-        {
-          "pregunta": "Quin satèl·lit va donar dades?",
-          "opcions": [
-            "Hubble",
-            "Sputnik",
-            "Gaia"
-          ],
-          "correcta": 2
-        }
-      ]
-    },
-    {
-      "id": "20261217-13",
-      "categoria": "cultura",
-      "categoria_nom": "Cultura",
-      "ambit": "Món",
-      "titol": "Banksy confirma que és l’autor del globus groc de Gal·les",
-      "text": "L’artista Banksy ha confirmat que és l’autor d’un mural a Newport, al sud de Gal·les. Dimecres al matí el va publicar a Instagram amb el text «The office party», que vol dir «la festa de l’oficina».\n\nEl mural mesura 124 per 83 centímetres. Va aparèixer a la paret d’una botiga de mòbils, i algú el va veure el 20 de novembre. Mostra un globus groc enganxat als cables d’un poste, sobre una ciutat en blanc i negre.\n\nL’expert Paul Gough diu que és una obra divertida. Per a ell, representa una festa de Nadal de l’empresa que ha anat malament. Javed Shafi, copropietari de la botiga, diu que ha vingut gent de Bristol i Swansea. Espera que ningú no destrueixi el mural.",
-      "paraules": 122,
-      "minuts": 1,
-      "fonts": [
-        {
-          "nom": "BBC",
-          "enllac": "https://www.bbc.com/news/articles/cw8dvznpd19yo"
-        }
-      ],
-      "glossari": [
-        {
-          "paraula": "mural",
-          "significat": "Pintura feta directament sobre una paret."
-        },
-        {
-          "paraula": "expert",
-          "significat": "Persona que sap molt d’un tema."
-        }
-      ],
-      "pregunta": "Què mostra el mural de Banksy?",
-      "resposta": "Un globus groc enganxat als cables d’un poste, sobre una ciutat en blanc i negre.",
-      "quiz": [
-        {
-          "pregunta": "En quina ciutat és el mural?",
-          "opcions": [
-            "Londres",
-            "Newport",
-            "Barcelona"
-          ],
-          "correcta": 1
-        },
-        {
-          "pregunta": "Quina era la paret on el van pintar?",
-          "opcions": [
-            "La d’una escola",
-            "La d’un museu",
-            "La d’una botiga de mòbils"
-          ],
-          "correcta": 2
-        },
-        {
-          "pregunta": "Com el descriu l’expert Paul Gough?",
-          "opcions": [
-            "Una festa de Nadal de l’empresa que ha anat malament",
-            "Un paisatge de platja",
-            "Un retrat d’un rei"
-          ],
-          "correcta": 0
-        }
-      ]
-    },
-    {
-      "id": "20261217-14",
+      "id": "20261218-12",
       "categoria": "cultura",
       "categoria_nom": "Cultura",
       "ambit": "Catalunya",
-      "titol": "El festival Barnasants anuncia 60 concerts per al 2027",
-      "text": "El festival de cançó d’autor Barnasants ha presentat la seva 32a edició. Tindrà 60 concerts i 40.000 entrades a la venda. El director, Marçal Girbau, vol «popularitzar la cançó d’autor tant com es pugui».\n\nAbans de començar, hi haurà dos concerts de Llach simfònic al Palau de la Música, el 28 i el 29 de desembre. El festival s’inaugurarà el 28 de gener a Barcelona, amb un homenatge a Joan Manuel Serrat. Es clourà el 14 de maig a Viladecans amb Mishima, que presentarà el seu nou disc.\n\nTambé hi haurà Marina Rossell, Estrella Morente i Maria del Mar Bonet, que celebra seixanta anys de carrera. Vindran artistes de França i Itàlia. Més de la meitat de les propostes seran en català o en occità.",
-      "paraules": 125,
+      "titol": "Amaral toca al Palau Sant Jordi i comença el comiat",
+      "text": "El grup Amaral torna aquesta nit, divendres 18 de desembre, al Palau Sant Jordi de Barcelona. Tocarà el disc Dolce vita, de febrer del 2025.\n\nAmaral són Eva Amaral i Juan Aguirre. Fa trenta anys que fan música. El disc té 15 cançons. Parlen de coses de cada dia, com l'amor, l'amistat, la natura i viure el moment.\n\nLa gira de Dolce vita acaba amb dos concerts de comiat. El primer és a Barcelona. El segon serà el 28 de desembre a Madrid, a l'antic Palau dels Esports, amb totes les entrades venudes. El grup també publicarà una reedició amb cinc temes amb la col·laboració d'altres artistes. Entre ells hi ha Leiva i Manuel Carrasco.",
+      "paraules": 115,
       "minuts": 1,
       "fonts": [
         {
-          "nom": "Ara",
-          "enllac": "https://www.ara.cat/cultura/musica/barnasants-2027-llach-serrat-mishima-dominique_1_5945544.html"
-        },
-        {
           "nom": "La Vanguardia",
-          "enllac": "https://www.lavanguardia.com/cultura/20261216/11710409/barnasants-gana-musculo-mishima-estrella-morente-marina-rossell.html"
+          "enllac": "https://www.lavanguardia.com/qf/planes/20261218/11711291/amaral-vuelve-noche-sant-jordi-decir-adios-dolce-vita.html"
         }
       ],
       "glossari": [
         {
-          "paraula": "cançó d’autor",
-          "significat": "Música en què el cantant escriu les seves pròpies cançons."
+          "paraula": "gira",
+          "significat": "Sèrie de concerts que fa un grup en diferents llocs."
         },
         {
-          "paraula": "occità",
-          "significat": "Llengua que es parla al sud de França."
+          "paraula": "reedició",
+          "significat": "Nova publicació d'un disc, sovint amb novetats."
         }
       ],
-      "pregunta": "Quants concerts tindrà el Barnasants?",
-      "resposta": "60 concerts.",
+      "pregunta": "Quan és l'últim concert de la gira?",
+      "resposta": "El 28 de desembre a Madrid.",
       "quiz": [
         {
-          "pregunta": "Quin grup tancarà el festival el 14 de maig?",
+          "pregunta": "On toca Amaral aquesta nit?",
           "opcions": [
-            "Estrella Morente",
-            "Marina Rossell",
-            "Mishima"
-          ],
-          "correcta": 2
-        },
-        {
-          "pregunta": "Quants anys de carrera celebra Maria del Mar Bonet?",
-          "opcions": [
-            "Seixanta",
-            "Deu",
-            "Quinze"
+            "Al Palau Sant Jordi",
+            "Al Liceu",
+            "Al Camp Nou"
           ],
           "correcta": 0
         },
         {
-          "pregunta": "Quina proporció de propostes és en català o occità?",
+          "pregunta": "Quantes cançons té el disc Dolce vita?",
           "opcions": [
-            "Cap",
-            "Més de la meitat",
-            "Només una"
+            "5",
+            "15",
+            "50"
           ],
           "correcta": 1
+        },
+        {
+          "pregunta": "Per què és especial la gira?",
+          "opcions": [
+            "Perquè és la primera",
+            "Perquè és gratuïta",
+            "Perquè és a punt d'acabar"
+          ],
+          "correcta": 2
         }
       ]
     }
