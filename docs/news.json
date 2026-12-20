@@ -1,507 +1,670 @@
 {
- "data": "2026-12-19",
- "actualitzat": "2026-12-19T06:30:00+01:00",
+ "data": "2026-12-20",
+ "actualitzat": "2026-12-20T07:10:00+01:00",
  "histories": [
   {
-   "id": "20261219-01",
+   "id": "20261220-01",
    "categoria": "politica",
    "categoria_nom": "Política",
    "ambit": "Catalunya",
-   "titol": "Puigdemont deixa l'escó al Parlament el dia que hi torna",
-   "text": "Carles Puigdemont ha deixat l'escó de diputat al Parlament de Catalunya. Ho va anunciar divendres 18 de desembre. Aquell dia havia tornat a l'hemicicle, després de nou anys a Bèlgica.\n\nPuigdemont, líder de Junts, va dir que li convé \"més carrer que escó\". Vol fer una gira per Catalunya per parlar amb la gent. Abans es va reunir amb el president de la Generalitat, Salvador Illa, al Palau.\n\nAl vespre va anar a Girona, on va ser alcalde entre el 2011 i el 2016. Unes 2.000 persones el van rebre a la plaça del Vi. L'anunci no tanca el debat sobre si serà el candidat de Junts a les pròximes eleccions catalanes.",
-   "paraules": 112,
+   "titol": "El Govern vol donar llicències d'obres en un mes",
+   "text": "El Govern de la Generalitat aprovarà dimarts una llei per simplificar els tràmits urbanístics i ambientals. Serà l'últim Consell Executiu de l'any. La llei canvia quinze normes.\n\nAra una llicència d'obres triga de mitjana entre nou mesos i un any. Amb la nova llei en trigaria només 30 dies. Algunes entitats autoritzades, com col·legis professionals o empreses, comprovaran que el projecte compleix els requisits. Després, l'ajuntament tindrà un mes per donar el permís.\n\nTambé es vol escurçar el temps per aprovar els plans que ordenen el sòl. Ara triguen dos anys i en passarien a trigar entre sis i vuit mesos. El Govern vol així construir més de pressa els 50.000 habitatges protegits que ha promès.",
+   "paraules": 116,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/politica/puigdemont-anuncia-parlament-deixa-diputat-em-cal-mes-carrer_1_5946490.html"
-    },
-    {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/politica/20261219/11712456/puigdemont-da-paso-parlament-abre-puerta-repetir-candidato.html"
+     "enllac": "https://www.lavanguardia.com/politica/20261220/11712920/govern-cierra-ano-ley-reduce-agiliza-tramites-urbanisticos.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "escó",
-     "significat": "El lloc que ocupa un diputat al Parlament."
+     "paraula": "llicència d'obres",
+     "significat": "Permís de l'ajuntament per construir o reformar."
     },
     {
-     "paraula": "hemicicle",
-     "significat": "La sala on es reuneixen els diputats."
+     "paraula": "tràmit",
+     "significat": "Gestió o paper que cal fer davant l'administració."
     },
     {
-     "paraula": "exili",
-     "significat": "Viure fora del país per motius polítics."
+     "paraula": "habitatge protegit",
+     "significat": "Casa amb un preu limitat perquè sigui més fàcil pagar-la."
     }
    ],
-   "pregunta": "Per què deixa Puigdemont l'escó?",
-   "resposta": "Perquè diu que li convé més carrer, és a dir, més diàleg amb la gent.",
+   "pregunta": "Quant trigaria una llicència d'obres amb la nova llei?",
+   "resposta": "Trigaria 30 dies.",
    "quiz": [
     {
-     "pregunta": "Què va anunciar Puigdemont al Parlament?",
+     "pregunta": "Què farà el Govern dimarts?",
      "opcions": [
-      "Que deixa l'escó de diputat",
-      "Que serà president del Parlament",
-      "Que marxa a viure a Bèlgica"
+      "Aprovar una llei per simplificar tràmits",
+      "Tancar els ajuntaments",
+      "Canviar el nom del Consell"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quantes persones el van rebre a la plaça del Vi?",
+     "pregunta": "Quant triga ara de mitjana una llicència d'obres?",
      "opcions": [
-      "Unes 200",
-      "Unes 20.000",
-      "Unes 2.000"
+      "Un mes",
+      "Entre nou mesos i un any",
+      "Dues setmanes"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Per què el Govern vol la nova llei?",
+     "opcions": [
+      "Per tenir menys ajuntaments",
+      "Per cobrar més impostos",
+      "Per construir més de pressa habitatges protegits"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261220-02",
+   "categoria": "politica",
+   "categoria_nom": "Política",
+   "ambit": "Món",
+   "titol": "La missió de l'ONU al Líban s'acabarà poc a poc",
+   "text": "La missió de pau de l'ONU al sud del Líban caduca el 31 de desembre. Fa gairebé 50 anys que hi és. Hi ha 7.500 cascs blaus de 45 països, uns 700 d'ells espanyols. Espanya participa en la missió des del 2006.\n\nDivendres, el Consell de Seguretat de l'ONU va aprovar una resolució. Els soldats no marxaran l'1 de gener. Es retiraran poc a poc durant tot el 2027. Mentrestant podran escortar comboios d'ajuda humanitària, ajudar l'exèrcit libanès a eliminar explosius i fer tasques de seguretat al mar.\n\nFrança va impulsar el text. La resolució dona temps fins al 31 de març per decidir com se seguirà donant suport al Líban.",
+   "paraules": 111,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/politica/20261220/11712923/adios-gradual-cascos-azules-libano.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Consell de Seguretat",
+     "significat": "Grup de l'ONU que pren decisions sobre la pau al món."
+    },
+    {
+     "paraula": "resolució",
+     "significat": "Decisió oficial aprovada després d'una votació."
+    },
+    {
+     "paraula": "escortar",
+     "significat": "Acompanyar per protegir."
+    }
+   ],
+   "pregunta": "Quan es retiraran del tot els cascs blaus?",
+   "resposta": "Durant tot el 2027.",
+   "quiz": [
+    {
+     "pregunta": "Quan caduca la missió de l'ONU al Líban?",
+     "opcions": [
+      "El 31 de desembre",
+      "El 31 de març",
+      "L'1 de gener del 2027"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quants soldats espanyols hi ha a la missió?",
+     "opcions": [
+      "Uns 7.500",
+      "Uns 70",
+      "Uns 700"
      ],
      "correcta": 2
     },
     {
-     "pregunta": "Què vol fer Puigdemont fora del Parlament?",
+     "pregunta": "Què va decidir el Consell de Seguretat?",
      "opcions": [
-      "Fer una gira per Catalunya",
-      "Escriure un llibre",
-      "Tornar a l'exili"
+      "Que la retirada fos gradual durant el 2027",
+      "Que els soldats marxessin l'1 de gener",
+      "Que la missió durés 50 anys més"
      ],
      "correcta": 0
     }
    ]
   },
   {
-   "id": "20261219-02",
-   "categoria": "politica",
-   "categoria_nom": "Política",
-   "ambit": "Espanya",
-   "titol": "Tres detinguts per un cas de finançament d'un partit",
-   "text": "La Policia Nacional ha detingut tres persones. Investiga el finançament del partit Se Acabó La Fiesta, d'Alvise Pérez. Els fets són de dijous 17 de desembre. S'han conegut aquest divendres.\n\nSón tres empresaris. La policia creu que van fer donacions o van pagar despeses. Era per a la campanya de les eleccions europees del 2024. És una sospita: encara no hi ha cap sentència. Els tres han quedat en llibertat. Els citarà un magistrat del Tribunal Suprem. Un quart empresari ha declarat com a investigat.\n\nLa causa va començar perquè el partit va rebre 100.000 euros d'un empresari. Segons un informe policial, la quantitat podria ser d'uns 180.000 euros. La investigació continua oberta.",
+   "id": "20261220-03",
+   "categoria": "economia",
+   "categoria_nom": "Economia",
+   "ambit": "Catalunya",
+   "titol": "Les exportacions catalanes tornen a superar els 100.000 milions",
+   "text": "Les empreses catalanes vendran aquest any productes a l'estranger per més de 100.000 milions d'euros. Serà el quart any seguit que superen aquesta xifra. La Generalitat calcula que les vendes creixeran un 3%. Les dades definitives no se sabran fins al febrer.\n\nEn deu anys, les exportacions de Catalunya han crescut un 50%. Unes 19.000 empreses venen a fora de manera habitual. El conseller d'Empresa i Treball, Miquel Sàmper, diu que és important aconseguir-ho amb un context internacional difícil.\n\nNo tot són bones notícies. La indústria química, que és gairebé un terç de les exportacions, ha caigut un 3,2%. La Generalitat ha posat en marxa un programa perquè 2.000 empreses noves comencin a exportar.",
+   "paraules": 114,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/economia/20261220/11712882/exportaciones-catalanas-superaran-nuevo-100-000-millones-euros.html"
+    },
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/economia/comerc/exportacions-catalanes-cap-nou-record-historic_1_5947832.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "exportar",
+     "significat": "Vendre productes a altres països."
+    },
+    {
+     "paraula": "indústria química",
+     "significat": "Fàbriques que produeixen medicaments i altres productes químics."
+    }
+   ],
+   "pregunta": "Quantes empreses catalanes exporten de manera habitual?",
+   "resposta": "Unes 19.000.",
+   "quiz": [
+    {
+     "pregunta": "Quants anys seguits superaran els 100.000 milions?",
+     "opcions": [
+      "Dos",
+      "Quatre",
+      "Deu"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quan es coneixeran les dades definitives?",
+     "opcions": [
+      "Al març",
+      "Al setembre",
+      "Al febrer"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Quin sector ha caigut un 3,2%?",
+     "opcions": [
+      "La indústria química",
+      "El sector de l'automòbil",
+      "El turisme"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261220-04",
+   "categoria": "economia",
+   "categoria_nom": "Economia",
+   "ambit": "Món",
+   "titol": "Ja se sap com seran els nous bitllets d'euro",
+   "text": "El Banc Central Europeu ha triat el disseny dels nous bitllets d'euro. Els guanyadors del concurs són dos il·lustradors alemanys, Gisela Goppel i Florian Toperngpong. Els bitllets començaran a circular a partir del 2030.\n\nSerà la tercera versió dels bitllets des que l'euro va néixer, el 2002. Hi havia dues temàtiques possibles: personalitats europees de la cultura o ocells en un riu. Va guanyar la dels ocells. Per exemple, el bitllet de 10 euros porta un blauet, el de 20 un abellerol i el de 50 una cigonya.\n\nEl disseny dels alemanys va rebre molt suport en les enquestes que el banc va fer entre la ciutadania dels països de l'euro.",
+   "paraules": 111,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/economia/2026-12-20/los-creadores-de-los-nuevos-billetes-del-euro-pertenecemos-a-la-primera-generacion-que-ha-crecido-sin-fronteras-esperamos-transmitir-este-espiritu.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "il·lustrador",
+     "significat": "Persona que es dedica a fer dibuixos."
+    },
+    {
+     "paraula": "enquesta",
+     "significat": "Conjunt de preguntes fetes a moltes persones per saber què pensen."
+    }
+   ],
+   "pregunta": "Quin ocell porta el bitllet de 50 euros?",
+   "resposta": "Una cigonya.",
+   "quiz": [
+    {
+     "pregunta": "Qui ha guanyat el concurs de disseny?",
+     "opcions": [
+      "Dos il·lustradors alemanys",
+      "Un pintor francès",
+      "Un equip espanyol"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quan començaran a circular els nous bitllets?",
+     "opcions": [
+      "El 2002",
+      "A partir del 2030",
+      "El 2027"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quina temàtica va guanyar?",
+     "opcions": [
+      "Edificis europeus",
+      "Personalitats de la cultura",
+      "Ocells en un riu"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261220-05",
+   "categoria": "medi_ambient",
+   "categoria_nom": "Medi ambient",
+   "ambit": "Món",
+   "titol": "Descobreixen una musaranya nova a Colorado",
+   "text": "Científics de la Universitat de Colorado Boulder han descobert una nova espècie de mamífer terrestre als Estats Units. És una musaranya diminuta que viu a les muntanyes de San Juan, a Colorado. Pesa uns dos grams i fa uns set centímetres.\n\nFeia 88 anys que no passava res així al país. L'última vegada va ser el 1938, quan es va trobar un ratolí de butxaca a Texas.\n\nLa investigadora Christy McCain va veure els primers exemplars el 2012. Van caldre més de deu anys d'estudis per confirmar que era una espècie nova. L'animal es diu Miipʉvʉchi, una paraula del poble ute que vol dir \"petit\". Només viu entre els 2.300 i els 2.600 metres d'altitud. Per això els científics volen saber-ne més.",
+   "paraules": 122,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/natural/20261218/11711879/cientificos-estadounidenses-descubren-primera-vez-88-anos-nueva-especie-mamifero-terrestre-colorado-musarana-pesa-alrededor-dos-gramos-epm.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "musaranya",
+     "significat": "Animal petit, de morro allargat, que s'assembla a un ratolí."
+    },
+    {
+     "paraula": "espècie",
+     "significat": "Tipus d'animal o de planta que és diferent dels altres."
+    }
+   ],
+   "pregunta": "Què vol dir Miipʉvʉchi en la llengua dels ute?",
+   "resposta": "Vol dir \"petit\".",
+   "quiz": [
+    {
+     "pregunta": "Quant pesa la nova musaranya?",
+     "opcions": [
+      "Uns dos grams",
+      "Uns dos quilos",
+      "Uns vint grams"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "On viu aquesta espècie?",
+     "opcions": [
+      "A Texas",
+      "A les muntanyes de San Juan, a Colorado",
+      "A Florida"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quan es va trobar l'última espècie semblant als Estats Units?",
+     "opcions": [
+      "El 2012",
+      "El 1988",
+      "El 1938"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261220-06",
+   "categoria": "medi_ambient",
+   "categoria_nom": "Medi ambient",
+   "ambit": "Món",
+   "titol": "Un ximpanzé rep un marcapassos, el primer de l'espècie",
+   "text": "Roger és un ximpanzé de 35 anys que viu en un santuari de Florida, als Estats Units. Els veterinaris li han posat un marcapassos. És el primer ximpanzé a qui fan aquesta operació.\n\nEls cuidadors l'havien entrenat perquè participés voluntàriament en els controls mèdics. Dues vegades per setmana, Roger estén els dits perquè li facin un electrocardiograma. En una revisió d'aquest any van veure que el cor li anava més lent. Tenia un bloqueig cardíac, que només es pot tractar amb un marcapassos.\n\nL'operació va ser a l'agost, amb cardiòlegs de persones i veterinaris. Els aparells habituals no anaven bé per a Roger. Ara l'equip espera que visqui entre 50 i 60 anys.",
    "paraules": 113,
    "minuts": 1,
    "fonts": [
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/politica/20261218/11711991/policia-nacional-detiene-tres-personas-financiacion-ilegal-partido-alvise-perez.html"
-    },
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/politica/tres-detinguts-operacio-partit-d-alvise-perez-presumpte-financament-il-legal_1_5947527.html"
+     "enllac": "https://www.lavanguardia.com/natural/20261218/11711831/roger-35-anos-primer-chimpance-historia-operado-ponerle-marcapasos-le-salvado-vida-epm.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "finançament",
-     "significat": "Els diners que fan servir un partit o una empresa per funcionar."
+     "paraula": "marcapassos",
+     "significat": "Aparell que ajuda el cor a bategar amb un ritme correcte."
     },
     {
-     "paraula": "investigat",
-     "significat": "Persona de qui es sospita, però que encara no ha estat jutjada."
+     "paraula": "electrocardiograma",
+     "significat": "Prova que mostra com bat el cor."
+    },
+    {
+     "paraula": "santuari",
+     "significat": "Lloc on viuen animals protegits."
     }
    ],
-   "pregunta": "Han quedat en llibertat els tres detinguts?",
-   "resposta": "Sí, i els citarà un magistrat del Tribunal Suprem.",
+   "pregunta": "Com han aconseguit els cuidadors que Roger faci els controls?",
+   "resposta": "L'han entrenat per participar-hi voluntàriament.",
    "quiz": [
     {
-     "pregunta": "Quantes persones ha detingut la Policia Nacional?",
+     "pregunta": "Quants anys té Roger?",
      "opcions": [
-      "Dues",
-      "Tres",
-      "Cinc"
+      "25",
+      "35",
+      "50"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "De quines eleccions era la campanya investigada?",
+     "pregunta": "Quan es va fer l'operació?",
      "opcions": [
-      "Les europees del 2024",
-      "Les catalanes del 2024",
-      "Les municipals del 2023"
+      "A l'agost",
+      "Al desembre",
+      "El 2012"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quina quantitat podria haver-se usat il·legalment, segons l'informe?",
+     "pregunta": "Per què li van posar un marcapassos?",
      "opcions": [
-      "Uns 18.000 euros",
-      "Uns 1,8 milions d'euros",
-      "Uns 180.000 euros"
+      "Perquè havia perdut la gana",
+      "Perquè era molt vell per caminar",
+      "Perquè el cor li anava massa lent"
      ],
      "correcta": 2
     }
    ]
   },
   {
-   "id": "20261219-03",
-   "categoria": "economia",
-   "categoria_nom": "Economia",
-   "ambit": "Espanya",
-   "titol": "El Banc d'Espanya espera que els preus pugin menys",
-   "text": "El Banc d'Espanya ha publicat aquest divendres les seves previsions. Diu que els preus pujaran menys del que creia abans. L'augment general dels preus es diu inflació.\n\nSegons el banc, la inflació serà del 3,6% el 2026 i del 3,1% el 2027. Una causa és que el petroli s'ha abaratit. El barril de Brent ha passat de 130 dòlars a l'octubre a uns 90 dòlars. A més, el novembre els preus van pujar menys que l'octubre.\n\nEl banc manté la previsió de creixement de l'economia: un 2,6% enguany i un 2,2% el 2027. També calcula que l'atur baixarà fins al 10,1% l'any que ve.",
+   "id": "20261220-07",
+   "categoria": "esports",
+   "categoria_nom": "Esports",
+   "ambit": "Catalunya",
+   "titol": "El Barça goleja la Reial Societat i suma dotze victòries",
+   "text": "El Barça va guanyar per 3-0 la Reial Societat al Camp Nou, a la Lliga. Raphinha va marcar dos gols: el primer als 33 segons i el segon als cinc minuts. Cancel·lo va fer el tercer a la segona part.\n\nL'equip va jugar amb deu futbolistes des del minut 38, perquè Gerard Martín va ser expulsat. Tot i això, va continuar atacant. Al minut 60, el porter Joan Garcia va rebre un cop de genoll del seu company Cubarsí i es va fer una fractura al nas. El va substituir Livakovic.\n\nÉs la dotzena victòria seguida del Barça, comptant totes les competicions. Segons La Vanguardia, és un rècord de l'etapa de l'entrenador Hansi Flick. L'equip també és campió d'hivern.",
+   "paraules": 119,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/deportes/fc-barcelona/20261219/11712813/barca-moto-avasalla.html"
+    },
+    {
+     "nom": "La Vanguardia (Joan Garcia)",
+     "enllac": "https://www.lavanguardia.com/deportes/futbol/20261219/11712963/joan-garcia-marcha-lesionado-haber-roto-nariz-partido-real-sociedad-liga-ultimo-partido-2026.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "expulsat",
+     "significat": "Jugador que l'àrbitre fa sortir del camp i no pot tornar."
+    },
+    {
+     "paraula": "campió d'hivern",
+     "significat": "Equip que és primer de la Lliga a mitja temporada."
+    }
+   ],
+   "pregunta": "Quants gols va marcar Raphinha?",
+   "resposta": "Dos gols.",
+   "quiz": [
+    {
+     "pregunta": "Quin va ser el resultat del partit?",
+     "opcions": [
+      "2-0",
+      "3-0",
+      "3-1"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quin jugador va ser expulsat?",
+     "opcions": [
+      "Cubarsí",
+      "Livakovic",
+      "Gerard Martín"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Per què va sortir del camp Joan Garcia?",
+     "opcions": [
+      "Perquè es va fer una fractura al nas",
+      "Perquè va ser expulsat",
+      "Perquè l'entrenador el va canviar de posició"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261220-08",
+   "categoria": "esports",
+   "categoria_nom": "Esports",
+   "ambit": "Catalunya",
+   "titol": "L'Espanyol guanya 0-2 a Mestalla i suma set partits invicte",
+   "text": "L'Espanyol va guanyar per 0-2 al camp del Valencia, a Mestalla. Roberto Fernández va ser el jugador més destacat. Els mitjans expliquen que els periquitos van jugar bon futbol. El Valencia va intentar respondre tenint la pilota, però no va trobar el gol.\n\nL'entrenador de l'Espanyol és Eder Sarabia. Amb ell, l'equip ja porta set partits sense perdre. Té 21 punts i està més a prop de les places d'Europa que del descens. Abans mirava amb preocupació la part baixa de la taula.\n\nEl proper partit serà després de les festes. L'Espanyol rebrà el Barça a Cornellà en un derbi, el 2 de gener.",
    "paraules": 104,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/economia/20261218/11711761/inflacion-moderara-3-1-2027-banco-espana.html"
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/esports/rcd-espanyol/roberto-regala-nadal-felic-l-espanyol_1_5948724.html"
     },
     {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/economia/macroeconomia/banc-d-espanya-espera-menys-inflacio-aquest-any-2027_1_5946820.html"
+     "nom": "El País",
+     "enllac": "https://elpais.com/deportes/futbol/2026-12-19/el-espanyol-con-roberto-y-sarabia-se-lo-cree-y-descompone-al-valencia.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "inflació",
-     "significat": "L'augment general dels preus."
+     "paraula": "derbi",
+     "significat": "Partit entre dos equips que són de la mateixa ciutat o zona."
     },
     {
-     "paraula": "atur",
-     "significat": "Quan hi ha persones que volen treballar i no troben feina."
+     "paraula": "descens",
+     "significat": "Baixar a una categoria inferior perquè s'ha quedat entre els últims."
     }
    ],
-   "pregunta": "Quina inflació preveu el Banc d'Espanya per al 2027?",
-   "resposta": "Un 3,1%.",
+   "pregunta": "Quants punts té l'Espanyol?",
+   "resposta": "21 punts.",
    "quiz": [
     {
-     "pregunta": "Què diu el Banc d'Espanya sobre els preus?",
+     "pregunta": "Quin va ser el resultat a Mestalla?",
      "opcions": [
-      "Que pujaran menys del previst",
-      "Que pujaran més del previst",
-      "Que baixaran molt"
+      "Valencia 0, Espanyol 2",
+      "Valencia 2, Espanyol 0",
+      "Valencia 1, Espanyol 1"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quin preu té ara el barril de Brent, aproximadament?",
+     "pregunta": "Quants partits porta l'Espanyol sense perdre amb Sarabia?",
      "opcions": [
-      "130 dòlars",
-      "90 dòlars",
-      "30 dòlars"
+      "Tres",
+      "Set",
+      "Vint-i-un"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Per què es modera la inflació?",
+     "pregunta": "Contra qui jugarà l'Espanyol el 2 de gener?",
      "opcions": [
-      "Perquè hi ha menys turistes",
-      "Perquè baixen els sous",
-      "Perquè el petroli s'ha abaratit"
+      "Contra el Valencia",
+      "Contra la Reial Societat",
+      "Contra el Barça"
      ],
      "correcta": 2
     }
    ]
   },
   {
-   "id": "20261219-04",
-   "categoria": "economia",
-   "categoria_nom": "Economia",
-   "ambit": "Catalunya",
-   "titol": "Quant cal guanyar per viure dignament a Barcelona",
-   "text": "L'Àrea Metropolitana de Barcelona (AMB) ha calculat quant cal guanyar per viure dignament. Es diu salari de referència. El 2025 era de 1.586,60 euros nets al mes per adult a l'àrea metropolitana. És un 3,85% més que l'any anterior.\n\nA la ciutat de Barcelona la xifra puja a 1.692,92 euros. La vida hi és més cara que en altres municipis. Això explica la diferència.\n\nLa despesa més gran és l'habitatge: un 47,1% del pressupost, segons Ara. Els aliments i les begudes són un 21,6%. El transport pesa molt menys que el 2016. Ho expliquen els descomptes en el transport públic. Abans era un 7,7% i ara és un 1,6%.",
-   "paraules": 109,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/economia/20261218/11711944/salario-permite-condiciones-vida-dignas-area-metropolitana-sube-3-85.html"
-    },
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/economia/mercat-laboral/1-692-euros-salari-viure-dignament-barcelona_1_5947562.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "salari de referència",
-     "significat": "Els diners que cal guanyar per cobrir les despeses bàsiques."
-    },
-    {
-     "paraula": "pressupost",
-     "significat": "Els diners que una família té previst gastar."
-    }
-   ],
-   "pregunta": "Quina és la despesa més gran de les famílies?",
-   "resposta": "L'habitatge.",
-   "quiz": [
-    {
-     "pregunta": "Qui ha fet el càlcul?",
-     "opcions": [
-      "L'Àrea Metropolitana de Barcelona",
-      "El Banc d'Espanya",
-      "El Govern d'Espanya"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quant cal guanyar a la ciutat de Barcelona?",
-     "opcions": [
-      "1.692,92 euros",
-      "1.586,60 euros",
-      "2.586,40 euros"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Per què pesa menys el transport?",
-     "opcions": [
-      "Perquè hi ha menys cotxes",
-      "Pels descomptes en el transport públic",
-      "Perquè la gent camina més"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261219-05",
-   "categoria": "esports",
-   "categoria_nom": "Esports",
-   "ambit": "Catalunya",
-   "titol": "L'Europa jugarà contra el Madrid a la Copa del Rei",
-   "text": "S'ha fet el sorteig dels vuitens de final de la Copa del Rei. El CE Europa, de Gràcia, jugarà contra el Reial Madrid al Nou Sardenya. Feia gairebé cent anys que no es veien. L'última vegada va ser la temporada 1930/31.\n\nEl Barça haurà d'anar a jugar contra l'Sporting de Gijón. Les eliminatòries són a partit únic. Es jugaran del 5 al 7 de gener.\n\nL'Europa juga a Primera Federació. Ja ha eliminat dos equips de Primera: el Rayo Vallecano i el Màlaga. L'Europa va rebre la notícia amb alegria. Una curiositat: l'entrenador del Madrid, José Mourinho, es va fer soci de l'Europa el 1997.",
-   "paraules": 105,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/esports/barca/sorteig-vuitens-copa-2026-27-barca-europa_1_5947559.html"
-    },
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/deportes/futbol/20261218/11711916/copa-del-rey-sorteo-equipos-bombos-barcelona-madrid-futbol-hoy-en-directo.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "eliminatòria",
-     "significat": "Enfrontament entre dos equips en què només un passa de ronda."
-    },
-    {
-     "paraula": "soci",
-     "significat": "Persona que paga una quota per ser membre d'un club."
-    }
-   ],
-   "pregunta": "Contra quin equip jugarà el Barça?",
-   "resposta": "Contra l'Sporting de Gijón.",
-   "quiz": [
-    {
-     "pregunta": "Quin equip rebrà el Reial Madrid?",
-     "opcions": [
-      "El Barça",
-      "El CE Europa",
-      "El Rayo Vallecano"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quan es jugaran els partits?",
-     "opcions": [
-      "Del 5 al 7 de gener",
-      "Del 15 al 17 de desembre",
-      "Del 5 al 7 de febrer"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quin detall curiós es explica de Mourinho?",
-     "opcions": [
-      "Va jugar a l'Europa",
-      "Va ser soci de l'Europa des del 1997",
-      "Va néixer a Gràcia"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261219-06",
-   "categoria": "esports",
-   "categoria_nom": "Esports",
-   "ambit": "Catalunya",
-   "titol": "El Barça de bàsquet suma set derrotes seguides a l'Eurolliga",
-   "text": "El Barça de bàsquet ha perdut contra el Virtus Bolonya per 97-106. El partit d'Eurolliga es va jugar divendres al Palau Blaugrana.\n\nÉs la setena derrota seguida del Barça a l'Eurolliga. Segons Ara, és la pitjor ratxa de la història de l'equip.\n\nEls millors anotadors blaugranes van ser Mo Gibson, amb 21 punts, i Olek Balcerowski, amb 20. Tot i això, l'equip va tenir problemes per agafar rebots i per defensar. El Virtus va dominar el partit des de l'inici.\n\nPart de l'afició va protestar amb xiulets i mocadors al final. El Barça l'entrena Aleksander Sekulic. El Virtus l'entrena el català Àlex Mumbrú.",
-   "paraules": 103,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/esports/basquet/eurolliga/cronica-barca-virtus-bolonya_1_5948183.html"
-    },
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/deportes/baloncesto/20261218/11712450/barca-virtus-euroliga-resumen.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "ratxa",
-     "significat": "Una sèrie de resultats seguits, bons o dolents."
-    },
-    {
-     "paraula": "anotador",
-     "significat": "Jugador que fa punts."
-    }
-   ],
-   "pregunta": "Quantes derrotes seguides porta el Barça a l'Eurolliga?",
-   "resposta": "Set.",
-   "quiz": [
-    {
-     "pregunta": "Contra quin equip va perdre el Barça?",
-     "opcions": [
-      "Contra el Virtus Bolonya",
-      "Contra el Madrid",
-      "Contra el Girona"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quants punts va fer Mo Gibson?",
-     "opcions": [
-      "20",
-      "12",
-      "21"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Per què va perdre el Barça, segons el text?",
-     "opcions": [
-      "Perquè va jugar sense públic",
-      "Va tenir problemes amb els rebots i la defensa",
-      "Perquè va arribar tard"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261219-07",
+   "id": "20261220-09",
    "categoria": "successos",
    "categoria_nom": "Successos",
    "ambit": "Catalunya",
-   "titol": "Confisquen a Barcelona 51 quilos d'heroïna",
-   "text": "La Policia Nacional ha desmuntat a Barcelona una organització que traficava amb heroïna. Ha detingut cinc persones i ha confiscat uns 51 quilos de droga. És la quantitat més gran d'heroïna confiscada a Espanya enguany.\n\nSegons la policia, la droga venia de Turquia i es repartia per Catalunya i altres llocs. L'organització tenia un laboratori clandestí a Rubí per preparar-la. Allà es van trobar 18,9 quilos. En un altre registre, a Cerdanyola del Vallès, en van trobar 31,7 més dins d'una maleta.\n\nLa investigació va començar el novembre del 2025. La droga val uns 15 milions d'euros, segons Ara. També es van confiscar sis vehicles.",
-   "paraules": 105,
+   "titol": "El vent obliga els Bombers a fer 120 sortides",
+   "text": "Dissabte va bufar molt de vent a Catalunya. Els Bombers de la Generalitat van fer 120 sortides, la majoria a l'àrea de Barcelona. Els Bombers de Barcelona en van fer almenys 51.\n\nVers les 18.20 h, davant de la Sagrada Família, es preparava un espectacle de llum i música. El vent va tombar carpes i els pals que les subjectaven. Un pal va ferir al cap una dona, que va ser portada a l'hospital de Sant Pau en estat menys greu. Una pantalla va caure en una zona on no hi havia ningú.\n\nEl SEM va atendre deu persones per incidents amb el vent. Protecció Civil va mantenir l'alerta durant diumenge, perquè s'esperaven ràfegues de més de 72 quilòmetres per hora.",
+   "paraules": 121,
    "minuts": 1,
    "fonts": [
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/sucesos/20261218/11712010/policia-nacional-interviene-barcelona-51-kilos-heroina-mayor-incautacion-ano-espana.html"
+     "enllac": "https://www.lavanguardia.com/sucesos/20261219/11712922/herido-leve-barcelona-caer-viento-parte-escenario-sagrada-familia.html"
     },
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/successos/troben-barcelona-quantitat-d-heroina-mes-gran-2026-espanya_1_5947810.html"
+     "enllac": "https://www.ara.cat/societat/bombers-atenen-120-avisos-pel-temporal-vent-majoria-l-area-barcelona_25_5949271.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "clandestí",
-     "significat": "Que està amagat i no és legal."
+     "paraula": "ràfega",
+     "significat": "Cop de vent fort i breu."
     },
     {
-     "paraula": "traficar",
-     "significat": "Comprar i vendre coses prohibides."
+     "paraula": "Protecció Civil",
+     "significat": "Servei que avisa i ajuda la gent quan hi ha un perill, com un temporal."
     }
    ],
-   "pregunta": "D'on venia l'heroïna?",
-   "resposta": "De Turquia.",
+   "pregunta": "Quantes sortides van fer els Bombers de la Generalitat?",
+   "resposta": "120 sortides.",
    "quiz": [
     {
-     "pregunta": "Quantes persones han estat detingudes?",
+     "pregunta": "Què va passar davant de la Sagrada Família?",
      "opcions": [
-      "Cinc",
-      "Dues",
+      "Va caure un edifici",
+      "El vent va tombar carpes i pals",
+      "Es va inundar el carrer"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "A quina hora, aproximadament, va passar?",
+     "opcions": [
+      "Vers les 8 del matí",
+      "Vers les 12 del migdia",
+      "Vers les 18.20 h"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Per què Protecció Civil va mantenir l'alerta?",
+     "opcions": [
+      "Perquè s'esperaven ràfegues de més de 72 km/h",
+      "Perquè hi havia un incendi",
+      "Perquè s'esperava molta neu"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261220-10",
+   "categoria": "successos",
+   "categoria_nom": "Successos",
+   "ambit": "Catalunya",
+   "titol": "Deu persones intoxicades per monòxid de carboni a dues cases",
+   "text": "Deu persones han quedat intoxicades per monòxid de carboni en dues cases. Una és a Tortosa i l'altra a Verges, al Baix Empordà. Ho han explicat els Bombers i el SEM.\n\nA Tortosa, l'avís va arribar divendres a les 21.22 h. Quatre persones van ser portades a l'hospital Verge de la Cinta, una d'elles en estat greu. A Verges, l'avís va ser dissabte a les 6.35 h. Una família de sis persones va anar a l'hospital de Palamós, en estat menys greu.\n\nA Verges, tot indica que el problema era la llar de foc o la xemeneia. Els Bombers també van treballar en dos incendis en cases, a Sant Pere de Ribes i a la Canonja. Hi va haver una desena de persones afectades lleus.",
+   "paraules": 125,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/sucesos/20261219/11712807/diez-intoxicados-monoxido-carbono-gravedad-dos-viviendas-tortosa-verges.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "monòxid de carboni",
+     "significat": "Gas tòxic que es pot formar quan alguna cosa crema malament."
+    },
+    {
+     "paraula": "SEM",
+     "significat": "Sistema d'Emergències Mèdiques: les ambulàncies i els equips mèdics d'urgència."
+    }
+   ],
+   "pregunta": "On creuen que va estar el problema a Verges?",
+   "resposta": "A la llar de foc o a la xemeneia.",
+   "quiz": [
+    {
+     "pregunta": "Quantes persones han quedat intoxicades?",
+     "opcions": [
+      "Quatre",
+      "Sis",
       "Deu"
      ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Quin dia va arribar l'avís de Tortosa?",
+     "opcions": [
+      "Divendres",
+      "Dissabte",
+      "Diumenge"
+     ],
      "correcta": 0
     },
     {
-     "pregunta": "A quina població hi havia el laboratori clandestí?",
+     "pregunta": "Quin era el possible problema de la casa de Verges?",
      "opcions": [
-      "Sant Adrià de Besòs",
-      "Rubí",
-      "Castelldefels"
+      "Una fuita d'aigua",
+      "La llar de foc o la xemeneia",
+      "Un llum espatllat"
      ],
      "correcta": 1
-    },
-    {
-     "pregunta": "Per què és important aquesta operació?",
-     "opcions": [
-      "Perquè és la primera de l'any",
-      "Perquè han tancat una frontera",
-      "Perquè és la major confiscació d'heroïna de l'any a Espanya"
-     ],
-     "correcta": 2
     }
    ]
   },
   {
-   "id": "20261219-08",
-   "categoria": "successos",
-   "categoria_nom": "Successos",
-   "ambit": "Espanya",
-   "titol": "Renfe confirma el robatori de dades d'usuaris",
-   "text": "Renfe ha explicat que va patir un ciberatac l'11 de desembre. Algú de fora va entrar als seus sistemes sense permís. Es va endur dades d'usuaris registrats a la web.\n\nLes dades robades són el correu electrònic i el telèfon. També el número de la targeta Más Renfe i les contrasenyes. Les contrasenyes estan protegides i no es poden llegir directament.\n\nRenfe diu que no consta que s'hagin robat dades de targetes bancàries ni de documents d'identitat. Ha passat la informació a la Guardia Civil i al Centre Criptològic Nacional.\n\nL'empresa recomana desconfiar de missatges inesperats que demanin dades personals, contrasenyes o dades bancàries.",
-   "paraules": 104,
+   "id": "20261220-11",
+   "categoria": "ciencia",
+   "categoria_nom": "Ciència i tecnologia",
+   "ambit": "Catalunya",
+   "titol": "Lluís Torner deixa l'ICFO per dirigir la Vall Quàntica",
+   "text": "El físic Lluís Torner serà, a partir de gener, director executiu de la Vall Quàntica de Munic. És una iniciativa de científics i empreses, amb el suport dels governs de la regió i d'Alemanya. Vol impulsar les tecnologies quàntiques.\n\nTorner va fundar el 2002 l'Institut de Ciències Fotòniques (ICFO), a Castelldefels, i el va dirigir fins al 2024. Ara deixarà el càrrec principal, però hi continuarà vinculat a mitja jornada com a investigador.\n\nEl seu objectiu és que Munic sigui líder en tecnologies quàntiques perquè Europa no es quedi enrere. Explica que ara els Estats Units i la Xina porten molta avantatge. El nomenament és per cinc anys.",
+   "paraules": 108,
    "minuts": 1,
    "fonts": [
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/economia/20261218/11712356/renfe-sufrio-ciberataque-pasado-viernes-confirma-robaron-datos-usuarios.html"
-    },
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/mobilitat/renfe-patir-ciberatac-divendres-confirma-robatori-dades-d-usuaris_25_5948068.html"
+     "enllac": "https://www.lavanguardia.com/ciencia/20261219/11712770/lluis-torner-deja-icfo-dirigir-valle-cuantico-munich.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "ciberatac",
-     "significat": "Un atac als ordinadors o a internet d'una empresa."
+     "paraula": "tecnologies quàntiques",
+     "significat": "Tecnologies noves basades en la física de les partícules més petites."
     },
     {
-     "paraula": "contrasenya",
-     "significat": "Paraula secreta per entrar en un compte."
+     "paraula": "director executiu",
+     "significat": "Persona que dirigeix el dia a dia d'una organització."
     }
    ],
-   "pregunta": "Quines dades bancàries han robat?",
-   "resposta": "Renfe diu que no consta que n'hagin robat cap.",
+   "pregunta": "Quan va fundar Torner l'ICFO?",
+   "resposta": "El 2002.",
    "quiz": [
     {
-     "pregunta": "Quan va passar el ciberatac?",
+     "pregunta": "Què dirigirà Lluís Torner a partir de gener?",
      "opcions": [
-      "L'11 de desembre",
-      "El 25 de setembre",
-      "El 18 de desembre"
+      "La Vall Quàntica de Munic",
+      "Una escola de Castelldefels",
+      "Un museu de Madrid"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quines dades no consten robades?",
+     "pregunta": "Quants anys durarà el seu mandat?",
      "opcions": [
-      "El correu electrònic",
-      "Les de targetes bancàries",
-      "El telèfon"
+      "Un",
+      "Cinc",
+      "Vint-i-cinc"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Què recomana Renfe als usuaris?",
+     "pregunta": "Quin objectiu té Torner?",
      "opcions": [
-      "Canviar de banc",
-      "Deixar d'agafar el tren",
-      "Desconfiar de missatges inesperats que demanin dades"
+      "Fer més grans les empreses",
+      "Tancar l'ICFO",
+      "Que Europa no es quedi enrere en tecnologies quàntiques"
      ],
      "correcta": 2
     }
    ]
   },
   {
-   "id": "20261219-09",
+   "id": "20261220-12",
    "categoria": "ciencia",
    "categoria_nom": "Ciència i tecnologia",
    "ambit": "Món",
-   "titol": "Estudi: l'estel de Betlem no era un fenomen natural",
-   "text": "Un estudi nou diu que l'estel de Betlem no té explicació natural. Segons l'evangeli de Mateu, aquest estel va guiar els Reis Mags.\n\nEl físic Aaron Adair, del MIT, ha fet una simulació. Ha provat més de 529 milions de situacions amb cossos celestes. Cap reprodueix els moviments del relat. L'estudi s'ha publicat a la revista npj Heritage Science.\n\nEl problema és que la Terra gira. Per això els astres semblen moure's d'est a oest. Per quedar-se quiet sobre una casa, l'estel hauria d'anar en sentit contrari i molt de pressa.\n\nUns cometes que passessin molt a prop de la Terra s'hi assemblarien més, però mai no s'aturarien.",
-   "paraules": 108,
+   "titol": "Cap fenomen astronòmic explica l'estrella de Betlem, diu un estudi",
+   "text": "El físic Aaron Adair, de l'MIT, ha estudiat quin objecte del cel podria ser l'estrella de Betlem. Segons l'evangeli de Mateu, aquesta estrella va guiar els Reis Mags. Adair ha simulat més de 529 milions d'òrbites possibles de cossos celestes. Cap reprodueix els moviments que explica l'evangeli.\n\nSegons el relat, l'estrella es va aturar sobre la casa on era el nen. Però la rotació de la Terra fa que els astres semblin moure's d'est a oest. Per quedar-se quiets, haurien de moure's en sentit contrari i molt de pressa.\n\nL'estudi també analitza paraules gregues antigues. Segons Adair, els astrònoms d'aleshores les feien servir amb un altre significat que Mateu. La recerca s'ha publicat a la revista npj Heritage Science.",
+   "paraules": 119,
    "minuts": 1,
    "fonts": [
     {
@@ -512,211 +675,158 @@
    "glossari": [
     {
      "paraula": "simular",
-     "significat": "Fer una prova amb un ordinador que imita la realitat."
+     "significat": "Fer un model amb ordinador per veure què passaria."
     },
     {
-     "paraula": "cometa",
-     "significat": "Cos de gel i pols que té una cua lluminosa."
+     "paraula": "òrbita",
+     "significat": "Camí que fa un astre al voltant d'un altre."
     }
    ],
-   "pregunta": "Qui ha fet l'estudi?",
-   "resposta": "El físic Aaron Adair, del MIT.",
+   "pregunta": "Quantes òrbites va simular Adair?",
+   "resposta": "Més de 529 milions.",
    "quiz": [
     {
-     "pregunta": "Què conclou l'estudi?",
+     "pregunta": "Qui ha fet l'estudi?",
      "opcions": [
-      "Que era un cometa",
-      "Que no es pot explicar amb cap fenomen natural",
-      "Que era el planeta Mart"
+      "Un metge italià",
+      "Aaron Adair, de l'MIT",
+      "Un grup d'estudiants"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quantes situacions va simular el físic?",
+     "pregunta": "Què va passar amb les simulacions?",
      "opcions": [
-      "Més de 529 milions",
-      "Uns 529",
-      "Més de 5 milions"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Per què seria difícil que l'estel es quedés quiet?",
-     "opcions": [
-      "Perquè és massa petit",
-      "Perquè no hi ha núvols",
-      "Perquè la Terra gira i els astres semblen moure's"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261219-10",
-   "categoria": "ciencia",
-   "categoria_nom": "Ciència i tecnologia",
-   "ambit": "Món",
-   "titol": "La IA en matemàtiques, avenç de l'any per a Science",
-   "text": "La revista Science ha triat un avenç del 2026 com el més important de l'any. Són els progressos de la intel·ligència artificial (IA) en matemàtiques.\n\nSegons La Vanguardia, el 20 de novembre un matemàtic de l'empresa Anthropic va fer un anunci. Va dir que la IA Claude havia demostrat la hipòtesi de Riemann. És un problema de l'any 1859 que parla dels nombres primers.\n\nUna altra IA ha comprovat que la demostració és correcta. Però els matemàtics encara no saben per què ho és.\n\nEl director de Science és Holden Thorp. Diu que els resultats de la IA només són ciència quan les persones els entenen.",
-   "paraules": 106,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/ciencia/20261217/11711055/revolucion-ia-matematicas-elegida-avance-cientifico-mas-importante-2026.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "hipòtesi",
-     "significat": "Una idea que cal demostrar que és certa."
-    },
-    {
-     "paraula": "nombres primers",
-     "significat": "Nombres que només es poden dividir per ells mateixos i per 1."
-    }
-   ],
-   "pregunta": "Què diu el director de Science?",
-   "resposta": "Que els resultats de la IA són ciència quan les persones els entenen i els comparteixen.",
-   "quiz": [
-    {
-     "pregunta": "Què ha triat Science com a avenç de l'any?",
-     "opcions": [
-      "Un nou fàrmac",
-      "Els avenços de la IA en matemàtiques",
-      "Un viatge a Mart"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quan es va plantejar la hipòtesi de Riemann?",
-     "opcions": [
-      "El 1959",
-      "El 2026",
-      "El 1859"
+      "Totes van sortir bé",
+      "Només una va funcionar",
+      "Cap va reproduir els moviments del relat"
      ],
      "correcta": 2
     },
     {
-     "pregunta": "Què encara no saben els matemàtics?",
+     "pregunta": "En quina revista s'ha publicat?",
      "opcions": [
-      "Per què la demostració és correcta",
-      "Qui va fer la revista",
-      "Quan es va publicar"
+      "npj Heritage Science",
+      "Nature Sports",
+      "Science Kids"
      ],
      "correcta": 0
     }
    ]
   },
   {
-   "id": "20261219-11",
+   "id": "20261220-13",
    "categoria": "cultura",
    "categoria_nom": "Cultura",
-   "ambit": "Catalunya",
-   "titol": "Sopa de Cabra publica una cançó nova pels 40 anys",
-   "text": "Sopa de Cabra ha publicat una cançó nova per celebrar els 40 anys del grup. Es diu \"40 anys i un dia\". La lletra explica una nit de concert, del vespre a l'alba.\n\nEl grup va néixer a Girona el 1986. La cançó és un missatge d'agraïment. Va dirigit a la gent que ha compartit música i somnis amb ells.\n\nEl 23 de desembre faran un concert al Palau Sant Jordi de Barcelona. S'anomena L'Última Gran Festa de l'Any. També hi actuaran Els Catarres, The Tyets i Buhos. Les entrades s'han acabat gairebé. El 2027 el grup farà una nova gira.",
-   "paraules": 101,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/cultura/musica/sopa-cabra-regala-canco-nova-als-fans-celebrar-40-anys_1_5947286.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "gira",
-     "significat": "Sèrie de concerts en diferents llocs."
-    },
-    {
-     "paraula": "lletra",
-     "significat": "El text d'una cançó."
-    }
-   ],
-   "pregunta": "On faran el concert del 23 de desembre?",
-   "resposta": "Al Palau Sant Jordi de Barcelona.",
-   "quiz": [
-    {
-     "pregunta": "Com es diu la cançó nova?",
-     "opcions": [
-      "40 anys i un dia",
-      "Camins i somnis",
-      "Ànima"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "On va néixer el grup?",
-     "opcions": [
-      "A Barcelona",
-      "A Girona",
-      "A Vic"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Per què han fet la cançó?",
-     "opcions": [
-      "Per celebrar els 40 anys del grup",
-      "Per anunciar que es retiren",
-      "Per guanyar un premi"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261219-12",
-   "categoria": "cultura",
-   "categoria_nom": "Cultura",
-   "ambit": "Món",
-   "titol": "Un judici decidirà de qui és una cinta dels Beatles",
-   "text": "Un tribunal de Los Angeles haurà de decidir de qui és una cinta antiga dels Beatles. Conté quatre cançons gravades el 1962. Les dues últimes, P.S. I Love You i Ask Me Why, no s'han publicat mai.\n\nL'enginyer de so Geoff Emerick es va endur la cinta a casa fa 62 anys. Va morir el 2018 i la cinta va aparèixer entre les seves coses.\n\nUniversal Music, propietària dels estudis d'Abbey Road, diu que la cinta va ser sostreta. Els hereus diuen que Emerick va salvar un material abandonat.\n\nEl judici és previst per al gener del 2027. Només es discuteix de qui és la cinta, no els drets de les cançons.",
-   "paraules": 112,
+   "ambit": "Espanya",
+   "titol": "'La bola negra' guanya el Forqué a la millor pel·lícula",
+   "text": "La bola negra, de Javier Calvo i Javier Ambrossi, ha guanyat dissabte el premi a la millor pel·lícula de ficció dels Premis Forqué. Era la 32a edició d'aquesta gala, que obre la temporada de premis de l'audiovisual espanyol. La pel·lícula tenia cinc candidatures, però només va guanyar aquest premi.\n\nEls premis d'interpretació van ser per a El ser querido, de Rodrigo Sorogoyen. Javier Bardem va guanyar com a millor actor i Victoria Luengo com a millor actriu. Als dos els hem vist fer de pare i filla en la pel·lícula.\n\nEn l'apartat de sèries, la guanyadora va ser El castillo. La gala es va fer a l'IFEMA de Madrid. Carmen Maura i Luis Tosar van entregar l'últim premi de la nit.",
+   "paraules": 121,
    "minuts": 1,
    "fonts": [
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/cultura/musica/20261218/11712033/the-beatles-juicio-love-me-do-64-anos.html"
+     "enllac": "https://www.lavanguardia.com/cultura/cine/20261220/11713094/bola-negra-gana-forque-mejor-pelicula-querido-lleva-interpretaciones.html"
+    },
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/cultura/cine/2026-12-19/la-bola-negra-la-serie-el-castillo-y-javier-bardem-y-victoria-luengo-triunfan-en-los-premios-forque-2026.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "hereu",
-     "significat": "Persona que rep les coses d'algú quan mor."
+     "paraula": "candidatura",
+     "significat": "Proposta d'una persona o obra per optar a un premi."
     },
     {
-     "paraula": "enginyer de so",
-     "significat": "Persona que s'encarrega de gravar i mesclar la música."
+     "paraula": "ficció",
+     "significat": "Història inventada, com les pel·lícules i les sèries."
     }
    ],
-   "pregunta": "Quantes cançons conté la cinta?",
-   "resposta": "Quatre.",
+   "pregunta": "Qui va guanyar el premi de millor actriu?",
+   "resposta": "Victoria Luengo.",
    "quiz": [
     {
-     "pregunta": "En quin any es van gravar les cançons?",
+     "pregunta": "Quina pel·lícula ha guanyat el Forqué a la millor pel·lícula?",
      "opcions": [
-      "1962",
-      "1982",
-      "1972"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Qui diu que la cinta va ser sostreta?",
-     "opcions": [
-      "Els hereus",
-      "Universal Music",
-      "Els Beatles"
+      "El ser querido",
+      "La bola negra",
+      "El castillo"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Què es discuteix al judici?",
+     "pregunta": "Quantes candidatures tenia La bola negra?",
      "opcions": [
-      "Els drets de les cançons",
-      "Qui va cantar-les",
-      "De qui és la cinta"
+      "Una",
+      "Tres",
+      "Cinc"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "On es va fer la gala?",
+     "opcions": [
+      "A l'IFEMA de Madrid",
+      "Al Liceu de Barcelona",
+      "A Sevilla"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261220-14",
+   "categoria": "cultura",
+   "categoria_nom": "Cultura",
+   "ambit": "Espanya",
+   "titol": "Pep Gimeno 'Botifarra' publica un disc de tradició oral",
+   "text": "El cantaor valencià Pep Gimeno, conegut com a Botifarra, ha publicat un disc nou. Es diu El poble mana. Té 12 cançons de música popular: fandangos, habaneres, peteneres i cuplés, amb sonoritats noves.\n\nDe petit, Gimeno anava en bicicleta pels pobles de la seva comarca. Recollia i gravava cançons, romanços i històries dels més grans. Volia que no es perdessin. Diu: \"El que el poble m'ha donat, jo li ho torno\".\n\nPer als tres primers concerts, al Palau de les Arts de València el 9 de gener i al Gran Teatre de Xàtiva els dies 30 i 31, ja no queden entrades. També en farà a Madrid i a Barcelona a l'abril. Al disc canta Rozalén, en valencià.",
+   "paraules": 118,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/local/valencia/20261220/11709327/pep-gimeno-he-hecho-pueblo-me-pide-intentar-pierda-tradicion-oral.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "cantaor",
+     "significat": "Cantant de música popular, sobretot de flamenc."
+    },
+    {
+     "paraula": "tradició oral",
+     "significat": "Cançons i històries que es transmeten parlant o cantant, sense escriure-les."
+    }
+   ],
+   "pregunta": "Com es diu el disc nou de Pep Gimeno?",
+   "resposta": "El poble mana.",
+   "quiz": [
+    {
+     "pregunta": "Quantes cançons té el disc?",
+     "opcions": [
+      "Dotze",
+      "Cinc",
+      "Vint"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Com recollia Gimeno les cançons quan era petit?",
+     "opcions": [
+      "Amb la ràdio",
+      "Anant en bicicleta pels pobles i gravant els grans",
+      "Comprant discos antics"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Per què vol conservar aquestes cançons?",
+     "opcions": [
+      "Perquè són molt cares",
+      "Perquè va ser un encàrrec escolar",
+      "Perquè no es perdi la tradició oral"
      ],
      "correcta": 2
     }
