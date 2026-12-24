@@ -1,862 +1,814 @@
 {
- "data": "2026-12-23",
- "actualitzat": "2026-12-23T06:30:00+00:00",
+ "data": "2026-12-24",
+ "actualitzat": "2026-12-24T06:30:00+00:00",
  "histories": [
   {
-   "id": "20261223-01",
+   "id": "20261224-01",
    "categoria": "politica",
    "categoria_nom": "Política",
    "ambit": "Espanya",
-   "titol": "Cayetana Álvarez de Toledo presidirà el Congrés dels Diputats",
-   "text": "Aquest dimecres es constitueixen les Corts Generals i comença la XVI legislatura. El PP i Vox han pactat que el PP presideixi el Congrés i el Senat. Cayetana Álvarez de Toledo, del PP, presidirà el Congrés. Pedro Rollán, també del PP, continuarà al capdavant del Senat.\n\nLa Mesa és l'òrgan que dirigeix cada cambra. La del Congrés té nou membres. PP i Vox encara negocien com es reparteixen cinc dels llocs. Inés Granollers, d'ERC, serà la primera diputada del seu partit a la Mesa. Té el suport de 154 diputats de diversos partits.\n\nLes eleccions van ser el 29 de novembre. Fins que Alberto Núñez Feijóo no sigui investit president del Govern, el PP i Vox no podran aplicar el seu programa des de l'executiu.",
-   "paraules": 125,
+   "titol": "El Congrés estrena legislatura i tria la seva presidenta",
+   "text": "Aquest dimecres s'ha constituït el nou Congrés dels Diputats. Amb aquesta sessió ha començat una nova legislatura, que és el període de quatre anys de treball del Parlament.\n\nEls diputats han escollit la Mesa, l'òrgan que dirigeix la cambra. La nova presidenta és Cayetana Álvarez de Toledo, del PP. Ha explicat que proposarà una reforma del reglament del Congrés. El PP i Vox sumen majoria absoluta.\n\nLa sessió la va obrir Alberto Asarta, de Vox, perquè és el diputat de més edat. Les vicepresidències són per a Pepa Millán (Vox), Francina Armengol (PSOE), Rafael Simancas (PSOE) i Jaime de Olano (PP).",
+   "paraules": 101,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/politica/20261223/11715255/pp-vox-toman-control-legislativo-constitucion-congreso-senado.html"
+     "nom": "El País",
+     "enllac": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html"
     },
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/politica/20261222/11714868/alvarez-toledo-presidira-congreso-rollan-senado.html"
+     "enllac": "https://www.lavanguardia.com/politica/20261223/11716055/rey-recibira-partidos-lunes-martes-proponer-candidato-investidura-presidente-gobierno-servimedia20261223.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Mesa",
-     "significat": "Grup de persones que dirigeix el Congrés o el Senat i organitza la feina."
-    },
-    {
      "paraula": "Legislatura",
-     "significat": "Període de govern entre unes eleccions i les següents."
+     "significat": "Període en què treballa un Parlament, des que es forma fins a les noves eleccions."
     },
     {
-     "paraula": "Investit",
-     "significat": "Triat pel Parlament per ser president del Govern."
+     "paraula": "Majoria absoluta",
+     "significat": "Més de la meitat dels diputats, suficient per aprovar decisions sense necessitar altres grups."
     }
    ],
-   "pregunta": "Qui presidirà el Congrés dels Diputats?",
+   "pregunta": "Qui és la nova presidenta del Congrés?",
    "resposta": "Cayetana Álvarez de Toledo, del PP.",
    "quiz": [
     {
-     "pregunta": "Qui presidirà el Congrés?",
+     "pregunta": "Què ha passat aquest dimecres al Congrés?",
      "opcions": [
-      "Pedro Rollán",
-      "Cayetana Álvarez de Toledo",
-      "Inés Granollers"
+      "S'ha constituït la nova legislatura",
+      "S'han celebrat eleccions",
+      "S'ha aprovat el pressupost"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Qui va obrir la sessió?",
+     "opcions": [
+      "Francina Armengol",
+      "Alberto Asarta, de Vox",
+      "Jaime de Olano"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quants membres té la Mesa del Congrés?",
+     "pregunta": "Per què va obrir la sessió Alberto Asarta?",
      "opcions": [
-      "Set",
-      "Nou",
-      "Dotze"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Per què el PP i Vox encara no poden aplicar el seu programa?",
-     "opcions": [
-      "Perquè Feijóo encara no és investit president",
-      "Perquè no hi ha cap acord entre ells",
-      "Perquè el Senat no s'ha constituït"
+      "Perquè era el diputat de més edat",
+      "Perquè era el portaveu del PP",
+      "Perquè havia guanyat les eleccions"
      ],
      "correcta": 0
     }
    ]
   },
   {
-   "id": "20261223-02",
+   "id": "20261224-02",
    "categoria": "politica",
    "categoria_nom": "Política",
    "ambit": "Espanya",
-   "titol": "Abascal assegura que Vox votarà la investidura de Feijóo",
-   "text": "El líder de Vox, Santiago Abascal, assegura que Vox donarà els seus vots perquè Alberto Núñez Feijóo, del PP, sigui president del Govern. «La investidura està feta», va dir dimarts.\n\nPP i Vox encara no han pactat un programa. Abascal diu que primer vol un acord sobre el programa. Després decidirà si Vox entra al Govern. Segons ell, aquesta decisió no es prendrà dimecres.\n\nSegons el diari Ara, Vox té 52 diputats. El rei Felip VI es reunirà amb els partits en una ronda de consultes, prevista el 28 i 29 de desembre. Així, la investidura sembla segura, però encara no se sap si Vox tindrà ministres.",
+   "titol": "El rei rebrà els partits dilluns i dimarts",
+   "text": "El rei Felip VI ha convocat els partits polítics per al dilluns 28 i el dimarts 29 de desembre. Són les anomenades consultes, una trobada prevista a la Constitució després d'unes eleccions.\n\nPrimer, el rei va rebre aquest dimecres la presidenta del Congrés, Cayetana Álvarez de Toledo. Una hora després va rebre el president del Senat, Pedro Rollán.\n\nDesprés de parlar amb els partits, el rei proposarà un candidat a president del Govern. Segons La Vanguardia, probablement serà Alberto Núñez Feijóo, líder del PP.\n\nPer tradició, el primer dia el rei rep els partits amb menys diputats. L'endemà rep Vox, el PSOE i el PP.",
+   "paraules": 105,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/politica/20261223/11716055/rey-recibira-partidos-lunes-martes-proponer-candidato-investidura-presidente-gobierno-servimedia20261223.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Consultes",
+     "significat": "Reunions en què el rei escolta els partits abans de proposar un candidat."
+    },
+    {
+     "paraula": "Candidat",
+     "significat": "Persona que es proposa per ocupar un càrrec."
+    }
+   ],
+   "pregunta": "Quins dies rebrà el rei els partits?",
+   "resposta": "El dilluns 28 i el dimarts 29 de desembre.",
+   "quiz": [
+    {
+     "pregunta": "Per què es reuneix el rei amb els partits?",
+     "opcions": [
+      "Per dissoldre el Congrés",
+      "Per proposar un candidat a president del Govern",
+      "Per escollir el president del Senat"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quins dies serà la ronda de consultes?",
+     "opcions": [
+      "28 i 29 de desembre",
+      "24 i 25 de desembre",
+      "1 i 2 de gener"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quins partits rep el rei el segon dia?",
+     "opcions": [
+      "Els amb menys diputats",
+      "Només el PP",
+      "Vox, el PSOE i el PP"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261224-03",
+   "categoria": "economia",
+   "categoria_nom": "Economia",
+   "ambit": "Món",
+   "titol": "EUA i Xina allarguen sis mesos la treva comercial",
+   "text": "Els Estats Units i la Xina han acordat allargar la seva treva comercial. Abans acabava aquest mes de gener. Ara durarà fins al 10 de juliol.\n\nUna treva comercial és un pacte per no pujar els impostos als productes que es venen entre dos països. L'acord original es va signar a Busan, a Corea del Sud, l'octubre del 2025.\n\nL'ha anunciat el secretari del Tresor dels EUA, Scott Bessent, amb un comunicat conjunt. Segons ell, l'extensió evita problemes innecessaris a l'economia.\n\nEls EUA han dit que les seves empreses tenen dificultats per rebre terres rares i altres minerals xinesos. Aquests materials serveixen per fabricar aparells electrònics.",
+   "paraules": 106,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/economia/comerc/eua-xina-allargues-sis-mesos-treva-comercial_1_5952856.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Treva comercial",
+     "significat": "Pacte temporal entre països per no augmentar els impostos al comerç."
+    },
+    {
+     "paraula": "Terres rares",
+     "significat": "Minerals poc habituals que es fan servir en mòbils i altres aparells."
+    }
+   ],
+   "pregunta": "Fins quan durarà ara la treva?",
+   "resposta": "Fins al 10 de juliol.",
+   "quiz": [
+    {
+     "pregunta": "Què han acordat els EUA i la Xina?",
+     "opcions": [
+      "Allargar la treva comercial",
+      "Acabar amb la treva",
+      "Signar un pacte nou sobre xips"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "On es va signar l'acord original?",
+     "opcions": [
+      "A Pequín",
+      "A Busan, a Corea del Sud",
+      "A Washington"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Què diuen els EUA sobre les terres rares?",
+     "opcions": [
+      "Que en tenen massa",
+      "Que no les necessiten",
+      "Que les empreses en reben amb dificultats"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261224-04",
+   "categoria": "economia",
+   "categoria_nom": "Economia",
+   "ambit": "Espanya",
+   "titol": "La gasolina es posa al preu més baix de l'any",
+   "text": "El preu de la gasolina a Espanya ha baixat fins a 1,432 euros per litre de mitjana. És el preu més baix des del gener, segons dades del Ministeri de Transició Ecològica.\n\nEn l'última setmana ha baixat un 0,5 %. En l'últim mes ha baixat un 7,6 %. El dièsel costa 1,603 euros per litre, el preu més baix des del 15 de juliol.\n\nLa baixada s'explica per una rebaixa d'impostos. El Govern en funcions va aprovar un descompte de 20 cèntims per litre. Servirà per compensar l'efecte de la guerra de l'Iran en els mercats d'energia. Durarà fins a finals de gener del 2027.\n\nOmplir un dipòsit de 55 litres de gasolina costava dimarts 78,76 euros. La gasolina més barata és a Lleida: 1,388 euros.",
+   "paraules": 126,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/economia/20261223/11715752/precio-gasolina-cae-minimos-anuales-puertas-navidad.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Mitjana",
+     "significat": "Valor que surt de sumar uns preus i dividir-los pel nombre de preus."
+    },
+    {
+     "paraula": "Rebaixa fiscal",
+     "significat": "Reducció dels impostos que es paguen per un producte."
+    }
+   ],
+   "pregunta": "Quant costa ara un litre de gasolina?",
+   "resposta": "1,432 euros de mitjana.",
+   "quiz": [
+    {
+     "pregunta": "Quin preu mitjà té la gasolina?",
+     "opcions": [
+      "1,432 euros per litre",
+      "1,603 euros per litre",
+      "0,78 euros per litre"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Fins quan durarà el descompte de 20 cèntims?",
+     "opcions": [
+      "Fins al 15 de juliol",
+      "Fins a finals de gener del 2027",
+      "Fins a Nadal"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Per què ha baixat el preu de la gasolina?",
+     "opcions": [
+      "Perquè hi ha menys cotxes",
+      "Perquè hi ha més petroli",
+      "Per una rebaixa d'impostos"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261224-05",
+   "categoria": "medi_ambient",
+   "categoria_nom": "Medi ambient",
+   "ambit": "Món",
+   "titol": "Un panda tot blanc arriba a adult a la Xina",
+   "text": "Uns científics han documentat per primera vegada un panda gegant blanc que ha arribat a adult. Els pandas normals tenen taques negres, però aquest no.\n\nÉs un mascle d'uns nou anys. Viu a la reserva natural de Wolong, a la província de Sichuan, a la Xina. Els investigadors el vigilen des del 2019 amb 135 càmeres amagades al bosc.\n\nEl 2024 una càmera va fotografiar un segon panda blanc, més jove, amb la mare de color normal. Aquesta cria no ha tornat a aparèixer fins a l'abril d'aquest any.\n\nEls ulls i el nas són rosats. Per això els experts creuen que podria ser albinisme. Però necessiten anàlisis genètiques per confirmar-ho. L'estudi es va publicar el 10 de desembre.",
+   "paraules": 119,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/clima-y-medio-ambiente/2026-12-23/por-que-hay-pandas-completamente-blancos-el-hallazgo-de-dos-ejemplares-abre-un-misterio-genetico.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Albinisme",
+     "significat": "Condició genètica que fa que el cos tingui poc color a la pell, el pèl o els ulls."
+    },
+    {
+     "paraula": "Reserva natural",
+     "significat": "Zona protegida on es cuiden els animals i les plantes."
+    }
+   ],
+   "pregunta": "On viu el panda blanc?",
+   "resposta": "A la reserva natural de Wolong, a la Xina.",
+   "quiz": [
+    {
+     "pregunta": "Què té de especial aquest panda?",
+     "opcions": [
+      "Té el pèl blanc, sense taques negres",
+      "És molt més gran",
+      "Viu en un zoo"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quantes càmeres s'han fet servir per vigilar-lo?",
+     "opcions": [
+      "35",
+      "135",
+      "235"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Per què calen anàlisis genètiques?",
+     "opcions": [
+      "Per saber quant pesa",
+      "Per saber quants anys té",
+      "Per confirmar si és albinisme"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261224-06",
+   "categoria": "medi_ambient",
+   "categoria_nom": "Medi ambient",
+   "ambit": "Món",
+   "titol": "A Europa es venen més elèctrics que cotxes de gasolina",
+   "text": "Un de cada tres cotxes nous que es venen a Europa ja és de zero emissions. A més, els elèctrics han superat per primera vegada els de gasolina.\n\nLes dades més recents són d'octubre. Segons l'associació europea de fabricants ACEA, aquest any el 23,4 % dels cotxes venuts són elèctrics. L'any passat era el 16,4 %.\n\nA Noruega, el 98 % de les vendes són elèctrics. A Dinamarca, l'88 %. A Espanya, un de cada quatre particulars compra ja un cotxe totalment elèctric. A Navarra, més de la meitat.\n\nEls experts expliquen l'augment pels models xinesos competitius. També influeix el preu alt dels carburants a causa de les guerres d'Ucraïna i de l'Iran.",
+   "paraules": 113,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "El País",
+     "enllac": "https://elpais.com/clima-y-medio-ambiente/2026-12-24/el-coche-electrico-doblega-al-de-gasolina-en-europa-y-rompe-su-techo-de-cristal-con-cifras-disparadas-en-todo-el-mundo.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Zero emissions",
+     "significat": "Que no treu fums contaminants pel tub d'escapament."
+    },
+    {
+     "paraula": "Carburants",
+     "significat": "Combustibles, com la gasolina i el dièsel, que fan funcionar els motors."
+    }
+   ],
+   "pregunta": "Quin país té el 98 % de vendes elèctriques?",
+   "resposta": "Noruega.",
+   "quiz": [
+    {
+     "pregunta": "Què ha passat per primera vegada a Europa?",
+     "opcions": [
+      "Els elèctrics han superat els de gasolina",
+      "S'han prohibit els de gasolina",
+      "Els elèctrics s'han abaratit"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quin percentatge d'elèctrics hi ha aquest any a Europa?",
+     "opcions": [
+      "16,4 %",
+      "23,4 %",
+      "98 %"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quina és una causa de l'augment segons els experts?",
+     "opcions": [
+      "Hi ha menys carreteres",
+      "Els cotxes de gasolina són il·legals",
+      "Els carburants són cars i hi ha models xinesos"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261224-07",
+   "categoria": "esports",
+   "categoria_nom": "Esports",
+   "ambit": "Món",
+   "titol": "La NBA tindrà un equip nou a Las Vegas",
+   "text": "La NBA tindrà un equip nou a Las Vegas. La lliga nord-americana de bàsquet ho va anunciar dimarts. La Junta de Governadors ho va aprovar per unanimitat.\n\nL'equip jugarà la seva primera temporada el 2029-2030. Serà la franquícia número 31 de la lliga. Els propietaris seran Nancy Walton Laurie, hereva de la família de Walmart, i el seu marit, Bill Laurie.\n\nLas Vegas encara no té un pavelló per jugar-hi. Per això els promotors ja preparen la construcció d'un de nou.\n\nLa NBA encara té una plaça lliure. Diversos mitjans nord-americans diuen que serà per a Seattle. Seria la primera ampliació de la lliga des del 2004.",
    "paraules": 107,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/politica/20261222/11714995/abascal-garantiza-investidura-feijoo-e-insiste-acuerdo-programatico.html"
-    },
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/politica/vox-garanteix-investidura-feijoo-mante-incognita-govern_1_5951471.html"
+     "nom": "El País",
+     "enllac": "https://elpais.com/us/2026-12-22/las-vegas-tendra-un-equipo-en-la-nba.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Investidura",
-     "significat": "Votació en què el Parlament tria el president del Govern."
+     "paraula": "Franquícia",
+     "significat": "Equip d'una lliga que té uns propietaris i un nom propis."
     },
     {
-     "paraula": "Acord programàtic",
-     "significat": "Pacte sobre què farà el Govern i amb quines mesures."
+     "paraula": "Unanimitat",
+     "significat": "Quan tots els que voten diuen que sí."
     }
    ],
-   "pregunta": "Què ha de decidir Vox després de pactar el programa amb el PP?",
-   "resposta": "Si entra o no al Govern.",
+   "pregunta": "Quan jugarà el nou equip de Las Vegas?",
+   "resposta": "A partir de la temporada 2029-2030.",
    "quiz": [
     {
-     "pregunta": "Què ha dit Abascal sobre la investidura?",
+     "pregunta": "Què ha anunciat la NBA?",
      "opcions": [
-      "Que encara no sap què votarà",
-      "Que Vox la garanteix",
-      "Que Vox votarà en contra"
+      "Que desapareix un equip",
+      "Que tindrà un equip nou a Las Vegas",
+      "Que canvia les normes"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quants diputats té Vox?",
+     "pregunta": "Quina ciutat podria tenir la franquícia número 32?",
      "opcions": [
-      "52",
-      "28",
-      "35"
+      "Seattle",
+      "Boston",
+      "Houston"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Què vol Abascal abans de decidir si entra al Govern?",
+     "pregunta": "Per què els promotors han de construir un pavelló?",
      "opcions": [
-      "Un acord sobre el programa",
-      "Més ministeris",
-      "Noves eleccions"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261223-03",
-   "categoria": "economia",
-   "categoria_nom": "Economia",
-   "ambit": "Espanya",
-   "titol": "Espanya rep l'últim pagament dels fons europeus",
-   "text": "La Comissió Europea ha pagat dimarts 21.300 milions d'euros a Espanya. És el setè i últim pagament dels fons europeus creats després de la pandèmia. Els primers diners van arribar l'agost del 2021.\n\nAmb aquest pagament, Espanya ha rebut uns 98.900 milions d'euros. Són el 97,7% del que tenia assignat. El Ministeri d'Economia diu que els diners han servit per fer habitatge assequible i millorar l'energia i el transport.\n\nLa Comissió no ha pagat una part. Considera que Espanya no ha complert set objectius, per exemple en sanitat i justícia. Espanya té dos mesos per presentar-hi explicacions. Si la Comissió les accepta, Espanya podria rebre una part dels diners retinguts.",
-   "paraules": 110,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/economia/20261222/11715155/bruselas-desembolsa-21-300-millones-espana-septimo-ultimo-pago-fondos-europeos.html"
-    },
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/economia/espanya-rep-l-ultim-pagament-dels-fons-europeus-sis-anys-despres_1_5951609.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Pandèmia",
-     "significat": "Epidèmia que s'estén per tot el món, com la de la covid-19."
-    },
-    {
-     "paraula": "Retingut",
-     "significat": "Que no s'ha pagat, de moment."
-    }
-   ],
-   "pregunta": "Quants dies o mesos té Espanya per donar explicacions a la Comissió?",
-   "resposta": "Dos mesos.",
-   "quiz": [
-    {
-     "pregunta": "Quants pagaments dels fons europeus ha rebut Espanya?",
-     "opcions": [
-      "Cinc",
-      "Set",
-      "Deu"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quin percentatge dels fons assignats ha rebut Espanya?",
-     "opcions": [
-      "50%",
-      "80%",
-      "97,7%"
+      "Perquè l'antic s'ha enderrocat",
+      "Perquè és massa petit",
+      "Perquè Las Vegas encara no en té cap per a la NBA"
      ],
      "correcta": 2
-    },
-    {
-     "pregunta": "Per què la Comissió no ha pagat una part?",
-     "opcions": [
-      "Perquè no ha complert set objectius",
-      "Perquè no tenia diners",
-      "Perquè Espanya no va demanar-la"
-     ],
-     "correcta": 0
     }
    ]
   },
   {
-   "id": "20261223-04",
-   "categoria": "economia",
-   "categoria_nom": "Economia",
-   "ambit": "Món",
-   "titol": "Dune 3 i Avengers: Doomsday trenquen un rècord de taquilla",
-   "text": "Dues pel·lícules han fet un cap de setmana de rècord als cinemes. Són «Avengers: Doomsday», de Marvel, i «Dune: Part Three». Els fans ho anomenen «Dunesday», perquè es van estrenar alhora.\n\nAls Estats Units i al Canadà van recaptar plegades uns 443 milions de dòlars en tres dies. Cap altre cap de setmana no havia arribat a aquesta xifra. Arreu del món, les dues pel·lícules sumen gairebé 1.200 milions de dòlars.\n\nGràcies a això, la taquilla de Hollywood ha superat aquest any els 10.000 milions de dòlars. Això no passava des de la pandèmia. Segons La Vanguardia, la crítica ha valorat més «Dune 3» que «Doomsday».",
-   "paraules": 106,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/cultura/20261220/11713456/batalla-cinematografica-dunesday-bate-record-hollywood.html"
-    },
-    {
-     "nom": "BBC",
-     "enllac": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Taquilla",
-     "significat": "Els diners que es cobren venent entrades de cinema."
-    },
-    {
-     "paraula": "Recaptar",
-     "significat": "Aconseguir diners."
-    }
-   ],
-   "pregunta": "Com anomenen els fans la coincidència d'estrena de les dues pel·lícules?",
-   "resposta": "«Dunesday».",
-   "quiz": [
-    {
-     "pregunta": "Quines dues pel·lícules han fet el rècord?",
-     "opcions": [
-      "Dune 3 i Avengers: Doomsday",
-      "Barbie i Oppenheimer",
-      "Dune 3 i Zelda"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quants diners van recaptar als Estats Units i al Canadà?",
-     "opcions": [
-      "Uns 443 milions de dòlars",
-      "Uns 44 milions de dòlars",
-      "Uns 1.200 milions de dòlars"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Què va passar a Hollywood gràcies a aquest cap de setmana?",
-     "opcions": [
-      "Es van tancar cinemes",
-      "La taquilla va superar els 10.000 milions",
-      "Van pujar les entrades"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261223-05",
-   "categoria": "medi_ambient",
-   "categoria_nom": "Medi ambient",
-   "ambit": "Món",
-   "titol": "Arriba una superlluna per Nadal",
-   "text": "Per Nadal es podrà veure una superlluna. És la lluna plena de desembre, que es coneix com la «Lluna freda». Serà la lluna plena més propera a la Terra de tot el 2026. Per això es veurà més gran i més brillant del normal.\n\nSegons Space.com, la Lluna estarà a uns 356.740 quilòmetres de la Terra. El punt més alt de la lluna plena arriba entre el 23 i el 24 de desembre. Es pot veure bé quan surt, el dia 23. El dia 24 també es veurà gairebé plena.\n\nPer veure-la, cal mirar cap a l'est, uns 20 o 30 minuts després de la posta de sol. Segons Star Walk, serà l'última superlluna d'aquest any. La següent serà el 22 de gener del 2027.",
-   "paraules": 125,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "BBC",
-     "enllac": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o"
-    },
-    {
-     "nom": "Space.com",
-     "enllac": "https://www.space.com/stargazing/december-full-moon-2026-when-where-and-how-to-see-the-cold-moon"
-    },
-    {
-     "nom": "Star Walk",
-     "enllac": "https://starwalk.space/news/full-moon-december"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Superlluna",
-     "significat": "Lluna plena que és més a prop de la Terra i es veu més gran."
-    },
-    {
-     "paraula": "Posta de sol",
-     "significat": "Moment en què el Sol desapareix a l'horitzó."
-    }
-   ],
-   "pregunta": "Cap a on cal mirar per veure la superlluna?",
-   "resposta": "Cap a l'est.",
-   "quiz": [
-    {
-     "pregunta": "Com es coneix la lluna plena de desembre?",
-     "opcions": [
-      "Lluna freda",
-      "Lluna blava",
-      "Lluna roja"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "A quina distància de la Terra estarà la Lluna?",
-     "opcions": [
-      "Uns 356.740 km",
-      "Uns 36.000 km",
-      "Uns 3,5 milions de km"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Per què es veurà més gran i brillant?",
-     "opcions": [
-      "Perquè hi ha menys núvols",
-      "Perquè és la lluna plena més propera del 2026",
-      "Perquè és de dia"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261223-06",
-   "categoria": "medi_ambient",
-   "categoria_nom": "Medi ambient",
-   "ambit": "Món",
-   "titol": "Tempestes d'hivern compliquen els viatges de Nadal als Estats Units",
-   "text": "Fortes tempestes d'hivern afecten bona part dels Estats Units aquesta setmana, abans de Nadal. Porten pluja intensa i neu, segons la BBC. Milions de persones es mouen aquests dies per visitar les seves famílies.\n\nSegons els mitjans consultats, el 23 i el 24 de desembre seran els dies amb més problemes per viatjar a l'est de les Muntanyes Rocoses. A la costa est hi haurà sobretot pluja i vent fort. A les muntanyes de l'oest podria caure molta neu.\n\nL'associació AAA calcula que viatjaran uns 121 milions de persones. La majoria ho farà en cotxe. Unes 7,9 milions ho faran en avió dins del país. Per a la majoria del país, és poc probable un Nadal amb neu.",
-   "paraules": 118,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "BBC",
-     "enllac": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o"
-    },
-    {
-     "nom": "OPB",
-     "enllac": "https://www.opb.org/article/2026/12/20/christmas-week-storms-threaten-travel-for-millions/"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Tempesta",
-     "significat": "Moment de molt vent, pluja o neu."
-    },
-    {
-     "paraula": "Muntanyes Rocoses",
-     "significat": "Gran serralada de l'oest d'Amèrica del Nord."
-    }
-   ],
-   "pregunta": "Quins dies es preveuen amb més problemes per viatjar?",
-   "resposta": "El 23 i el 24 de desembre.",
-   "quiz": [
-    {
-     "pregunta": "Què porten les tempestes?",
-     "opcions": [
-      "Calor i sequera",
-      "Pluja intensa i neu",
-      "Només vent"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quantes persones viatjaran segons l'AAA?",
-     "opcions": [
-      "Uns 121 milions",
-      "Uns 12 milions",
-      "Uns 7 milions"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Què és més probable a la costa est?",
-     "opcions": [
-      "Molta neu",
-      "Pluja i vent fort",
-      "Boira espessa"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261223-07",
+   "id": "20261224-08",
    "categoria": "esports",
    "categoria_nom": "Esports",
    "ambit": "Catalunya",
-   "titol": "El Barça de bàsquet trenca la ratxa a Lió",
-   "text": "El Barça de bàsquet ha guanyat el partit contra l'Asvel Villeurbanne per 85 a 93. Era un partit de l'Eurolliga, jugat a Lió dimarts. Així ha tallat una ratxa de set derrotes seguides. L'equip no guanyava des de feia set partits.\n\nL'Asvel és l'últim classificat de l'Eurolliga. Va començar guanyant per 16 punts de diferència. Però el Barça va reaccionar i va recuperar-los. Dain Dainja va ser clau, amb 18 punts i 10 rebots.\n\nL'entrenador, Aleksander Sekulic, va dir: «No hem començat bé, però hem trobat la manera de jugar amb entusiasme. El més important és la victòria». El Barça jugava sense quatre jugadors per baixa.",
-   "paraules": 106,
+   "titol": "El Barça guanya a Lió i frena set derrotes",
+   "text": "El Barça de bàsquet va guanyar dimarts a la pista de l'Asvel Villeurbanne, a Lió. El resultat va ser 85 a 93. Va ser un partit de l'Eurolliga.\n\nL'equip blaugrana venia de set derrotes seguides. L'Asvel és l'últim classificat. Al principi el Barça anava perdent de 16 punts (26-10).\n\nDain Dainja va ser clau, amb 18 punts i 10 rebots. Agustín Ubal va anotar 10 punts en sis minuts. Als últims minuts, Justin Robinson va encertar tres triples.\n\nL'entrenador, Aleksander Sekulic, va dir: «No hem començat bé, però hem trobat la manera de jugar amb entusiasme. El més important és la victòria». El Barça també tenia diverses baixes.",
+   "paraules": 108,
    "minuts": 1,
    "fonts": [
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/esports/basquet/eurolliga/cronica-asvel-villeurbanne-barca_1_5951807.html"
-    },
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/deportes/baloncesto/20261222/11715278/asvel-villeurbanne-barca-euroliga-resumen.html"
+     "enllac": "https://www.ara.cat/esports/basquet/cronica-asvel-villeurbanne-barca_1_5951807.html"
     }
    ],
    "glossari": [
     {
      "paraula": "Eurolliga",
-     "significat": "Gran competició de bàsquet entre els millors clubs d'Europa."
+     "significat": "La competició més important de bàsquet de clubs d'Europa."
     },
     {
-     "paraula": "Ratxa",
-     "significat": "Sèrie de resultats iguals, un darrere l'altre."
+     "paraula": "Triple",
+     "significat": "Cistella llançada des de lluny que val tres punts."
     }
    ],
-   "pregunta": "Quants punts i rebots va fer Dain Dainja?",
-   "resposta": "18 punts i 10 rebots.",
+   "pregunta": "Quin va ser el resultat del partit?",
+   "resposta": "Asvel 85, Barça 93.",
    "quiz": [
     {
-     "pregunta": "Contra quin equip va jugar el Barça?",
-     "opcions": [
-      "Asvel Villeurbanne",
-      "Real Madrid",
-      "Olympiacos"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quantes derrotes seguides ha tallat?",
+     "pregunta": "Quantes derrotes seguides portava el Barça?",
      "opcions": [
       "Tres",
-      "Set",
-      "Deu"
+      "Cinc",
+      "Set"
      ],
-     "correcta": 1
+     "correcta": 2
     },
     {
-     "pregunta": "Què va fer el Barça després d'anar perdent per 16 punts?",
+     "pregunta": "Quant perdia el Barça al principi?",
      "opcions": [
-      "Va abandonar el partit",
-      "Va recuperar-los i va guanyar",
-      "Va empatar"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261223-08",
-   "categoria": "esports",
-   "categoria_nom": "Esports",
-   "ambit": "Món",
-   "titol": "Condemnats sis sanitaris per la mort de Maradona",
-   "text": "Un tribunal d'Argentina ha condemnat sis professionals de la salut pel que va passar amb la mort de Diego Armando Maradona. Va morir el 25 de novembre del 2020, quan tenia 60 anys. Feia tres setmanes que l'havien operat d'un hematoma al cap.\n\nEl tribunal creu que la mort es podia evitar. El neurocirurg Leopoldo Luque ha rebut la pena més alta, de 10 anys de presó. La psiquiatra va rebre 9 anys i la coordinadora de cures a casa, 8 anys. Tres professionals més van ser condemnats per negligència.\n\nNingú no anirà a la presó fins que la sentència sigui ferma. Les defenses ja han dit que ho recorreran. Aquest era el segon judici: el primer es va anul·lar el 2025.",
-   "paraules": 122,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/deportes/futbol/20261222/11715109/condenado-medico-maradona-diez-anos-muerte.html"
-    },
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/argentina/2026-12-22/la-justicia-argentina-condena-a-penas-de-hasta-10-anos-al-equipo-medico-de-maradona-por-homicidio.html"
-    },
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/esports/futbol/10-anys-preso-metge-diego-armando-maradona_1_5951585.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Negligència",
-     "significat": "Falta de cura o d'atenció que hauria calgut."
-    },
-    {
-     "paraula": "Sentència ferma",
-     "significat": "Decisió del tribunal que ja no es pot canviar."
-    },
-    {
-     "paraula": "Recórrer",
-     "significat": "Demanar a un tribunal superior que revisi la sentència."
-    }
-   ],
-   "pregunta": "Quants anys de presó ha rebut el neurocirurg Luque?",
-   "resposta": "10 anys.",
-   "quiz": [
-    {
-     "pregunta": "On s'ha fet el judici?",
-     "opcions": [
-      "A Espanya",
-      "A Argentina",
-      "A Itàlia"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quants anys tenia Maradona quan va morir?",
-     "opcions": [
-      "50",
-      "60",
-      "70"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Què faran les defenses després de la sentència?",
-     "opcions": [
-      "Recórrer-la",
-      "Acceptar-la",
-      "Demanar perdó"
+      "16 punts",
+      "6 punts",
+      "26 punts"
      ],
      "correcta": 0
+    },
+    {
+     "pregunta": "Qui va fer 18 punts i 10 rebots?",
+     "opcions": [
+      "Kevin Punter",
+      "Dain Dainja",
+      "Joel Parra"
+     ],
+     "correcta": 1
     }
    ]
   },
   {
-   "id": "20261223-09",
+   "id": "20261224-09",
    "categoria": "successos",
    "categoria_nom": "Successos",
    "ambit": "Catalunya",
-   "titol": "Evacuades 20 persones d'un tren de l'R3 al Ripollès",
-   "text": "Els Bombers de la Generalitat han evacuat 20 persones d'un tren de la línia R3 de Rodalies. Eren 18 viatgers i 2 treballadors. El tren va xocar amb la catenària, a Ribes de Freser, al Ripollès. No hi ha hagut ferits.\n\nLa catenària és el cable elèctric que alimenta el tren. Havia caigut perquè un arbre l'havia tombat. Els fets van passar cap a dos quarts de nou de la nit.\n\nEls afectats han anat fins a la carretera N-260, a 500 metres del lloc. Allà s'estava decidint si els portaven en autobús fins al destí o a un alberg proper, perquè havia començat a nevar. La circulació de trens ha quedat interrompuda. Protecció Civil ha activat el pla d'emergències ferroviàries Ferrocat, en fase de prealerta.",
-   "paraules": 126,
+   "titol": "Retiren més de 70 productes de pebre amb llavors tòxiques",
+   "text": "El Ministeri de Consum ha demanat tranquil·litat després de retirar més de 70 productes que contenen pebre. Dins el pebre hi havia llavors «altament tòxiques».\n\nL'alerta va començar el 14 de desembre. Afecta més d'un centenar de lots de 35 productes. N'hi ha de marques com Dani, Carrefour, Bonpreu, Dino, Gourmet, IFA/Eliges, Quality i Vegecampo.\n\nL'Agència Espanyola de Seguretat Alimentària i Nutrició, l'AESAN, ha explicat que després de l'alerta s'han retirat desenes de productes de les botigues.\n\nSegons el ministeri, fins ara no se sap de cap cas de persones malaltes per aquest motiu. Tot i això, el ministeri demana col·laboració i no abaixar la guàrdia.",
+   "paraules": 106,
    "minuts": 1,
    "fonts": [
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/successos/evacuades-20-persones-d-tren-l-r3-xocat-catenaria_25_5951891.html"
+     "enllac": "https://www.ara.cat/societat/consum-crida-tranquil-litat-despres-retirar-mes-70-productes-altament-toxiques-lots-pebre_25_5952832.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Catenària",
-     "significat": "Cable elèctric sobre les vies que dona energia al tren."
+     "paraula": "Lot",
+     "significat": "Conjunt de productes fabricats al mateix temps i amb el mateix número."
     },
     {
-     "paraula": "Evacuar",
-     "significat": "Treure les persones d'un lloc per posar-les a salvo."
+     "paraula": "Tòxic",
+     "significat": "Que pot fer mal a la salut si es consumeix."
     }
    ],
-   "pregunta": "Per què havia caigut la catenària?",
-   "resposta": "Perquè un arbre l'havia tombat.",
+   "pregunta": "Quants productes s'han retirat?",
+   "resposta": "Més de 70.",
    "quiz": [
     {
-     "pregunta": "Quantes persones han estat evacuades?",
+     "pregunta": "Què hi havia dins el pebre?",
      "opcions": [
-      "10",
-      "20",
-      "50"
+      "Pedres petites",
+      "Llavors molt tòxiques",
+      "Sorra"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "On va passar?",
+     "pregunta": "Quan va començar l'alerta?",
      "opcions": [
-      "A Girona",
-      "A Ribes de Freser",
-      "A Tarragona"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Per què es decidia si anaven a un alberg?",
-     "opcions": [
-      "Perquè havia començat a nevar",
-      "Perquè era molt tard",
-      "Perquè no hi havia autobusos"
+      "El 14 de desembre",
+      "El 24 de desembre",
+      "El 1 de gener"
      ],
      "correcta": 0
+    },
+    {
+     "pregunta": "Què diu el ministeri sobre les persones afectades?",
+     "opcions": [
+      "Que n'hi ha moltes",
+      "Que no n'hi ha constància de cap",
+      "Que són totes nens"
+     ],
+     "correcta": 1
     }
    ]
   },
   {
-   "id": "20261223-10",
+   "id": "20261224-10",
    "categoria": "successos",
    "categoria_nom": "Successos",
-   "ambit": "Espanya",
-   "titol": "Alerta per llavors tòxiques en lots de pebre rosa",
-   "text": "L'Agència Espanyola de Seguretat Alimentària (AESAN) ha ampliat una alerta sobre el pebre rosa. S'han trobat llavors molt tòxiques, d'una planta anomenada Abrus precatorius, barrejades amb el pebre. Afecta més de cent lots de 35 productes de diverses marques, com Bonpreu, Dani o Carrefour.\n\nSegons l'agència, els lots s'han repartit per gairebé tot Espanya. Les comunitats autònomes han de comprovar que els productes es retirin de les botigues.\n\nL'AESAN recomana no menjar-ne els productes afectats. Si algú ja n'ha menjat i es troba malament, ha d'anar a un centre de salut. La llista completa de productes es pot consultar a la web de l'agència. La primera alerta la van donar les autoritats sanitàries de Catalunya.",
+   "ambit": "Catalunya",
+   "titol": "La Ràpita recupera el pont destruït pels aiguats",
+   "text": "La Ràpita ja té de nou el pont dels Sequesos. Ha obert al trànsit aquest dimecres. Els aiguats del 12 d'octubre del 2025 el van destruir i han passat catorze mesos.\n\nVa caldre enderrocar el pont vell i construir-ne un de nou. Ha costat 3,25 milions d'euros. Les obres es van fer per la via d'emergència.\n\nEl pont nou creua el barranc del Solito d'un sol tram. Fa 25 metres de llarg i gairebé 16 metres d'ample. Té set bigues de formigó i cap pilar al mig.\n\nEl conseller de la Presidència, Albert Dalmau, i l'alcalde, Xavier Reverté, l'han inaugurat. El veïnat ha aplaudit. Dalmau va dir que la Ràpita «havia quedat partida en dos».",
    "paraules": 115,
    "minuts": 1,
    "fonts": [
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/salut/alerta-presencia-altament-toxiques-lots-pebre-bonpreu-dani-carrefour_1_5951228.html"
+     "enllac": "https://www.ara.cat/societat/rapita-recupera-pont-dels-sequesos-catorze-mesos-despres-dels-aiguats-destruir_25_5952606.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Tòxic",
-     "significat": "Que fa mal a la salut si es menja o es toca."
+     "paraula": "Aiguats",
+     "significat": "Pluges molt fortes que poden provocar inundacions."
     },
     {
-     "paraula": "Lot",
-     "significat": "Grup de productes fabricats i venuts alhora."
+     "paraula": "Barranc",
+     "significat": "Vall estreta per on baixa l'aigua quan plou."
     }
    ],
-   "pregunta": "Què recomana l'AESAN a qui té aquests productes?",
-   "resposta": "No menjar-los.",
+   "pregunta": "Quant ha costat el pont nou?",
+   "resposta": "3,25 milions d'euros.",
    "quiz": [
     {
-     "pregunta": "Quin producte té l'alerta?",
+     "pregunta": "Què ha passat aquest dimecres a la Ràpita?",
      "opcions": [
-      "Sal",
-      "Pebre rosa",
-      "Sucre"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quina entitat ha ampliat l'alerta?",
-     "opcions": [
-      "L'AESAN",
-      "La Generalitat",
-      "La Policia"
+      "S'ha obert el pont nou al trànsit",
+      "S'ha enderrocat un pont",
+      "Han començat les obres"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Què han de fer les comunitats autònomes?",
+     "pregunta": "Quants metres de llarg té el pont?",
      "opcions": [
-      "Comprar més pebre",
-      "Comprovar que es retiren els productes",
-      "Tancar els supermercats"
+      "16",
+      "25",
+      "50"
      ],
      "correcta": 1
+    },
+    {
+     "pregunta": "Per què es va haver de construir un pont nou?",
+     "opcions": [
+      "Perquè era massa petit",
+      "Perquè s'ho va demanar l'alcalde",
+      "Perquè els aiguats el van destruir"
+     ],
+     "correcta": 2
     }
    ]
   },
   {
-   "id": "20261223-11",
+   "id": "20261224-11",
    "categoria": "ciencia",
    "categoria_nom": "Ciència i tecnologia",
    "ambit": "Món",
-   "titol": "SpaceX recupera per primera vegada un coet orbital sencer",
-   "text": "L'empresa SpaceX ha recuperat per primera vegada les dues parts d'un coet orbital. El coet Starship va enlairar-se dilluns des del sud de Texas, en el setzè vol de prova.\n\nUns set minuts després, uns braços mecànics de la torre de llançament van atrapar el propulsor, que és la part de baix. Més tard, la nau superior va tornar de l'òrbita. També la van atrapar els braços de la torre.\n\nStarship va deixar a l'espai 24 satèl·lits de Starlink, un servei d'internet. Recuperar el coet permet reutilitzar-lo i abaratir els llançaments. SpaceX vol fer-lo servir per posar satèl·lits en òrbita i per anar a la Lluna amb la NASA.",
-   "paraules": 109,
+   "titol": "Starship torna a la Terra sencer per primera vegada",
+   "text": "L'empresa SpaceX ha fet un pas històric amb el seu coet Starship. Per primera vegada, un coet que arriba a l'òrbita ha tornat sencer a la Terra.\n\nEl coet té dues parts. La primera, el propulsor Super Heavy, va ser atrapat dilluns per uns braços mecànics de la torre de llançament. La segona part, la nau Starship, va fer 14 voltes a la Terra en 22 hores i mitja.\n\nDimarts va tornar a la base de Texas. Va baixar frenada pels seus motors i els braços de la torre la van agafar.\n\nSpaceX diu que així el coet es pot reutilitzar. Això pot fer més barat enviar coses a l'espai. Va ser el setzè vol de prova.",
+   "paraules": 117,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/ciencia-medi-ambient/fita-aeroespacial-starship-coet-orbital-torna-cop-sencer-terra_1_5951885.html"
+     "nom": "El País",
+     "enllac": "https://elpais.com/ciencia/2026-12-22/regreso-de-la-nave-starship-de-spacex-decimosexto-vuelo-de-prueba-de-elon-musk.html"
     },
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/ciencia/20261221/11714359/spacex-atrapa-propulsor-starship-aspira-completar-mision-rescatando-cohete.html"
+     "enllac": "https://www.lavanguardia.com/ciencia/20261222/11715263/spacex-starship-historia-lograr-primera-recuperacion-completa-cohete-orbital.html"
     }
    ],
    "glossari": [
-    {
-     "paraula": "Propulsor",
-     "significat": "Part del coet que el fa pujar i que després se separa."
-    },
     {
      "paraula": "Òrbita",
-     "significat": "Camí que fa un objecte al voltant de la Terra."
+     "significat": "Camí que fa un objecte al voltant de la Terra a l'espai."
+    },
+    {
+     "paraula": "Propulsor",
+     "significat": "Part del coet que el fa pujar al principi."
     }
    ],
-   "pregunta": "Per què és important recuperar tot el coet?",
-   "resposta": "Perquè es pot reutilitzar i els llançaments costen menys.",
+   "pregunta": "Quantes voltes va fer la nau a la Terra?",
+   "resposta": "Catorze.",
    "quiz": [
     {
-     "pregunta": "Quantes parts del coet ha recuperat SpaceX?",
+     "pregunta": "Què ha aconseguit SpaceX?",
      "opcions": [
-      "Una",
-      "Dues",
-      "Tres"
+      "Anar a la Lluna",
+      "Recuperar les dues parts del coet",
+      "Enviar persones a Mart"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quants satèl·lits va deixar Starship?",
+     "pregunta": "On va aterrar la nau Starship?",
      "opcions": [
-      "12",
-      "24",
-      "100"
+      "A la torre de llançament, a Texas",
+      "Al mar",
+      "A Califòrnia"
      ],
-     "correcta": 1
+     "correcta": 0
     },
     {
-     "pregunta": "Què atrapa el coet quan torna?",
+     "pregunta": "Per què és important que el coet es pugui reutilitzar?",
      "opcions": [
-      "Un paracaigudes",
-      "Uns braços mecànics de la torre",
-      "Una xarxa al mar"
+      "Fa més ràpid el coet",
+      "Pot abaratir els llançaments",
+      "Fa el coet més gran"
      ],
      "correcta": 1
     }
    ]
   },
   {
-   "id": "20261223-12",
+   "id": "20261224-12",
    "categoria": "ciencia",
    "categoria_nom": "Ciència i tecnologia",
    "ambit": "Món",
-   "titol": "Aproven a Europa un fàrmac contra el càncer de pàncrees",
-   "text": "Un nou medicament contra el càncer de pàncrees s'ha aprovat a la Unió Europea. Es diu daraxonrasib. Es va aprovar el 16 de novembre. Molts el consideren un dels avenços mèdics més importants del 2026.\n\nEl fàrmac bloqueja unes proteïnes anomenades RAS. Estan presents en més del 90% dels càncers de pàncrees. Fins ara no hi havia medicaments per atacar-les.\n\nEn un assaig clínic, els pacients amb metàstasi van viure de mitjana 13,2 mesos amb el fàrmac. Amb quimioteràpia, van viure 6,7 mesos. El medicament no cura el càncer, però allarga la vida.\n\nJa es pot rebre a Alemanya i Àustria. A Espanya encara no hi ha data. Una oncòloga del Clínic espera tenir-lo els primers mesos del 2027.",
-   "paraules": 119,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/vida/20261222/11714229/farmaco-cancer-pancreas-esta-aprobado-europa-fecha-llegada-espana.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Fàrmac",
-     "significat": "Un medicament."
-    },
-    {
-     "paraula": "Assaig clínic",
-     "significat": "Prova d'un medicament amb pacients per saber si funciona."
-    },
-    {
-     "paraula": "Metàstasi",
-     "significat": "Quan un càncer s'ha estès a altres parts del cos."
-    }
-   ],
-   "pregunta": "En quins dos països ja es pot rebre el fàrmac?",
-   "resposta": "A Alemanya i a Àustria.",
-   "quiz": [
-    {
-     "pregunta": "Com es diu el nou fàrmac?",
-     "opcions": [
-      "Daraxonrasib",
-      "Aspirina",
-      "Pancrelip"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quants mesos van viure de mitjana els pacients amb el fàrmac?",
-     "opcions": [
-      "6,7",
-      "13,2",
-      "30"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Per què és una novetat important?",
-     "opcions": [
-      "Bloqueja unes proteïnes que abans no es podien atacar",
-      "Cura tots els càncers",
-      "Costa molt poc"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261223-13",
-   "categoria": "cultura",
-   "categoria_nom": "Cultura",
-   "ambit": "Món",
-   "titol": "Mor l'actor i director Clint Eastwood als 96 anys",
-   "text": "L'actor i director de cinema Clint Eastwood ha mort aquest dimarts, als 96 anys. Va morir al seu ranxo de Carmel, a Califòrnia. Havia nascut a San Francisco el 1930.\n\nVa fer-se famós amb els westerns, les pel·lícules de vaquers. La primera va ser «Per un grapat de dòlars», del 1964. Amb «Sense perdó», del 1992, va guanyar l'Oscar a la millor pel·lícula i a la millor direcció. Allà va ser director i actor alhora.\n\nTambé va dirigir pel·lícules com «Mystic River», «Million Dollar Baby» i «Gran Torino». El 1986 va ser alcalde de Carmel-by-the-Sea, el poble de la costa californiana on vivia.",
+   "titol": "Astronautes sortiran a l'espai per reparar l'estació espacial",
+   "text": "La NASA farà passejades espacials d'urgència per reparar l'Estació Espacial Internacional. El dilluns 21 es va apagar un dels dos circuits de refrigeració. La NASA no n'ha explicat la causa.\n\nL'estació ha de tenir els sistemes importants duplicats. Ara tot depèn de l'altre circuit. Si fallés, els set astronautes haurien de marxar de l'estació.\n\nLa primera sortida és aquest dijous 24. La faran Anil Menon i Joshua Kutryk. Hi ha una altra sortida prevista el dissabte 26 i una possible el 29.\n\nSubstituiran una bomba espatllada per una de recanvi que ja és a l'estació. Segons la NASA, dins hi ha 22 graus.",
    "paraules": 103,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/cultura/cine/20261223/11715390/muere-clint-eastwood-leyenda-cine-96-anos.html"
+     "nom": "El País",
+     "enllac": "https://elpais.com/ciencia/2026-12-23/la-nasa-improvisa-una-reparacion-navidena-de-emergencia-los-astronautas-intentaran-arreglar-la-averia-desde-el-exterior-de-la-estacion-espacial.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Western",
-     "significat": "Pel·lícula ambientada a l'oest dels Estats Units, amb vaquers."
+     "paraula": "Refrigeració",
+     "significat": "Sistema que treu la calor dels aparells perquè no s'escalfin massa."
     },
     {
-     "paraula": "Oscar",
-     "significat": "Premi més famós del cinema."
+     "paraula": "Passejada espacial",
+     "significat": "Sortida d'un astronauta fora de la nau, a l'espai."
     }
    ],
-   "pregunta": "Amb quina pel·lícula va guanyar l'Oscar a la millor pel·lícula?",
-   "resposta": "«Sense perdó» (1992).",
+   "pregunta": "Quins astronautes faran la primera sortida?",
+   "resposta": "Anil Menon i Joshua Kutryk.",
    "quiz": [
     {
-     "pregunta": "Quants anys tenia Clint Eastwood?",
+     "pregunta": "Què ha fallat a l'estació?",
      "opcions": [
-      "86",
-      "96",
-      "106"
+      "Un circuit de refrigeració",
+      "La llum",
+      "Els rellotges"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quan és la primera passejada espacial?",
+     "opcions": [
+      "Dilluns 21",
+      "Dijous 24",
+      "Dissabte 26"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "En quin tipus de pel·lícules es va fer famós?",
+     "pregunta": "Què passaria si fallés l'altre circuit?",
      "opcions": [
-      "Westerns",
-      "Dibuixos animats",
-      "Terror"
+      "No passaria res",
+      "Es cancel·larien les sortides",
+      "Els set astronautes haurien de marxar"
      ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Què va ser el 1986 a Carmel-by-the-Sea?",
-     "opcions": [
-      "Alcalde",
-      "Policia",
-      "Professor"
-     ],
-     "correcta": 0
+     "correcta": 2
     }
    ]
   },
   {
-   "id": "20261223-14",
+   "id": "20261224-13",
    "categoria": "cultura",
    "categoria_nom": "Cultura",
    "ambit": "Món",
-   "titol": "Primer tràiler de la pel·lícula de Zelda",
-   "text": "Nintendo ha publicat el primer tràiler de la pel·lícula de «The Legend of Zelda». És una pel·lícula amb actors reals, basada en la saga de videojocs. S'estrenarà als cinemes a finals d'abril del 2027. El tràiler dura dos minuts.\n\nLa pel·lícula la dirigeix Wes Ball. Link serà Benjamin Evan Ainsworth, la princesa Zelda serà Bo Bragason i Ganondorf serà Uli Latukefu. La produeix Columbia Pictures, que és de Sony.\n\nEl creador de la saga, Shigeru Miyamoto, va presentar el tràiler. S'hi veuen pobles del món de Hyrule, com els Zora, que viuen a l'aigua, i els Goron, que són de pedra. Aquest any Nintendo celebra els 40 anys de la saga.",
-   "paraules": 111,
+   "titol": "Mor Clint Eastwood, actor i director, als 96 anys",
+   "text": "L'actor i director de cinema Clint Eastwood ha mort aquest dimecres als 96 anys. Era a casa seva, a Carmel-by-the-Sea, a Califòrnia.\n\nUna portaveu de la família va explicar que va morir en pau i per causes naturals.\n\nEastwood va néixer a San Francisco el 31 de maig del 1930. Va treballar al cinema durant més de seixanta anys. Va ser famós pels seus papers de cowboy en pel·lícules de l'oest, una mena de cinema d'aventures ambientat en el passat.\n\nTambé va ser un director molt important. Va produir moltes pel·lícules amb la seva pròpia empresa, Malpaso. El seu primer gran èxit va ser la sèrie de televisió «Rawhide», quan tenia 29 anys.",
+   "paraules": 113,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/neo/20261222/11715065/videojuegos-primer-trailer-pelicula-the-legend-of-zelda.html"
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/cultura/cinema/mor-clint-eastwood-llegenda-cinema-als-96-anys_1_5951966.html"
     },
     {
-     "nom": "BBC",
-     "enllac": "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo"
+     "nom": "El País",
+     "enllac": "https://elpais.com/us/entretenimiento/2026-12-23/muere-clint-eastwood-el-heroe-de-hollywood-a-los-96-anos.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Tràiler",
-     "significat": "Vídeo curt que avança com serà una pel·lícula."
+     "paraula": "Cowboy",
+     "significat": "Vaquer del vell oest dels Estats Units."
     },
     {
-     "paraula": "Saga",
-     "significat": "Conjunt de videojocs o pel·lícules amb els mateixos personatges."
+     "paraula": "Portaveu",
+     "significat": "Persona que parla en nom d'una família o d'una organització."
     }
    ],
-   "pregunta": "Qui va presentar el tràiler?",
-   "resposta": "Shigeru Miyamoto, el creador de la saga.",
+   "pregunta": "Quants anys tenia Clint Eastwood?",
+   "resposta": "Tenia 96 anys.",
    "quiz": [
     {
-     "pregunta": "Qui dirigeix la pel·lícula?",
+     "pregunta": "Què ha passat amb Clint Eastwood?",
      "opcions": [
-      "Wes Ball",
-      "Shigeru Miyamoto",
-      "Clint Eastwood"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quan s'estrenarà?",
-     "opcions": [
-      "Aquest desembre",
-      "A finals d'abril del 2027",
-      "El 2030"
+      "Ha guanyat un premi",
+      "Ha mort",
+      "S'ha retirat"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quin personatge farà Benjamin Evan Ainsworth?",
+     "pregunta": "On va néixer?",
      "opcions": [
-      "Ganondorf",
-      "Zelda",
-      "Link"
+      "A San Francisco",
+      "A Nova York",
+      "A Texas"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Com es diu la seva empresa de cinema?",
+     "opcions": [
+      "Rawhide",
+      "Hollywood",
+      "Malpaso"
      ],
      "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261224-14",
+   "categoria": "cultura",
+   "categoria_nom": "Cultura",
+   "ambit": "Catalunya",
+   "titol": "André Ricard rep el Premi Amic d'Eina 2026",
+   "text": "La Fundació Eina ha concedit el Premi Amic d'Eina 2026 a André Ricard. Eina és un centre d'estudis de disseny de Barcelona.\n\nRicard és un pioner del disseny industrial a Catalunya. El disseny industrial és la feina de pensar com han de ser els objectes que es fabriquen, com una llum o un envàs.\n\nLes seves filles, Olivia i Eliane Ricard, han recollit el premi en nom seu.\n\nRicard està vinculat a Eina des del 1971. El 1993 va organitzar el Departament de Disseny de Producte i el va dirigir fins al 1999. També va formar part del Patronat de la Fundació durant quinze anys. Amb la seva feina ha ajudat a formar noves generacions de professionals.",
+   "paraules": 117,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/cultura/andre-ricard-rep-premi-amic-d-eina-2026_25_5952503.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Pioner",
+     "significat": "Persona que fa alguna cosa abans que ningú."
+    },
+    {
+     "paraula": "Patronat",
+     "significat": "Grup de persones que dirigeix una fundació."
+    }
+   ],
+   "pregunta": "Qui ha recollit el premi?",
+   "resposta": "Les seves filles, Olivia i Eliane Ricard.",
+   "quiz": [
+    {
+     "pregunta": "Quin premi ha rebut André Ricard?",
+     "opcions": [
+      "Premi Amic d'Eina 2026",
+      "Premi Nobel",
+      "Premi Gaudí"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Des de quin any està vinculat a Eina?",
+     "opcions": [
+      "1993",
+      "1999",
+      "1971"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Per què se li ha donat el premi?",
+     "opcions": [
+      "Per la seva trajectòria com a pioner del disseny",
+      "Per haver dissenyat un cotxe",
+      "Per ser el més jove"
+     ],
+     "correcta": 0
     }
    ]
   }
