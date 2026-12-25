@@ -1,814 +1,826 @@
 {
- "data": "2026-12-24",
- "actualitzat": "2026-12-24T06:30:00+00:00",
+ "data": "2026-12-25",
+ "actualitzat": "2026-12-25T06:30:00+00:00",
  "histories": [
   {
-   "id": "20261224-01",
+   "id": "20261225-01",
    "categoria": "politica",
    "categoria_nom": "Política",
    "ambit": "Espanya",
-   "titol": "El Congrés estrena legislatura i tria la seva presidenta",
-   "text": "Aquest dimecres s'ha constituït el nou Congrés dels Diputats. Amb aquesta sessió ha començat una nova legislatura, que és el període de quatre anys de treball del Parlament.\n\nEls diputats han escollit la Mesa, l'òrgan que dirigeix la cambra. La nova presidenta és Cayetana Álvarez de Toledo, del PP. Ha explicat que proposarà una reforma del reglament del Congrés. El PP i Vox sumen majoria absoluta.\n\nLa sessió la va obrir Alberto Asarta, de Vox, perquè és el diputat de més edat. Les vicepresidències són per a Pepa Millán (Vox), Francina Armengol (PSOE), Rafael Simancas (PSOE) i Jaime de Olano (PP).",
-   "paraules": 101,
+   "titol": "El rei demana calma i respecte al discurs de Nadal",
+   "text": "El rei Felip VI ha fet el discurs tradicional de Nadal. Aquest any arriba després de les eleccions del 29 de novembre, i el Govern està en funcions.\n\nEl rei ha demanat parlar de la immigració \"amb profunditat i calma\". Ha dit que és un tema que preocupa molts espanyols. També ha parlat del respecte a les lleis, a la dignitat de les persones immigrades i als seus drets bàsics.\n\nHa reconegut que molta gent veu una distància entre la seva vida diària i les xifres de l'economia. Ha citat la crisi de l'habitatge, que dificulta fer plans de vida, sobretot als joves.\n\nFinalment, ha demanat \"respecte, escolta i diàleg\" i que no es normalitzi l'enfrontament. Ha assegurat que es pot debatre amb idees diferents sense perdre la convivència.",
+   "paraules": 129,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "El País",
-     "enllac": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html"
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/politica/felip-vi-insta-abordar-debat-immigracio-respectant-drets_1_5953581.html"
     },
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/politica/20261223/11716055/rey-recibira-partidos-lunes-martes-proponer-candidato-investidura-presidente-gobierno-servimedia20261223.html"
+     "enllac": "https://www.lavanguardia.com/politica/20261224/11715461/mensaje-navidad-rey-felipe-vi.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Legislatura",
-     "significat": "Període en què treballa un Parlament, des que es forma fins a les noves eleccions."
+     "paraula": "Govern en funcions",
+     "significat": "Govern que continua treballant mentre se'n forma un de nou després d'unes eleccions."
     },
     {
-     "paraula": "Majoria absoluta",
-     "significat": "Més de la meitat dels diputats, suficient per aprovar decisions sense necessitar altres grups."
+     "paraula": "Convivència",
+     "significat": "Viure junts i en pau, tot i pensar diferent."
     }
    ],
-   "pregunta": "Qui és la nova presidenta del Congrés?",
-   "resposta": "Cayetana Álvarez de Toledo, del PP.",
+   "pregunta": "Quins tres drets o valors va citar el rei sobre la immigració?",
+   "resposta": "Va parlar del respecte a les lleis, de la dignitat dels immigrants i dels seus drets bàsics.",
    "quiz": [
     {
-     "pregunta": "Què ha passat aquest dimecres al Congrés?",
+     "pregunta": "Quan són les eleccions que esmenta el discurs?",
      "opcions": [
-      "S'ha constituït la nova legislatura",
-      "S'han celebrat eleccions",
-      "S'ha aprovat el pressupost"
+      "El 29 de novembre",
+      "El 24 de desembre",
+      "El 6 de gener"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Qui va obrir la sessió?",
+     "pregunta": "Com ha demanat el rei que es parli d'immigració?",
      "opcions": [
-      "Francina Armengol",
-      "Alberto Asarta, de Vox",
-      "Jaime de Olano"
+      "Amb pressa i fermesa",
+      "Amb profunditat i calma",
+      "Només en privat"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Per què va obrir la sessió Alberto Asarta?",
+     "pregunta": "Quin problema ha dit que dificulta fer plans de vida als joves?",
      "opcions": [
-      "Perquè era el diputat de més edat",
-      "Perquè era el portaveu del PP",
-      "Perquè havia guanyat les eleccions"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "id": "20261224-02",
-   "categoria": "politica",
-   "categoria_nom": "Política",
-   "ambit": "Espanya",
-   "titol": "El rei rebrà els partits dilluns i dimarts",
-   "text": "El rei Felip VI ha convocat els partits polítics per al dilluns 28 i el dimarts 29 de desembre. Són les anomenades consultes, una trobada prevista a la Constitució després d'unes eleccions.\n\nPrimer, el rei va rebre aquest dimecres la presidenta del Congrés, Cayetana Álvarez de Toledo. Una hora després va rebre el president del Senat, Pedro Rollán.\n\nDesprés de parlar amb els partits, el rei proposarà un candidat a president del Govern. Segons La Vanguardia, probablement serà Alberto Núñez Feijóo, líder del PP.\n\nPer tradició, el primer dia el rei rep els partits amb menys diputats. L'endemà rep Vox, el PSOE i el PP.",
-   "paraules": 105,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/politica/20261223/11716055/rey-recibira-partidos-lunes-martes-proponer-candidato-investidura-presidente-gobierno-servimedia20261223.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Consultes",
-     "significat": "Reunions en què el rei escolta els partits abans de proposar un candidat."
-    },
-    {
-     "paraula": "Candidat",
-     "significat": "Persona que es proposa per ocupar un càrrec."
-    }
-   ],
-   "pregunta": "Quins dies rebrà el rei els partits?",
-   "resposta": "El dilluns 28 i el dimarts 29 de desembre.",
-   "quiz": [
-    {
-     "pregunta": "Per què es reuneix el rei amb els partits?",
-     "opcions": [
-      "Per dissoldre el Congrés",
-      "Per proposar un candidat a president del Govern",
-      "Per escollir el president del Senat"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quins dies serà la ronda de consultes?",
-     "opcions": [
-      "28 i 29 de desembre",
-      "24 i 25 de desembre",
-      "1 i 2 de gener"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quins partits rep el rei el segon dia?",
-     "opcions": [
-      "Els amb menys diputats",
-      "Només el PP",
-      "Vox, el PSOE i el PP"
+      "La manca de transport",
+      "El preu de l'energia",
+      "La crisi de l'habitatge"
      ],
      "correcta": 2
     }
    ]
   },
   {
-   "id": "20261224-03",
-   "categoria": "economia",
-   "categoria_nom": "Economia",
+   "id": "20261225-02",
+   "categoria": "politica",
+   "categoria_nom": "Política",
    "ambit": "Món",
-   "titol": "EUA i Xina allarguen sis mesos la treva comercial",
-   "text": "Els Estats Units i la Xina han acordat allargar la seva treva comercial. Abans acabava aquest mes de gener. Ara durarà fins al 10 de juliol.\n\nUna treva comercial és un pacte per no pujar els impostos als productes que es venen entre dos països. L'acord original es va signar a Busan, a Corea del Sud, l'octubre del 2025.\n\nL'ha anunciat el secretari del Tresor dels EUA, Scott Bessent, amb un comunicat conjunt. Segons ell, l'extensió evita problemes innecessaris a l'economia.\n\nEls EUA han dit que les seves empreses tenen dificultats per rebre terres rares i altres minerals xinesos. Aquests materials serveixen per fabricar aparells electrònics.",
-   "paraules": 106,
+   "titol": "Rússia i Ucraïna mantenen la treva de Nadal",
+   "text": "Rússia i Ucraïna han començat una treva de dos dies pel Nadal catòlic. L'alto el foc va començar dimecres a les onze de la nit i durarà fins divendres a mitjanit.\n\nEn general, s'ha respectat. Però cada país acusa l'altre d'haver-la trencat. Rússia diu que ha comptat 346 violacions. L'exèrcit ucraïnès parla de més de 100 violacions russes.\n\nÉs la primera de tres treves acordades: una per Nadal, una per Cap d'Any i una pel Nadal ortodox, el 7 de gener.\n\nEl president ucraïnès, Volodímir Zelenski, ha proposat allargar l'alto el foc dues setmanes. El Kremlin respon que només s'han acordat aquestes tres treves curtes. El secretari general de l'OTAN diu que les treves poden salvar vides, però que Ucraïna necessita una pau duradora.",
+   "paraules": 124,
    "minuts": 1,
    "fonts": [
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/economia/comerc/eua-xina-allargues-sis-mesos-treva-comercial_1_5952856.html"
+     "enllac": "https://www.ara.cat/internacional/europa/entra-vigor-treva-nadalenca-48-hores-russia-ucraina_1_5952917.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Treva",
+     "significat": "Pausa en una guerra en què els dos bàndols acorden no atacar."
+    },
+    {
+     "paraula": "Alto el foc",
+     "significat": "Moment en què s'aturen els combats."
+    }
+   ],
+   "pregunta": "Quantes treves s'han acordat i per a quines dates?",
+   "resposta": "Tres: Nadal, Cap d'Any i el Nadal ortodox del 7 de gener.",
+   "quiz": [
+    {
+     "pregunta": "Quant dura la primera treva?",
+     "opcions": [
+      "Dos dies",
+      "Una setmana",
+      "Dues setmanes"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Què ha proposat Zelenski?",
+     "opcions": [
+      "Acabar la treva",
+      "Allargar l'alto el foc dues setmanes",
+      "Fer una treva d'un sol dia"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Què diu el Kremlin sobre la proposta?",
+     "opcions": [
+      "Que l'accepta",
+      "Que no s'ha parlat de res",
+      "Que només s'han acordat tres treves curtes"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261225-03",
+   "categoria": "economia",
+   "categoria_nom": "Economia",
+   "ambit": "Món",
+   "titol": "Els EUA i la Xina allarguen la treva comercial",
+   "text": "Els Estats Units i la Xina han acordat allargar la seva treva comercial fins al 10 de juliol. Havia d'acabar aquest mes de gener.\n\nLa treva es va pactar a Busan, a Corea del Sud, l'octubre del 2025. Va servir per aixecar restriccions imposades durant una època en què tots dos països es posaven impostos a les importacions.\n\nEl secretari del Tresor dels EUA, Scott Bessent, diu que l'extensió evita problemes innecessaris a l'economia. Els EUA es queixen que les seves empreses tenen dificultats per rebre prou terres rares i altres minerals importants de la Xina.\n\nL'acord arriba tres dies després que el Senat dels EUA aprovés, per unanimitat, lleis per limitar l'accés de la Xina a xips avançats d'intel·ligència artificial.",
+   "paraules": 121,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/economia/eua-xina-allargues-sis-mesos-treva-comercial_1_5952856.html"
     }
    ],
    "glossari": [
     {
      "paraula": "Treva comercial",
-     "significat": "Pacte temporal entre països per no augmentar els impostos al comerç."
+     "significat": "Pacte per no apujar més els impostos a les mercaderies que es compren entre països."
     },
     {
      "paraula": "Terres rares",
-     "significat": "Minerals poc habituals que es fan servir en mòbils i altres aparells."
+     "significat": "Minerals especials que calen per fabricar mòbils i altres aparells electrònics."
     }
    ],
-   "pregunta": "Fins quan durarà ara la treva?",
+   "pregunta": "Fins quan s'ha allargat la treva comercial?",
    "resposta": "Fins al 10 de juliol.",
    "quiz": [
     {
-     "pregunta": "Què han acordat els EUA i la Xina?",
+     "pregunta": "On es va pactar la treva original?",
      "opcions": [
-      "Allargar la treva comercial",
-      "Acabar amb la treva",
-      "Signar un pacte nou sobre xips"
+      "A Busan, Corea del Sud",
+      "A Madrid",
+      "A Brussel·les"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "On es va signar l'acord original?",
+     "pregunta": "Què va aprovar el Senat dels EUA fa tres dies?",
      "opcions": [
-      "A Pequín",
-      "A Busan, a Corea del Sud",
-      "A Washington"
+      "Un pacte de pesca",
+      "Lleis sobre l'accés de la Xina a xips avançats",
+      "Una pujada de sous"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Què diuen els EUA sobre les terres rares?",
+     "pregunta": "De què es queixen els EUA?",
      "opcions": [
-      "Que en tenen massa",
-      "Que no les necessiten",
-      "Que les empreses en reben amb dificultats"
+      "Que els productes xinesos són massa cars",
+      "Que la Xina compra poc blat",
+      "Que les empreses reben pocs minerals importants"
      ],
      "correcta": 2
     }
    ]
   },
   {
-   "id": "20261224-04",
+   "id": "20261225-04",
    "categoria": "economia",
    "categoria_nom": "Economia",
    "ambit": "Espanya",
-   "titol": "La gasolina es posa al preu més baix de l'any",
-   "text": "El preu de la gasolina a Espanya ha baixat fins a 1,432 euros per litre de mitjana. És el preu més baix des del gener, segons dades del Ministeri de Transició Ecològica.\n\nEn l'última setmana ha baixat un 0,5 %. En l'últim mes ha baixat un 7,6 %. El dièsel costa 1,603 euros per litre, el preu més baix des del 15 de juliol.\n\nLa baixada s'explica per una rebaixa d'impostos. El Govern en funcions va aprovar un descompte de 20 cèntims per litre. Servirà per compensar l'efecte de la guerra de l'Iran en els mercats d'energia. Durarà fins a finals de gener del 2027.\n\nOmplir un dipòsit de 55 litres de gasolina costava dimarts 78,76 euros. La gasolina més barata és a Lleida: 1,388 euros.",
+   "titol": "Un ciberatac a un proveïdor d'Endesa afecta dades de clients",
+   "text": "Un proveïdor d'Endesa ha patit un ciberatac. Les dades personals d'alguns clients han quedat compromeses.\n\nLes dades afectades són el nom, els cognoms, el DNI, el telèfon i el correu electrònic. Segons l'empresa elèctrica, no s'han extret dades bancàries ni contrasenyes.\n\nEndesa explica que l'atac va ser contra un servidor aïllat del proveïdor. Aquest servidor servia per signar contractes digitalment, per correu electrònic i per SMS.\n\nL'empresa diu que no sap de cap ús fraudulent de la informació. Quan se'n va assabentar, va activar els seus protocols. Ha desactivat els serveis de signatura digital, ha avisat els clients i ha informat l'Agència Espanyola de Protecció de Dades. Assegura que la resta de serveis i sistemes funcionen amb normalitat.",
+   "paraules": 118,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/economia/ciberatac-proveidors-d-endesa-compromet-dades-personals-clients_25_5953079.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Ciberatac",
+     "significat": "Atac informàtic per entrar en sistemes i agafar-ne informació."
+    },
+    {
+     "paraula": "Proveïdor",
+     "significat": "Empresa que presta un servei a una altra empresa."
+    }
+   ],
+   "pregunta": "Quines dades s'han vist afectades?",
+   "resposta": "El nom, els cognoms, el DNI, el telèfon i el correu.",
+   "quiz": [
+    {
+     "pregunta": "Què ha patit el proveïdor d'Endesa?",
+     "opcions": [
+      "Una avaria elèctrica",
+      "Un ciberatac",
+      "Una vaga"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quines dades diu Endesa que no s'han extret?",
+     "opcions": [
+      "Les bancàries i les contrasenyes",
+      "El nom i el telèfon",
+      "El correu electrònic"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Què ha fet Endesa després de l'atac?",
+     "opcions": [
+      "Ha tancat totes les oficines",
+      "Ha canviat de proveïdor d'electricitat",
+      "Ha desactivat la signatura digital i ha avisat els clients"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261225-05",
+   "categoria": "medi_ambient",
+   "categoria_nom": "Medi ambient",
+   "ambit": "Catalunya",
+   "titol": "Prop d'un milió de catalans viuen en zones inundables",
+   "text": "L'Agència Catalana de l'Aigua ha actualitzat els mapes de risc d'inundació. Segons aquestes dades, prop d'un milió de persones viuen en zones inundables a Catalunya. Són unes 300.000 més que en l'anàlisi anterior.\n\nL'agència ha trobat 11 nous trams de rius i rieres amb risc. Sumen 165,3 quilòmetres. Entre ells hi ha trams del Ter, del Llobregat i del Francolí. Ara són 90 zones de risc en total.\n\nL'agència explica que això no vol dir que hi hagi més inundacions. Els mapes nous s'han fet amb dades i eines de càlcul més avançades.\n\nL'augment de població en risc és sobretot a l'àrea de Barcelona. Protecció Civil diu que \"ningú hauria de ser aliè\" a aquest risc i que tothom ha d'estar preparat.",
+   "paraules": 122,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "Ara",
+     "enllac": "https://www.ara.cat/societat/milio-catalans-viuen-zones-risc-d-inundacio_1_5952918.html"
+    },
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/natural/20261224/11716249/catalunya-amplia-zonas-riesgo-inundacion-once-nuevos-tramos-fluviales.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Inundable",
+     "significat": "Terreny on l'aigua d'un riu pot arribar quan creix molt."
+    },
+    {
+     "paraula": "Cartografia",
+     "significat": "Mapes que mostren com és un territori."
+    }
+   ],
+   "pregunta": "Per què els mapes nous mostren més zones de risc?",
+   "resposta": "Perquè s'han fet amb dades i eines de càlcul més avançades.",
+   "quiz": [
+    {
+     "pregunta": "Quantes persones viuen en zones inundables?",
+     "opcions": [
+      "Prop de 100.000",
+      "Prop d'un milió",
+      "Prop de cinc milions"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quants trams nous de rius s'han trobat?",
+     "opcions": [
+      "Onze",
+      "Vint",
+      "Quaranta"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Per què diu l'agència que els mapes han canviat?",
+     "opcions": [
+      "Perquè ha plogut menys",
+      "Perquè s'han fet obres noves",
+      "Perquè ara s'usen millors dades i eines"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261225-06",
+   "categoria": "medi_ambient",
+   "categoria_nom": "Medi ambient",
+   "ambit": "Catalunya",
+   "titol": "El 2026 és l'any més càlid registrat a Catalunya",
+   "text": "El 2026 serà l'any més càlid des que hi ha registres a Catalunya. Ho ha explicat el Servei Meteorològic de Catalunya.\n\nLa temperatura mitjana de l'any ha estat 2,1 graus per sobre de la mitjana del període 1991-2020. El 2022 era, fins ara, l'any més càlid.\n\nEls cinc anys més càlids de la sèrie són els cinc últims, del 2022 al 2026. Una experta del Servei diu que això mostra la mida i la persistència de l'escalfament dels últims anys.\n\nAquest any també hi ha hagut un rècord de dies molt calorosos: 24 dies amb 40 graus o més en alguna estació. La primavera i l'estiu han estat els més càlids registrats.\n\nTambé hi ha hagut 44 avisos vermells per pluges intenses, una xifra rècord.",
+   "paraules": 125,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/natural/20261223/11715415/2026-ano-mas-calido-catalunya-hay-registros.html"
+    },
+    {
+     "nom": "La Vanguardia (2)",
+     "enllac": "https://www.lavanguardia.com/vida/20261223/11715537/2026-sido-ano-mas-calido-registrado-catalunya.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Registre",
+     "significat": "Dades que s'anoten any rere any per poder comparar."
+    },
+    {
+     "paraula": "Mitjana",
+     "significat": "Valor que surt de sumar moltes dades i dividir-les pel total."
+    }
+   ],
+   "pregunta": "Quant per sobre de la mitjana ha estat la temperatura del 2026?",
+   "resposta": "2,1 graus per sobre de la mitjana del període 1991-2020.",
+   "quiz": [
+    {
+     "pregunta": "Quin any era abans el més càlid?",
+     "opcions": [
+      "El 2003",
+      "El 2022",
+      "El 2025"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Quants dies ha hagut 40 graus o més en alguna estació?",
+     "opcions": [
+      "24",
+      "5",
+      "60"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quines estacions han estat les més càlides registrades?",
+     "opcions": [
+      "La tardor i l'hivern",
+      "L'hivern i la primavera",
+      "La primavera i l'estiu"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261225-07",
+   "categoria": "esports",
+   "categoria_nom": "Esports",
+   "ambit": "Món",
+   "titol": "Aday Mara fa el seu millor partit a la NBA",
+   "text": "L'espanyol Aday Mara ha fet el millor partit de la seva carrera a la NBA. Els Oklahoma City Thunder han guanyat els New Orleans Pelicans per 98-108.\n\nMara, que és un jugador novell, ha sortit des de la banqueta. Ha marcat 25 punts i ha encertat 11 dels seus 15 tirs de camp. També ha agafat 7 rebots, ha repartit 7 assistències i ha fet 3 taps. No ha perdut cap pilota.\n\nEl seu rècord anterior eren 22 punts, fa un mes, contra els mateixos Pelicans.\n\nL'entrenador dels Thunder, Mark Daigneault, ha dit que li sorprèn la seva maduresa i el seu compromís amb els fonaments del joc.\n\nEls Thunder són novens a la Conferència Oest, amb 16 victòries i 14 derrotes, perquè tenen molts lesionats.",
    "paraules": 126,
    "minuts": 1,
    "fonts": [
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/economia/20261223/11715752/precio-gasolina-cae-minimos-anuales-puertas-navidad.html"
+     "enllac": "https://www.lavanguardia.com/deportes/baloncesto/nba/20261224/11716281/aday-mara-supera-dar-triunfo-thunder-pelicans.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Mitjana",
-     "significat": "Valor que surt de sumar uns preus i dividir-los pel nombre de preus."
+     "paraula": "Novell",
+     "significat": "Jugador que és al seu primer any en una competició."
     },
     {
-     "paraula": "Rebaixa fiscal",
-     "significat": "Reducció dels impostos que es paguen per un producte."
+     "paraula": "Tap",
+     "significat": "Jugada en què un jugador bloqueja el tir d'un rival."
     }
    ],
-   "pregunta": "Quant costa ara un litre de gasolina?",
-   "resposta": "1,432 euros de mitjana.",
+   "pregunta": "Quants punts ha marcat Aday Mara?",
+   "resposta": "25 punts.",
    "quiz": [
     {
-     "pregunta": "Quin preu mitjà té la gasolina?",
+     "pregunta": "Quin equip ha guanyat el partit?",
      "opcions": [
-      "1,432 euros per litre",
-      "1,603 euros per litre",
-      "0,78 euros per litre"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Fins quan durarà el descompte de 20 cèntims?",
-     "opcions": [
-      "Fins al 15 de juliol",
-      "Fins a finals de gener del 2027",
-      "Fins a Nadal"
+      "New Orleans Pelicans",
+      "Oklahoma City Thunder",
+      "Detroit Pistons"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Per què ha baixat el preu de la gasolina?",
+     "pregunta": "Contra quin equip va fer Mara el seu rècord anterior?",
      "opcions": [
-      "Perquè hi ha menys cotxes",
-      "Perquè hi ha més petroli",
-      "Per una rebaixa d'impostos"
+      "Els Pelicans",
+      "Els Nuggets",
+      "Els Lakers"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Per què van novens els Thunder, segons el text?",
+     "opcions": [
+      "Perquè han canviat d'entrenador",
+      "Perquè han jugat pocs partits",
+      "Perquè tenen molts lesionats"
      ],
      "correcta": 2
     }
    ]
   },
   {
-   "id": "20261224-05",
-   "categoria": "medi_ambient",
-   "categoria_nom": "Medi ambient",
-   "ambit": "Món",
-   "titol": "Un panda tot blanc arriba a adult a la Xina",
-   "text": "Uns científics han documentat per primera vegada un panda gegant blanc que ha arribat a adult. Els pandas normals tenen taques negres, però aquest no.\n\nÉs un mascle d'uns nou anys. Viu a la reserva natural de Wolong, a la província de Sichuan, a la Xina. Els investigadors el vigilen des del 2019 amb 135 càmeres amagades al bosc.\n\nEl 2024 una càmera va fotografiar un segon panda blanc, més jove, amb la mare de color normal. Aquesta cria no ha tornat a aparèixer fins a l'abril d'aquest any.\n\nEls ulls i el nas són rosats. Per això els experts creuen que podria ser albinisme. Però necessiten anàlisis genètiques per confirmar-ho. L'estudi es va publicar el 10 de desembre.",
-   "paraules": 119,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/clima-y-medio-ambiente/2026-12-23/por-que-hay-pandas-completamente-blancos-el-hallazgo-de-dos-ejemplares-abre-un-misterio-genetico.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Albinisme",
-     "significat": "Condició genètica que fa que el cos tingui poc color a la pell, el pèl o els ulls."
-    },
-    {
-     "paraula": "Reserva natural",
-     "significat": "Zona protegida on es cuiden els animals i les plantes."
-    }
-   ],
-   "pregunta": "On viu el panda blanc?",
-   "resposta": "A la reserva natural de Wolong, a la Xina.",
-   "quiz": [
-    {
-     "pregunta": "Què té de especial aquest panda?",
-     "opcions": [
-      "Té el pèl blanc, sense taques negres",
-      "És molt més gran",
-      "Viu en un zoo"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quantes càmeres s'han fet servir per vigilar-lo?",
-     "opcions": [
-      "35",
-      "135",
-      "235"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Per què calen anàlisis genètiques?",
-     "opcions": [
-      "Per saber quant pesa",
-      "Per saber quants anys té",
-      "Per confirmar si és albinisme"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261224-06",
-   "categoria": "medi_ambient",
-   "categoria_nom": "Medi ambient",
-   "ambit": "Món",
-   "titol": "A Europa es venen més elèctrics que cotxes de gasolina",
-   "text": "Un de cada tres cotxes nous que es venen a Europa ja és de zero emissions. A més, els elèctrics han superat per primera vegada els de gasolina.\n\nLes dades més recents són d'octubre. Segons l'associació europea de fabricants ACEA, aquest any el 23,4 % dels cotxes venuts són elèctrics. L'any passat era el 16,4 %.\n\nA Noruega, el 98 % de les vendes són elèctrics. A Dinamarca, l'88 %. A Espanya, un de cada quatre particulars compra ja un cotxe totalment elèctric. A Navarra, més de la meitat.\n\nEls experts expliquen l'augment pels models xinesos competitius. També influeix el preu alt dels carburants a causa de les guerres d'Ucraïna i de l'Iran.",
-   "paraules": 113,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/clima-y-medio-ambiente/2026-12-24/el-coche-electrico-doblega-al-de-gasolina-en-europa-y-rompe-su-techo-de-cristal-con-cifras-disparadas-en-todo-el-mundo.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Zero emissions",
-     "significat": "Que no treu fums contaminants pel tub d'escapament."
-    },
-    {
-     "paraula": "Carburants",
-     "significat": "Combustibles, com la gasolina i el dièsel, que fan funcionar els motors."
-    }
-   ],
-   "pregunta": "Quin país té el 98 % de vendes elèctriques?",
-   "resposta": "Noruega.",
-   "quiz": [
-    {
-     "pregunta": "Què ha passat per primera vegada a Europa?",
-     "opcions": [
-      "Els elèctrics han superat els de gasolina",
-      "S'han prohibit els de gasolina",
-      "Els elèctrics s'han abaratit"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quin percentatge d'elèctrics hi ha aquest any a Europa?",
-     "opcions": [
-      "16,4 %",
-      "23,4 %",
-      "98 %"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quina és una causa de l'augment segons els experts?",
-     "opcions": [
-      "Hi ha menys carreteres",
-      "Els cotxes de gasolina són il·legals",
-      "Els carburants són cars i hi ha models xinesos"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261224-07",
+   "id": "20261225-08",
    "categoria": "esports",
    "categoria_nom": "Esports",
-   "ambit": "Món",
-   "titol": "La NBA tindrà un equip nou a Las Vegas",
-   "text": "La NBA tindrà un equip nou a Las Vegas. La lliga nord-americana de bàsquet ho va anunciar dimarts. La Junta de Governadors ho va aprovar per unanimitat.\n\nL'equip jugarà la seva primera temporada el 2029-2030. Serà la franquícia número 31 de la lliga. Els propietaris seran Nancy Walton Laurie, hereva de la família de Walmart, i el seu marit, Bill Laurie.\n\nLas Vegas encara no té un pavelló per jugar-hi. Per això els promotors ja preparen la construcció d'un de nou.\n\nLa NBA encara té una plaça lliure. Diversos mitjans nord-americans diuen que serà per a Seattle. Seria la primera ampliació de la lliga des del 2004.",
-   "paraules": 107,
+   "ambit": "Espanya",
+   "titol": "Manu González, campió de Moto2, salta a MotoGP",
+   "text": "El pilot espanyol Manu González serà a MotoGP la temporada vinent. MotoGP ho ha confirmat aquest dimecres. Corre ara a Moto2, on és el campió del món actual.\n\nCorrerà amb l'equip Trackhouse, amb la moto Aprilia, i compartirà equip amb l'italià Enea Bastianini. Tindrà el dorsal 18. Ocupa el lloc que deixa Raúl Fernández, que ha fitxat per Ducati.\n\nGonzález té 24 anys i és de Madrid. Aquesta temporada ha guanyat cinc curses a Moto2 i ha pujat al podi onze vegades. El títol el va aconseguir a València.\n\nEstrenarà la moto nova el 29 i 30 de gener a Sepang, a Malàisia. El reglament canvia el 2027: les motos passaran de 1.000 a 850 centímetres cúbics.",
+   "paraules": 117,
    "minuts": 1,
    "fonts": [
     {
-     "nom": "El País",
-     "enllac": "https://elpais.com/us/2026-12-22/las-vegas-tendra-un-equipo-en-la-nba.html"
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/deportes/motociclismo/20261223/11715942/espanol-manu-gonzalez-campeon-mundo-moto2-da-salto-motogp-superfile-trackhouse.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Franquícia",
-     "significat": "Equip d'una lliga que té uns propietaris i un nom propis."
+     "paraula": "Dorsal",
+     "significat": "Número que porta un pilot o un jugador."
     },
     {
-     "paraula": "Unanimitat",
-     "significat": "Quan tots els que voten diuen que sí."
+     "paraula": "Cilindrada",
+     "significat": "Mida del motor d'una moto, que es mesura en centímetres cúbics."
     }
    ],
-   "pregunta": "Quan jugarà el nou equip de Las Vegas?",
-   "resposta": "A partir de la temporada 2029-2030.",
+   "pregunta": "Amb quin equip correrà Manu González a MotoGP?",
+   "resposta": "Amb l'equip Trackhouse.",
    "quiz": [
     {
-     "pregunta": "Què ha anunciat la NBA?",
+     "pregunta": "Quin dorsal tindrà González?",
      "opcions": [
-      "Que desapareix un equip",
-      "Que tindrà un equip nou a Las Vegas",
-      "Que canvia les normes"
+      "El 93",
+      "El 18",
+      "El 1"
      ],
      "correcta": 1
     },
     {
-     "pregunta": "Quina ciutat podria tenir la franquícia número 32?",
+     "pregunta": "Quantes curses ha guanyat aquesta temporada a Moto2?",
      "opcions": [
-      "Seattle",
-      "Boston",
-      "Houston"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Per què els promotors han de construir un pavelló?",
-     "opcions": [
-      "Perquè l'antic s'ha enderrocat",
-      "Perquè és massa petit",
-      "Perquè Las Vegas encara no en té cap per a la NBA"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261224-08",
-   "categoria": "esports",
-   "categoria_nom": "Esports",
-   "ambit": "Catalunya",
-   "titol": "El Barça guanya a Lió i frena set derrotes",
-   "text": "El Barça de bàsquet va guanyar dimarts a la pista de l'Asvel Villeurbanne, a Lió. El resultat va ser 85 a 93. Va ser un partit de l'Eurolliga.\n\nL'equip blaugrana venia de set derrotes seguides. L'Asvel és l'últim classificat. Al principi el Barça anava perdent de 16 punts (26-10).\n\nDain Dainja va ser clau, amb 18 punts i 10 rebots. Agustín Ubal va anotar 10 punts en sis minuts. Als últims minuts, Justin Robinson va encertar tres triples.\n\nL'entrenador, Aleksander Sekulic, va dir: «No hem començat bé, però hem trobat la manera de jugar amb entusiasme. El més important és la victòria». El Barça també tenia diverses baixes.",
-   "paraules": 108,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/esports/basquet/cronica-asvel-villeurbanne-barca_1_5951807.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Eurolliga",
-     "significat": "La competició més important de bàsquet de clubs d'Europa."
-    },
-    {
-     "paraula": "Triple",
-     "significat": "Cistella llançada des de lluny que val tres punts."
-    }
-   ],
-   "pregunta": "Quin va ser el resultat del partit?",
-   "resposta": "Asvel 85, Barça 93.",
-   "quiz": [
-    {
-     "pregunta": "Quantes derrotes seguides portava el Barça?",
-     "opcions": [
-      "Tres",
       "Cinc",
-      "Set"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Quant perdia el Barça al principi?",
-     "opcions": [
-      "16 punts",
-      "6 punts",
-      "26 punts"
+      "Dues",
+      "Deu"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Qui va fer 18 punts i 10 rebots?",
+     "pregunta": "Què canvia amb el nou reglament?",
      "opcions": [
-      "Kevin Punter",
-      "Dain Dainja",
-      "Joel Parra"
+      "Les curses seran més llargues",
+      "Les motos tindran només una roda",
+      "Les motos tindran un motor més petit"
      ],
-     "correcta": 1
+     "correcta": 2
     }
    ]
   },
   {
-   "id": "20261224-09",
+   "id": "20261225-09",
    "categoria": "successos",
    "categoria_nom": "Successos",
+   "ambit": "Espanya",
+   "titol": "Retiren més de 80 productes per pebre rosa contaminat",
+   "text": "Les autoritats han retirat més de 80 productes del mercat per una contaminació amb llavors tòxiques. Tot va començar el 14 de desembre. Unes empreses catalanes en van trobar als patés que venien i van avisar la Generalitat.\n\nL'Agència Espanyola de Seguretat Alimentària, l'Aesan, va explicar que l'origen era pebre rosa del Brasil. Aquest pebre es ven a granel i les empreses el fan servir de maneres diferents. Per això pot acabar en pots d'espècies, en patés o en altres plats.\n\nL'últim producte retirat és un oli d'oliva picant d'una marca catalana.\n\nL'Aesan demana calma. Diu que ara no hi ha cap cas conegut de persones afectades. Recomana no consumir aquests productes si es tenen a casa i consultar la llista d'alertes a la seva web.",
+   "paraules": 126,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/vida/20261224/11716482/retirados-mas-80-productos-pimienta-rosa-contaminada-semilla-toxica.html"
+    },
+    {
+     "nom": "La Vanguardia (2)",
+     "enllac": "https://www.lavanguardia.com/vida/20261224/11716275/alerta-semillas-toxicas-supera-70-productos-consumo-llama-tranquilidad.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "A granel",
+     "significat": "Que es ven sense envasar, en gran quantitat."
+    },
+    {
+     "paraula": "Alerta alimentària",
+     "significat": "Avís oficial que un aliment pot ser perillós."
+    }
+   ],
+   "pregunta": "D'on venia el pebre rosa contaminat?",
+   "resposta": "Del Brasil.",
+   "quiz": [
+    {
+     "pregunta": "Quan va començar l'alerta?",
+     "opcions": [
+      "El 14 de desembre",
+      "El 1 de gener",
+      "El 25 de desembre"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Què recomana l'Aesan fer amb aquests productes?",
+     "opcions": [
+      "Menjar-los ràpid",
+      "No consumir-los",
+      "Barrejar-los amb altres"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Hi ha casos de persones afectades, segons l'Aesan?",
+     "opcions": [
+      "Sí, molts",
+      "Sí, només a Catalunya",
+      "No, no se'n coneix cap"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261225-10",
+   "categoria": "successos",
+   "categoria_nom": "Successos",
+   "ambit": "Espanya",
+   "titol": "Buiden el gasoil d'un vaixell naufragat a prop d'Eivissa",
+   "text": "Han acabat els treballs per treure 7.000 tones de gasoil del vaixell Med Emre. És un carregador que es va bolcar el 25 de novembre, a 20 milles d'Eivissa.\n\nEl vaixell va ser portat al port de Cartagena el 4 de desembre. Allà es va fer passar el combustible a un altre vaixell, el Lilium Theresa. Aquest sortirà aviat cap a Barcelona per descarregar-lo.\n\nLa feina va anar bé. Només es va aturar gairebé dos dies per mal temps.\n\nAra cal treure el combustible de la sala de màquines: unes 50 tones de fuel i unes 140 de gasoil. Això ho faran bussejadors durant uns quants dies. Després s'intentarà posar el vaixell dret.\n\nLes autoritats diuen que treure les 7.000 tones redueix molt el risc de contaminació marina.",
+   "paraules": 128,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/vida/20261224/11716509/finaliza-extraccion-7-000-toneladas-gasoil-buque-med-emre-cartagena.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Escora",
+     "significat": "Inclinació d'un vaixell cap a un costat."
+    },
+    {
+     "paraula": "Bussejador",
+     "significat": "Persona que treballa sota l'aigua."
+    }
+   ],
+   "pregunta": "Cap a quina ciutat portarà el gasoil el Lilium Theresa?",
+   "resposta": "Cap a Barcelona.",
+   "quiz": [
+    {
+     "pregunta": "On es va portar el vaixell Med Emre?",
+     "opcions": [
+      "Al port de Cartagena",
+      "Al port de València",
+      "Al port de Palma"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quant gasoil s'ha tret dels tancs?",
+     "opcions": [
+      "700 tones",
+      "7.000 tones",
+      "70.000 tones"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Per què és bona notícia treure el gasoil?",
+     "opcions": [
+      "Perquè el vaixell és més lleuger",
+      "Perquè el port serà més ric",
+      "Perquè es redueix el risc de contaminació marina"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261225-11",
+   "categoria": "ciencia",
+   "categoria_nom": "Ciència i tecnologia",
+   "ambit": "Món",
+   "titol": "Prohibeixen vendre les ulleres intel·ligents de Meta als Països Baixos",
+   "text": "Un tribunal d'Amsterdam ha prohibit a Meta vendre les seves ulleres intel·ligents als Països Baixos. La decisió val des d'ara mateix.\n\nLes ulleres tenen càmera, micròfons i un assistent d'intel·ligència artificial. Semblen ulleres normals i permeten fer fotos i gravar vídeos sense mòbil. Per això es pot gravar algú sense que se n'adoni.\n\nEl tribunal creu que el llum d'avís no és prou eficaç. També diu que Meta no ha demostrat que pugui tractar legalment les gravacions de les persones. A més, no podrà fer servir gravacions de residents del país per entrenar la seva intel·ligència artificial.\n\nSi no ho compleix, haurà de pagar 100.000 euros al dia, fins a 10 milions.\n\nMeta diu que no és responsable del mal ús que en facin alguns usuaris.",
+   "paraules": 126,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/economia/20261224/11716575/golpe-meta-paises-bajos-tribunal-ordena-suspender-ventas-gafas-inteligentes.html"
+    },
+    {
+     "nom": "BBC",
+     "enllac": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Tribunal",
+     "significat": "Lloc on els jutges decideixen si es compleix la llei."
+    },
+    {
+     "paraula": "Privacitat",
+     "significat": "El dret de cada persona a tenir una vida privada."
+    }
+   ],
+   "pregunta": "Què podran fer amb les gravacions de residents neerlandesos?",
+   "resposta": "Meta no les podrà fer servir per entrenar la seva intel·ligència artificial.",
+   "quiz": [
+    {
+     "pregunta": "Quin tribunal ha dictat la prohibició?",
+     "opcions": [
+      "Un d'Amsterdam",
+      "Un de Barcelona",
+      "Un de Londres"
+     ],
+     "correcta": 0
+    },
+    {
+     "pregunta": "Quina multa diària preveu la sentència?",
+     "opcions": [
+      "10 euros",
+      "100.000 euros",
+      "10 milions d'euros"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Per què és un problema que semblin ulleres normals?",
+     "opcions": [
+      "Perquè són molt cares",
+      "Perquè pesen molt",
+      "Perquè es pot gravar algú sense que ho noti"
+     ],
+     "correcta": 2
+    }
+   ]
+  },
+  {
+   "id": "20261225-12",
+   "categoria": "ciencia",
+   "categoria_nom": "Ciència i tecnologia",
+   "ambit": "Món",
+   "titol": "Starship torna sencer a la Terra per primer cop",
+   "text": "L'empresa SpaceX ha recuperat les dues parts del seu coet Starship, després d'un vol de 22 hores i mitja. Va passar dimarts.\n\nEl propulsor, de 71 metres, i la nau, de 52 metres, van tornar a Starbase, a Texas, d'on havien sortit. És el primer cop que un coet orbital torna sencer.\n\nUn enginyer aeroespacial explica que això pot abaratir els viatges a l'espai. Una nau reutilitzable es pot fer servir moltes vegades, com un avió. Però caldrà demostrar que arreglar-la després del viatge no costa massa.\n\nLa part més difícil és l'escut tèrmic. Quan la nau torna de l'espai pot anar a 28.000 quilòmetres per hora. L'escut té plaques de ceràmica que es poden canviar fàcilment.\n\nSpaceX vol arribar a Mart i participa en el programa lunar Artemis de la NASA.",
+   "paraules": 132,
+   "minuts": 1,
+   "fonts": [
+    {
+     "nom": "La Vanguardia",
+     "enllac": "https://www.lavanguardia.com/vida/20261224/11715981/starship-primer-cohete-rehutilizable-mira-marte-diez-veinte-anos-llevar-humanos.html"
+    }
+   ],
+   "glossari": [
+    {
+     "paraula": "Propulsor",
+     "significat": "Part del coet que el fa pujar."
+    },
+    {
+     "paraula": "Escut tèrmic",
+     "significat": "Capa que protegeix la nau de la calor en tornar a la Terra."
+    }
+   ],
+   "pregunta": "Quant va durar el vol de Starship?",
+   "resposta": "22 hores i mitja.",
+   "quiz": [
+    {
+     "pregunta": "On van tornar les dues parts del coet?",
+     "opcions": [
+      "A Florida",
+      "A Starbase, a Texas",
+      "A la Lluna"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "A quina velocitat pot anar la nau en tornar?",
+     "opcions": [
+      "A 280 km per hora",
+      "A 28.000 km per hora",
+      "A 2 km per hora"
+     ],
+     "correcta": 1
+    },
+    {
+     "pregunta": "Per què és important reutilitzar el coet?",
+     "opcions": [
+      "Perquè els viatges poden costar menys",
+      "Perquè el coet és més bonic",
+      "Perquè així no cal escut tèrmic"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "id": "20261225-13",
+   "categoria": "cultura",
+   "categoria_nom": "Cultura",
    "ambit": "Catalunya",
-   "titol": "Retiren més de 70 productes de pebre amb llavors tòxiques",
-   "text": "El Ministeri de Consum ha demanat tranquil·litat després de retirar més de 70 productes que contenen pebre. Dins el pebre hi havia llavors «altament tòxiques».\n\nL'alerta va començar el 14 de desembre. Afecta més d'un centenar de lots de 35 productes. N'hi ha de marques com Dani, Carrefour, Bonpreu, Dino, Gourmet, IFA/Eliges, Quality i Vegecampo.\n\nL'Agència Espanyola de Seguretat Alimentària i Nutrició, l'AESAN, ha explicat que després de l'alerta s'han retirat desenes de productes de les botigues.\n\nSegons el ministeri, fins ara no se sap de cap cas de persones malaltes per aquest motiu. Tot i això, el ministeri demana col·laboració i no abaixar la guàrdia.",
+   "titol": "Els museus municipals de Barcelona reben 3,6 milions de visitants",
+   "text": "Els museus i centres d'exposicions municipals de Barcelona han rebut gairebé 3,6 milions de visitants el 2026. Són dades provisionals.\n\nEl Museu d'Història de Barcelona és el més visitat, amb 861.000 persones. El segueix el Museu Picasso, amb 854.000, i el Castell de Montjuïc, amb 622.500.\n\nL'exposició temporal amb més públic ha estat Valerie Belin, al Museu Picasso, amb 333.063 visitants. Darwin Botànic, al Museu de Ciències Naturals, n'ha tingut 180.792.\n\nDos de cada tres visitants venen de fora d'Espanya, un 67%. Entre els estrangers, els més nombrosos són els nord-americans, seguits dels italians i dels francesos. Els veïns de Barcelona són el 24% del públic.",
    "paraules": 106,
    "minuts": 1,
    "fonts": [
     {
      "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/consum-crida-tranquil-litat-despres-retirar-mes-70-productes-altament-toxiques-lots-pebre_25_5952832.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Lot",
-     "significat": "Conjunt de productes fabricats al mateix temps i amb el mateix número."
-    },
-    {
-     "paraula": "Tòxic",
-     "significat": "Que pot fer mal a la salut si es consumeix."
-    }
-   ],
-   "pregunta": "Quants productes s'han retirat?",
-   "resposta": "Més de 70.",
-   "quiz": [
-    {
-     "pregunta": "Què hi havia dins el pebre?",
-     "opcions": [
-      "Pedres petites",
-      "Llavors molt tòxiques",
-      "Sorra"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Quan va començar l'alerta?",
-     "opcions": [
-      "El 14 de desembre",
-      "El 24 de desembre",
-      "El 1 de gener"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Què diu el ministeri sobre les persones afectades?",
-     "opcions": [
-      "Que n'hi ha moltes",
-      "Que no n'hi ha constància de cap",
-      "Que són totes nens"
-     ],
-     "correcta": 1
-    }
-   ]
-  },
-  {
-   "id": "20261224-10",
-   "categoria": "successos",
-   "categoria_nom": "Successos",
-   "ambit": "Catalunya",
-   "titol": "La Ràpita recupera el pont destruït pels aiguats",
-   "text": "La Ràpita ja té de nou el pont dels Sequesos. Ha obert al trànsit aquest dimecres. Els aiguats del 12 d'octubre del 2025 el van destruir i han passat catorze mesos.\n\nVa caldre enderrocar el pont vell i construir-ne un de nou. Ha costat 3,25 milions d'euros. Les obres es van fer per la via d'emergència.\n\nEl pont nou creua el barranc del Solito d'un sol tram. Fa 25 metres de llarg i gairebé 16 metres d'ample. Té set bigues de formigó i cap pilar al mig.\n\nEl conseller de la Presidència, Albert Dalmau, i l'alcalde, Xavier Reverté, l'han inaugurat. El veïnat ha aplaudit. Dalmau va dir que la Ràpita «havia quedat partida en dos».",
-   "paraules": 115,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/societat/rapita-recupera-pont-dels-sequesos-catorze-mesos-despres-dels-aiguats-destruir_25_5952606.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Aiguats",
-     "significat": "Pluges molt fortes que poden provocar inundacions."
-    },
-    {
-     "paraula": "Barranc",
-     "significat": "Vall estreta per on baixa l'aigua quan plou."
-    }
-   ],
-   "pregunta": "Quant ha costat el pont nou?",
-   "resposta": "3,25 milions d'euros.",
-   "quiz": [
-    {
-     "pregunta": "Què ha passat aquest dimecres a la Ràpita?",
-     "opcions": [
-      "S'ha obert el pont nou al trànsit",
-      "S'ha enderrocat un pont",
-      "Han començat les obres"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Quants metres de llarg té el pont?",
-     "opcions": [
-      "16",
-      "25",
-      "50"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "Per què es va haver de construir un pont nou?",
-     "opcions": [
-      "Perquè era massa petit",
-      "Perquè s'ho va demanar l'alcalde",
-      "Perquè els aiguats el van destruir"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261224-11",
-   "categoria": "ciencia",
-   "categoria_nom": "Ciència i tecnologia",
-   "ambit": "Món",
-   "titol": "Starship torna a la Terra sencer per primera vegada",
-   "text": "L'empresa SpaceX ha fet un pas històric amb el seu coet Starship. Per primera vegada, un coet que arriba a l'òrbita ha tornat sencer a la Terra.\n\nEl coet té dues parts. La primera, el propulsor Super Heavy, va ser atrapat dilluns per uns braços mecànics de la torre de llançament. La segona part, la nau Starship, va fer 14 voltes a la Terra en 22 hores i mitja.\n\nDimarts va tornar a la base de Texas. Va baixar frenada pels seus motors i els braços de la torre la van agafar.\n\nSpaceX diu que així el coet es pot reutilitzar. Això pot fer més barat enviar coses a l'espai. Va ser el setzè vol de prova.",
-   "paraules": 117,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/ciencia/2026-12-22/regreso-de-la-nave-starship-de-spacex-decimosexto-vuelo-de-prueba-de-elon-musk.html"
+     "enllac": "https://www.ara.cat/cultura/art/museus-centres-d-exposicions-municipals-barcelona-han-rebut-gairebe-3-6-milions-visitants-2026_25_5953298.html"
     },
     {
      "nom": "La Vanguardia",
-     "enllac": "https://www.lavanguardia.com/ciencia/20261222/11715263/spacex-starship-historia-lograr-primera-recuperacion-completa-cohete-orbital.html"
+     "enllac": "https://www.lavanguardia.com/local/barcelona/20261224/11716716/museos-municipales-barcelona-reciben-3-6-millones-visitantes-2026.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Òrbita",
-     "significat": "Camí que fa un objecte al voltant de la Terra a l'espai."
+     "paraula": "Provisional",
+     "significat": "Que encara no és definitiu i pot canviar."
     },
     {
-     "paraula": "Propulsor",
-     "significat": "Part del coet que el fa pujar al principi."
+     "paraula": "Exposició temporal",
+     "significat": "Mostra que es pot veure només durant un temps."
     }
    ],
-   "pregunta": "Quantes voltes va fer la nau a la Terra?",
-   "resposta": "Catorze.",
+   "pregunta": "Quin museu municipal té més visitants?",
+   "resposta": "El Museu d'Història de Barcelona.",
    "quiz": [
     {
-     "pregunta": "Què ha aconseguit SpaceX?",
+     "pregunta": "Quants visitants han rebut en total els museus?",
      "opcions": [
-      "Anar a la Lluna",
-      "Recuperar les dues parts del coet",
-      "Enviar persones a Mart"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "On va aterrar la nau Starship?",
-     "opcions": [
-      "A la torre de llançament, a Texas",
-      "Al mar",
-      "A Califòrnia"
+      "Gairebé 3,6 milions",
+      "Gairebé 36.000",
+      "Gairebé 36 milions"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Per què és important que el coet es pugui reutilitzar?",
+     "pregunta": "Quina exposició ha tingut més públic?",
      "opcions": [
-      "Fa més ràpid el coet",
-      "Pot abaratir els llançaments",
-      "Fa el coet més gran"
+      "Darwin Botànic",
+      "Valerie Belin",
+      "Picasso Xipre"
      ],
      "correcta": 1
+    },
+    {
+     "pregunta": "Quin percentatge de visitants ve de fora d'Espanya?",
+     "opcions": [
+      "El 24%",
+      "El 10%",
+      "El 67%"
+     ],
+     "correcta": 2
     }
    ]
   },
   {
-   "id": "20261224-12",
-   "categoria": "ciencia",
-   "categoria_nom": "Ciència i tecnologia",
-   "ambit": "Món",
-   "titol": "Astronautes sortiran a l'espai per reparar l'estació espacial",
-   "text": "La NASA farà passejades espacials d'urgència per reparar l'Estació Espacial Internacional. El dilluns 21 es va apagar un dels dos circuits de refrigeració. La NASA no n'ha explicat la causa.\n\nL'estació ha de tenir els sistemes importants duplicats. Ara tot depèn de l'altre circuit. Si fallés, els set astronautes haurien de marxar de l'estació.\n\nLa primera sortida és aquest dijous 24. La faran Anil Menon i Joshua Kutryk. Hi ha una altra sortida prevista el dissabte 26 i una possible el 29.\n\nSubstituiran una bomba espatllada per una de recanvi que ja és a l'estació. Segons la NASA, dins hi ha 22 graus.",
-   "paraules": 103,
+   "id": "20261225-14",
+   "categoria": "cultura",
+   "categoria_nom": "Cultura",
+   "ambit": "Espanya",
+   "titol": "Troben un poblat fortificat tardoromà a Granada",
+   "text": "Un informe d'un arqueòleg descriu un poblat fortificat de fa molts segles a la serra de Marmolance, a Huéscar, a Granada.\n\nEl poblat ocupa quatre hectàrees. Té dos recintes envoltats de muralles. Al de dalt es conserven fins a nou zones amb habitatges. Al de baix hi ha cases més senzilles i tallers. Va estar habitat, almenys, des de finals del segle V fins al segle X.\n\nL'arqueòleg Rubén Fernández Tristante diu que és un dels poblats fortificats d'aquella època més importants i ben conservats del sud-est de la península. El lloc no estava als catàlegs oficials.\n\nEn aquell temps, després de la caiguda de l'Imperi romà, hi havia molta inestabilitat. Part de la gent va decidir viure en llocs alts i més protegits. Per això l'arqueòleg demana protegir el lloc.",
+   "paraules": 131,
    "minuts": 1,
    "fonts": [
     {
      "nom": "El País",
-     "enllac": "https://elpais.com/ciencia/2026-12-23/la-nasa-improvisa-una-reparacion-navidena-de-emergencia-los-astronautas-intentaran-arreglar-la-averia-desde-el-exterior-de-la-estacion-espacial.html"
+     "enllac": "https://elpais.com/cultura/2026-12-25/hallado-un-asentamiento-romano-fortificado-en-una-sierra-de-granada.html"
     }
    ],
    "glossari": [
     {
-     "paraula": "Refrigeració",
-     "significat": "Sistema que treu la calor dels aparells perquè no s'escalfin massa."
+     "paraula": "Arqueòleg",
+     "significat": "Persona que estudia el passat a partir de restes antigues."
     },
     {
-     "paraula": "Passejada espacial",
-     "significat": "Sortida d'un astronauta fora de la nau, a l'espai."
+     "paraula": "Fortificat",
+     "significat": "Protegit amb muralles."
     }
    ],
-   "pregunta": "Quins astronautes faran la primera sortida?",
-   "resposta": "Anil Menon i Joshua Kutryk.",
+   "pregunta": "Per què la gent va anar a viure a llocs alts?",
+   "resposta": "Perquè hi havia molta inestabilitat i aquests llocs eren més protegits.",
    "quiz": [
     {
-     "pregunta": "Què ha fallat a l'estació?",
+     "pregunta": "On és el poblat?",
      "opcions": [
-      "Un circuit de refrigeració",
-      "La llum",
-      "Els rellotges"
+      "A Sevilla",
+      "A Tarragona",
+      "A Huéscar, Granada"
+     ],
+     "correcta": 2
+    },
+    {
+     "pregunta": "Quantes hectàrees ocupa?",
+     "opcions": [
+      "Quatre",
+      "Cent",
+      "Una"
      ],
      "correcta": 0
     },
     {
-     "pregunta": "Quan és la primera passejada espacial?",
+     "pregunta": "Què demana l'arqueòleg?",
      "opcions": [
-      "Dilluns 21",
-      "Dijous 24",
-      "Dissabte 26"
+      "Tapar el poblat",
+      "Protegir el lloc",
+      "Vendre el terreny"
      ],
      "correcta": 1
-    },
-    {
-     "pregunta": "Què passaria si fallés l'altre circuit?",
-     "opcions": [
-      "No passaria res",
-      "Es cancel·larien les sortides",
-      "Els set astronautes haurien de marxar"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261224-13",
-   "categoria": "cultura",
-   "categoria_nom": "Cultura",
-   "ambit": "Món",
-   "titol": "Mor Clint Eastwood, actor i director, als 96 anys",
-   "text": "L'actor i director de cinema Clint Eastwood ha mort aquest dimecres als 96 anys. Era a casa seva, a Carmel-by-the-Sea, a Califòrnia.\n\nUna portaveu de la família va explicar que va morir en pau i per causes naturals.\n\nEastwood va néixer a San Francisco el 31 de maig del 1930. Va treballar al cinema durant més de seixanta anys. Va ser famós pels seus papers de cowboy en pel·lícules de l'oest, una mena de cinema d'aventures ambientat en el passat.\n\nTambé va ser un director molt important. Va produir moltes pel·lícules amb la seva pròpia empresa, Malpaso. El seu primer gran èxit va ser la sèrie de televisió «Rawhide», quan tenia 29 anys.",
-   "paraules": 113,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/cultura/cinema/mor-clint-eastwood-llegenda-cinema-als-96-anys_1_5951966.html"
-    },
-    {
-     "nom": "El País",
-     "enllac": "https://elpais.com/us/entretenimiento/2026-12-23/muere-clint-eastwood-el-heroe-de-hollywood-a-los-96-anos.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Cowboy",
-     "significat": "Vaquer del vell oest dels Estats Units."
-    },
-    {
-     "paraula": "Portaveu",
-     "significat": "Persona que parla en nom d'una família o d'una organització."
-    }
-   ],
-   "pregunta": "Quants anys tenia Clint Eastwood?",
-   "resposta": "Tenia 96 anys.",
-   "quiz": [
-    {
-     "pregunta": "Què ha passat amb Clint Eastwood?",
-     "opcions": [
-      "Ha guanyat un premi",
-      "Ha mort",
-      "S'ha retirat"
-     ],
-     "correcta": 1
-    },
-    {
-     "pregunta": "On va néixer?",
-     "opcions": [
-      "A San Francisco",
-      "A Nova York",
-      "A Texas"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Com es diu la seva empresa de cinema?",
-     "opcions": [
-      "Rawhide",
-      "Hollywood",
-      "Malpaso"
-     ],
-     "correcta": 2
-    }
-   ]
-  },
-  {
-   "id": "20261224-14",
-   "categoria": "cultura",
-   "categoria_nom": "Cultura",
-   "ambit": "Catalunya",
-   "titol": "André Ricard rep el Premi Amic d'Eina 2026",
-   "text": "La Fundació Eina ha concedit el Premi Amic d'Eina 2026 a André Ricard. Eina és un centre d'estudis de disseny de Barcelona.\n\nRicard és un pioner del disseny industrial a Catalunya. El disseny industrial és la feina de pensar com han de ser els objectes que es fabriquen, com una llum o un envàs.\n\nLes seves filles, Olivia i Eliane Ricard, han recollit el premi en nom seu.\n\nRicard està vinculat a Eina des del 1971. El 1993 va organitzar el Departament de Disseny de Producte i el va dirigir fins al 1999. També va formar part del Patronat de la Fundació durant quinze anys. Amb la seva feina ha ajudat a formar noves generacions de professionals.",
-   "paraules": 117,
-   "minuts": 1,
-   "fonts": [
-    {
-     "nom": "Ara",
-     "enllac": "https://www.ara.cat/cultura/andre-ricard-rep-premi-amic-d-eina-2026_25_5952503.html"
-    }
-   ],
-   "glossari": [
-    {
-     "paraula": "Pioner",
-     "significat": "Persona que fa alguna cosa abans que ningú."
-    },
-    {
-     "paraula": "Patronat",
-     "significat": "Grup de persones que dirigeix una fundació."
-    }
-   ],
-   "pregunta": "Qui ha recollit el premi?",
-   "resposta": "Les seves filles, Olivia i Eliane Ricard.",
-   "quiz": [
-    {
-     "pregunta": "Quin premi ha rebut André Ricard?",
-     "opcions": [
-      "Premi Amic d'Eina 2026",
-      "Premi Nobel",
-      "Premi Gaudí"
-     ],
-     "correcta": 0
-    },
-    {
-     "pregunta": "Des de quin any està vinculat a Eina?",
-     "opcions": [
-      "1993",
-      "1999",
-      "1971"
-     ],
-     "correcta": 2
-    },
-    {
-     "pregunta": "Per què se li ha donat el premi?",
-     "opcions": [
-      "Per la seva trajectòria com a pioner del disseny",
-      "Per haver dissenyat un cotxe",
-      "Per ser el més jove"
-     ],
-     "correcta": 0
     }
    ]
   }
